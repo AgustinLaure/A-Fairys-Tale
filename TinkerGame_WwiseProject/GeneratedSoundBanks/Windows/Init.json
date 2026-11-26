@@ -56,6 +56,12 @@
         "GUID": "{279DAC17-DB17-4913-BA9F-E97CF482C945}"
        },
        {
+        "Id": "221232726",
+        "Name": "Lose",
+        "ObjectPath": "\\States\\Solar\\MX_State\\Lose",
+        "GUID": "{B2F52190-EFC8-4E78-8355-D4D6F50CFAEF}"
+       },
+       {
         "Id": "488247572",
         "Name": "Folding",
         "ObjectPath": "\\States\\Solar\\MX_State\\Folding",
@@ -68,6 +74,12 @@
         "GUID": "{6C329C88-665A-435A-9F54-C7CF9BBF1DB6}"
        },
        {
+        "Id": "979765101",
+        "Name": "Win",
+        "ObjectPath": "\\States\\Solar\\MX_State\\Win",
+        "GUID": "{B1764BCB-8166-4844-BF41-B05DD84D8789}"
+       },
+       {
         "Id": "2607556080",
         "Name": "Menu",
         "ObjectPath": "\\States\\Solar\\MX_State\\Menu",
@@ -78,6 +90,6 @@
     ]
    }
   ],
-  "FileHash": "{D9835F67-1606-5B1C-C48A-62D3EA1201B7}"
+  "FileHash": "{DD12C1D3-BF82-04FE-0574-04DA1102C58E}"
  }
 }

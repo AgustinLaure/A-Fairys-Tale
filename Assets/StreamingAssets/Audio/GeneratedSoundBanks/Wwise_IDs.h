@@ -16,12 +16,13 @@ namespace AK
         static const AkUniqueID AMB1 = 3537656804U;
         static const AkUniqueID BAG = 513390133U;
         static const AkUniqueID BIRD = 1544377644U;
+        static const AkUniqueID CRAFT = 2863552425U;
         static const AkUniqueID CRAFT_FROG = 3111418502U;
         static const AkUniqueID CRAFT_PLANE = 836781738U;
         static const AkUniqueID DOWN_ARROW = 2769177551U;
-        static const AkUniqueID FAILED_CRAFT = 2205997529U;
         static const AkUniqueID FALLING_OBJECT = 1792490428U;
         static const AkUniqueID FROG = 2492899947U;
+        static const AkUniqueID FROG_SFX = 2939373439U;
         static const AkUniqueID JUMP = 3833651337U;
         static const AkUniqueID LANDING_CHARACTER = 1936151990U;
         static const AkUniqueID LANDING_OBJECT = 333435048U;
@@ -54,8 +55,10 @@ namespace AK
             {
                 static const AkUniqueID FOLDING = 488247572U;
                 static const AkUniqueID GAMEPLAY = 89505537U;
+                static const AkUniqueID LOSE = 221232726U;
                 static const AkUniqueID MENU = 2607556080U;
                 static const AkUniqueID NONE = 748895195U;
+                static const AkUniqueID WIN = 979765101U;
             } // namespace STATE
         } // namespace MX_STATE
 

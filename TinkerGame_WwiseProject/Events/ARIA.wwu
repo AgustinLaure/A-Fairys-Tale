@@ -5,7 +5,17 @@
 			<ChildrenList>
 				<Folder Name="FAIRY" ID="{A336EA97-F795-41DC-BCD7-3AD1F36C8A86}" ShortID="696403800">
 					<ChildrenList>
-						<Event Name="Bag" ID="{17ED814D-3DC4-4BD2-94C5-8C02670C7F36}"/>
+						<Event Name="Bag" ID="{17ED814D-3DC4-4BD2-94C5-8C02670C7F36}">
+							<ChildrenList>
+								<Action Name="" ID="{0FBEC85F-B64F-4287-8454-D5E71ABA0C51}" ShortID="378192694">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Bag" ID="{89F1744D-9DFD-4213-8B28-37F83336880F}" WorkUnitID="{EDA905B6-B650-44E5-A032-A63C4979B815}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
 						<Event Name="Jump" ID="{27BBF5CD-C26A-434D-AC5C-E030D6A84701}">
 							<ChildrenList>
 								<Action Name="" ID="{5AD878A3-4E27-4E7C-A7F2-98A5308B1234}" ShortID="100926606">
@@ -41,17 +51,6 @@
 						</Event>
 						<Folder Name="CRAFTING" ID="{DDADFC2E-082A-4702-A53A-78A88420C6B7}" ShortID="36739629">
 							<ChildrenList>
-								<Event Name="Failed_craft" ID="{ADB41A97-C11A-448E-9C6F-79CA44D00F14}">
-									<ChildrenList>
-										<Action Name="" ID="{01275EAF-8E95-4580-A3E3-968979BD7429}" ShortID="895911976">
-											<ReferenceList>
-												<Reference Name="Target">
-													<ObjectRef Name="FAILED_CRAFTING" ID="{AEECDAA6-57AF-4775-8691-A187932A355E}" WorkUnitID="{EDA905B6-B650-44E5-A032-A63C4979B815}"/>
-												</Reference>
-											</ReferenceList>
-										</Action>
-									</ChildrenList>
-								</Event>
 								<Event Name="Down_arrow" ID="{09E0467C-ECF8-4F78-94F0-92542D29EAB2}">
 									<ChildrenList>
 										<Action Name="" ID="{E36D078F-1B39-4EAA-93D8-C61B34BD6046}" ShortID="671033020">
@@ -98,6 +97,17 @@
 								</Event>
 								<Event Name="Craft_Frog" ID="{D22D4BB1-0EDF-48C2-91C3-DE4824E6B43B}"/>
 								<Event Name="Craft_Plane" ID="{8FA7EC15-EA4D-4021-86A8-977BB555F05B}"/>
+								<Event Name="Craft" ID="{506E3553-BDA4-4E16-9AFC-3181C4B518F3}">
+									<ChildrenList>
+										<Action Name="" ID="{5919E8B5-8BAB-4BA5-920B-2BE4A2292ABB}" ShortID="863879392">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Craft" ID="{2E411996-46B4-4950-A355-C81368BB0C76}" WorkUnitID="{EDA905B6-B650-44E5-A032-A63C4979B815}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
 							</ChildrenList>
 						</Folder>
 					</ChildrenList>
@@ -142,6 +152,18 @@
 									<ReferenceList>
 										<Reference Name="Target">
 											<ObjectRef Name="BIRD" ID="{68A1D6CA-3052-4105-8B21-2F2AE47AE354}" WorkUnitID="{EDA905B6-B650-44E5-A032-A63C4979B815}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="FROG_SFX" ID="{509B6601-33DC-45FD-9E55-F379DAD99FFD}"/>
+						<Event Name="Paperplane" ID="{C04D380D-5415-4E60-8764-402C2B4BC88C}">
+							<ChildrenList>
+								<Action Name="" ID="{A79F3407-739C-47B9-AF2F-1091CC1A8E0A}" ShortID="724777900">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="ThrowPlane" ID="{20618218-8AE6-412F-9358-8877F695B4C3}" WorkUnitID="{EDA905B6-B650-44E5-A032-A63C4979B815}"/>
 										</Reference>
 									</ReferenceList>
 								</Action>

@@ -3777,6 +3777,26 @@ PrefabInstance:
       propertyPath: m_Name
       value: MusicManager
       objectReference: {fileID: 0}
+    - target: {fileID: 7951353671061109676, guid: 64d3e427567a98f4094bad5f521cff50, type: 3}
+      propertyPath: WinState.WwiseObjectReference
+      value: 
+      objectReference: {fileID: 11400000, guid: eeabfcaaa9be936499cc05c44e48972e, type: 2}
+    - target: {fileID: 7951353671061109676, guid: 64d3e427567a98f4094bad5f521cff50, type: 3}
+      propertyPath: FoldState.WwiseObjectReference
+      value: 
+      objectReference: {fileID: 11400000, guid: e2714cca13e36f248aa6d719d78caed6, type: 2}
+    - target: {fileID: 7951353671061109676, guid: 64d3e427567a98f4094bad5f521cff50, type: 3}
+      propertyPath: LoseState.WwiseObjectReference
+      value: 
+      objectReference: {fileID: 11400000, guid: 5053ae23c80b1bb47b6ce87c35bdf1e2, type: 2}
+    - target: {fileID: 7951353671061109676, guid: 64d3e427567a98f4094bad5f521cff50, type: 3}
+      propertyPath: MenuState.WwiseObjectReference
+      value: 
+      objectReference: {fileID: 11400000, guid: b3344e90cbcd2de44a97801f6cffeb72, type: 2}
+    - target: {fileID: 7951353671061109676, guid: 64d3e427567a98f4094bad5f521cff50, type: 3}
+      propertyPath: PlayState.WwiseObjectReference
+      value: 
+      objectReference: {fileID: 11400000, guid: ed2301c259fd86a4c8b81a8c00d66e77, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

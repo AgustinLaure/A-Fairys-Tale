@@ -20,7 +20,6 @@
 					<ChildrenList>
 						<Event Name="Frog" ID="{8B62E0C8-8178-4497-9AD5-DEE8D13ABC4D}"/>
 						<Event Name="Paperplane_hit" ID="{094F77A5-6BF4-42B3-99B8-5DAEB4A7C986}"/>
-						<Event Name="Paperplane" ID="{A44A651A-01A9-427B-8E48-F4A694BF8E4C}"/>
 					</ChildrenList>
 				</Folder>
 				<Event Name="MX" ID="{73BE5F45-9DA6-43FB-9E4A-BCECCD7BC144}">
