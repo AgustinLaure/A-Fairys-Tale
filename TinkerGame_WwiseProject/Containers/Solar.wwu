@@ -26,6 +26,115 @@
 										<MusicTransition Name="Transition" ID="{DCA32D6A-579E-48A0-9963-B74F7370551E}">
 											<TransitionInfo/>
 										</MusicTransition>
+										<MusicTransition Name="ToMenu" ID="{A349E8FB-67D3-4E79-8F71-9199EE38B15B}">
+											<PropertyList>
+												<Property Name="IsFolder" Type="bool" Value="True"/>
+											</PropertyList>
+											<ChildrenList>
+												<MusicTransition Name="Transition" ID="{0F7B4174-86CA-47C5-AED2-3BF64E498811}">
+													<PropertyList>
+														<Property Name="DestinationContextType" Type="int16" Value="2"/>
+														<Property Name="EnableSourceFadeOut" Type="bool" Value="True"/>
+														<Property Name="ExitSourceAt" Type="int16" Value="0"/>
+													</PropertyList>
+													<ReferenceList>
+														<Reference Name="DestinationContextObject">
+															<ObjectRef Name="Menu" ID="{C31F4DFA-5F23-4A6F-A4F7-D2AA76711154}" WorkUnitID="{A34694F1-E656-4321-AC2E-27E578728E1B}"/>
+														</Reference>
+													</ReferenceList>
+													<TransitionInfo>
+														<SourceFadeOut>
+															<MusicFade Name="Source Fade-out" ID="{1DC8D08A-D61F-4708-8B1D-B355FAD149F5}">
+																<PropertyList>
+																	<Property Name="FadeTime" Type="Real64" Value="0.1"/>
+																	<Property Name="FadeType" Type="int16" Value="1"/>
+																</PropertyList>
+															</MusicFade>
+														</SourceFadeOut>
+													</TransitionInfo>
+												</MusicTransition>
+												<MusicTransition Name="Transition" ID="{F8B87507-408F-4734-90E4-04BEEB4C06DF}">
+													<PropertyList>
+														<Property Name="DestinationContextType" Type="int16" Value="2"/>
+														<Property Name="DestinationJumpPositionPreset" Type="int16" Value="1"/>
+														<Property Name="DestinationPlaylistJumpTo" Type="int16" Value="1"/>
+														<Property Name="EnableDestinationFadeIn" Type="bool" Value="True"/>
+														<Property Name="EnableSourceFadeOut" Type="bool" Value="True"/>
+														<Property Name="ExitSourceAt" Type="int16" Value="2"/>
+														<Property Name="PlaySourcePostExit" Type="bool" Value="False"/>
+														<Property Name="SourceContextType" Type="int16" Value="2"/>
+													</PropertyList>
+													<ReferenceList>
+														<Reference Name="DestinationContextObject">
+															<ObjectRef Name="Menu" ID="{C31F4DFA-5F23-4A6F-A4F7-D2AA76711154}" WorkUnitID="{A34694F1-E656-4321-AC2E-27E578728E1B}"/>
+														</Reference>
+														<Reference Name="SourceContextObject">
+															<ObjectRef Name="mainTheme_softINTRO" ID="{2629892E-3921-45D9-86D2-728E71502790}" WorkUnitID="{A34694F1-E656-4321-AC2E-27E578728E1B}"/>
+														</Reference>
+													</ReferenceList>
+													<TransitionInfo>
+														<JumpToPlaylistItemRef Name="" ID="{34C71E26-C3B3-4BE5-9D98-0AAE8957670D}"/>
+														<SourceFadeOut>
+															<MusicFade Name="Source Fade-out" ID="{5A55F886-93DA-489D-9F86-0610251A9F33}">
+																<PropertyList>
+																	<Property Name="FadeTime" Type="Real64" Value="0.2"/>
+																	<Property Name="FadeType" Type="int16" Value="1"/>
+																</PropertyList>
+															</MusicFade>
+														</SourceFadeOut>
+														<DestinationFadeIn>
+															<MusicFade Name="Destination Fade-in" ID="{19E53358-9CC8-4470-97F0-AFB3FD8FD4BC}">
+																<PropertyList>
+																	<Property Name="FadeOffset" Type="Real64" Value="-1"/>
+																	<Property Name="FadeTime" Type="Real64" Value="1"/>
+																</PropertyList>
+															</MusicFade>
+														</DestinationFadeIn>
+													</TransitionInfo>
+												</MusicTransition>
+												<MusicTransition Name="Transition" ID="{F452D7E8-D88B-44B5-9019-0F35A7FB53DE}">
+													<PropertyList>
+														<Property Name="DestinationContextType" Type="int16" Value="2"/>
+														<Property Name="DestinationJumpPositionPreset" Type="int16" Value="1"/>
+														<Property Name="DestinationPlaylistJumpTo" Type="int16" Value="1"/>
+														<Property Name="EnableDestinationFadeIn" Type="bool" Value="True"/>
+														<Property Name="EnableSourceFadeOut" Type="bool" Value="True"/>
+														<Property Name="ExitSourceAt" Type="int16" Value="3"/>
+														<Property Name="PlaySourcePostExit" Type="bool" Value="False"/>
+														<Property Name="SourceContextType" Type="int16" Value="2"/>
+													</PropertyList>
+													<ReferenceList>
+														<Reference Name="DestinationContextObject">
+															<ObjectRef Name="Menu" ID="{C31F4DFA-5F23-4A6F-A4F7-D2AA76711154}" WorkUnitID="{A34694F1-E656-4321-AC2E-27E578728E1B}"/>
+														</Reference>
+														<Reference Name="SourceContextObject">
+															<ObjectRef Name="mainTheme_softLOOP" ID="{519D7CC1-78AA-4DB5-9325-5E1FACB53EBF}" WorkUnitID="{A34694F1-E656-4321-AC2E-27E578728E1B}"/>
+														</Reference>
+													</ReferenceList>
+													<TransitionInfo>
+														<JumpToPlaylistItemRef Name="" ID="{89D85C8C-4908-49E5-8E48-0E7DE10FD7B3}"/>
+														<SourceFadeOut>
+															<MusicFade Name="Source Fade-out" ID="{1960AE20-49BB-4446-A4C5-BA409CE3404E}">
+																<PropertyList>
+																	<Property Name="FadeOffset" Type="Real64" Value="1"/>
+																	<Property Name="FadeTime" Type="Real64" Value="0.2"/>
+																	<Property Name="FadeType" Type="int16" Value="1"/>
+																</PropertyList>
+															</MusicFade>
+														</SourceFadeOut>
+														<DestinationFadeIn>
+															<MusicFade Name="Destination Fade-in" ID="{E4BBE848-9AA5-46D2-833C-79EEFEE123EF}">
+																<PropertyList>
+																	<Property Name="FadeOffset" Type="Real64" Value="-1.5"/>
+																	<Property Name="FadeTime" Type="Real64" Value="1"/>
+																</PropertyList>
+															</MusicFade>
+														</DestinationFadeIn>
+													</TransitionInfo>
+												</MusicTransition>
+											</ChildrenList>
+											<TransitionInfo/>
+										</MusicTransition>
 										<MusicTransition Name="ToFoldLevel" ID="{BED0D239-B5B3-4689-9316-596548F04358}">
 											<PropertyList>
 												<Property Name="IsFolder" Type="bool" Value="True"/>
@@ -68,7 +177,6 @@
 												<MusicTransition Name="Transition" ID="{805B83CE-5D9D-404C-9EC3-6C7386DD2A11}">
 													<PropertyList>
 														<Property Name="DestinationContextType" Type="int16" Value="2"/>
-														<Property Name="DestinationPlaylistJumpTo" Type="int16" Value="1"/>
 														<Property Name="EnableDestinationFadeIn" Type="bool" Value="True"/>
 														<Property Name="EnableSourceFadeOut" Type="bool" Value="True"/>
 														<Property Name="ExitSourceAt" Type="int16" Value="0"/>
@@ -148,7 +256,7 @@
 														<Property Name="DestinationPlaylistJumpTo" Type="int16" Value="1"/>
 														<Property Name="EnableDestinationFadeIn" Type="bool" Value="True"/>
 														<Property Name="EnableSourceFadeOut" Type="bool" Value="True"/>
-														<Property Name="ExitSourceAt" Type="int16" Value="2"/>
+														<Property Name="ExitSourceAt" Type="int16" Value="3"/>
 														<Property Name="PlaySourcePostExit" Type="bool" Value="False"/>
 														<Property Name="SourceContextType" Type="int16" Value="2"/>
 													</PropertyList>
@@ -165,6 +273,7 @@
 														<SourceFadeOut>
 															<MusicFade Name="Source Fade-out" ID="{F3C7553E-C69C-454E-87E6-765604D47CE9}">
 																<PropertyList>
+																	<Property Name="FadeOffset" Type="Real64" Value="1"/>
 																	<Property Name="FadeTime" Type="Real64" Value="0.1"/>
 																	<Property Name="FadeType" Type="int16" Value="1"/>
 																</PropertyList>
@@ -179,114 +288,6 @@
 															</MusicFade>
 														</DestinationFadeIn>
 													</TransitionInfo>
-												</MusicTransition>
-												<MusicTransition Name="ToMenu" ID="{A349E8FB-67D3-4E79-8F71-9199EE38B15B}">
-													<PropertyList>
-														<Property Name="IsFolder" Type="bool" Value="True"/>
-													</PropertyList>
-													<ChildrenList>
-														<MusicTransition Name="Transition" ID="{F8B87507-408F-4734-90E4-04BEEB4C06DF}">
-															<PropertyList>
-																<Property Name="DestinationContextType" Type="int16" Value="2"/>
-																<Property Name="DestinationJumpPositionPreset" Type="int16" Value="1"/>
-																<Property Name="DestinationPlaylistJumpTo" Type="int16" Value="1"/>
-																<Property Name="EnableDestinationFadeIn" Type="bool" Value="True"/>
-																<Property Name="EnableSourceFadeOut" Type="bool" Value="True"/>
-																<Property Name="ExitSourceAt" Type="int16" Value="2"/>
-																<Property Name="PlaySourcePostExit" Type="bool" Value="False"/>
-																<Property Name="SourceContextType" Type="int16" Value="2"/>
-															</PropertyList>
-															<ReferenceList>
-																<Reference Name="DestinationContextObject">
-																	<ObjectRef Name="Menu" ID="{C31F4DFA-5F23-4A6F-A4F7-D2AA76711154}" WorkUnitID="{A34694F1-E656-4321-AC2E-27E578728E1B}"/>
-																</Reference>
-																<Reference Name="SourceContextObject">
-																	<ObjectRef Name="mainTheme_softINTRO" ID="{2629892E-3921-45D9-86D2-728E71502790}" WorkUnitID="{A34694F1-E656-4321-AC2E-27E578728E1B}"/>
-																</Reference>
-															</ReferenceList>
-															<TransitionInfo>
-																<JumpToPlaylistItemRef Name="" ID="{34C71E26-C3B3-4BE5-9D98-0AAE8957670D}"/>
-																<SourceFadeOut>
-																	<MusicFade Name="Source Fade-out" ID="{5A55F886-93DA-489D-9F86-0610251A9F33}">
-																		<PropertyList>
-																			<Property Name="FadeTime" Type="Real64" Value="0.2"/>
-																			<Property Name="FadeType" Type="int16" Value="1"/>
-																		</PropertyList>
-																	</MusicFade>
-																</SourceFadeOut>
-																<DestinationFadeIn>
-																	<MusicFade Name="Destination Fade-in" ID="{19E53358-9CC8-4470-97F0-AFB3FD8FD4BC}">
-																		<PropertyList>
-																			<Property Name="FadeOffset" Type="Real64" Value="-1"/>
-																			<Property Name="FadeTime" Type="Real64" Value="1"/>
-																		</PropertyList>
-																	</MusicFade>
-																</DestinationFadeIn>
-															</TransitionInfo>
-														</MusicTransition>
-														<MusicTransition Name="Transition" ID="{F452D7E8-D88B-44B5-9019-0F35A7FB53DE}">
-															<PropertyList>
-																<Property Name="DestinationContextType" Type="int16" Value="2"/>
-																<Property Name="DestinationJumpPositionPreset" Type="int16" Value="1"/>
-																<Property Name="DestinationPlaylistJumpTo" Type="int16" Value="1"/>
-																<Property Name="EnableDestinationFadeIn" Type="bool" Value="True"/>
-																<Property Name="EnableSourceFadeOut" Type="bool" Value="True"/>
-																<Property Name="ExitSourceAt" Type="int16" Value="2"/>
-																<Property Name="PlaySourcePostExit" Type="bool" Value="False"/>
-																<Property Name="SourceContextType" Type="int16" Value="2"/>
-															</PropertyList>
-															<ReferenceList>
-																<Reference Name="DestinationContextObject">
-																	<ObjectRef Name="Menu" ID="{C31F4DFA-5F23-4A6F-A4F7-D2AA76711154}" WorkUnitID="{A34694F1-E656-4321-AC2E-27E578728E1B}"/>
-																</Reference>
-																<Reference Name="SourceContextObject">
-																	<ObjectRef Name="mainTheme_softLOOP" ID="{519D7CC1-78AA-4DB5-9325-5E1FACB53EBF}" WorkUnitID="{A34694F1-E656-4321-AC2E-27E578728E1B}"/>
-																</Reference>
-															</ReferenceList>
-															<TransitionInfo>
-																<JumpToPlaylistItemRef Name="" ID="{89D85C8C-4908-49E5-8E48-0E7DE10FD7B3}"/>
-																<SourceFadeOut>
-																	<MusicFade Name="Source Fade-out" ID="{1960AE20-49BB-4446-A4C5-BA409CE3404E}">
-																		<PropertyList>
-																			<Property Name="FadeTime" Type="Real64" Value="0.1"/>
-																			<Property Name="FadeType" Type="int16" Value="1"/>
-																		</PropertyList>
-																	</MusicFade>
-																</SourceFadeOut>
-																<DestinationFadeIn>
-																	<MusicFade Name="Destination Fade-in" ID="{E4BBE848-9AA5-46D2-833C-79EEFEE123EF}">
-																		<PropertyList>
-																			<Property Name="FadeOffset" Type="Real64" Value="-1"/>
-																			<Property Name="FadeTime" Type="Real64" Value="1"/>
-																		</PropertyList>
-																	</MusicFade>
-																</DestinationFadeIn>
-															</TransitionInfo>
-														</MusicTransition>
-														<MusicTransition Name="Transition" ID="{0F7B4174-86CA-47C5-AED2-3BF64E498811}">
-															<PropertyList>
-																<Property Name="DestinationContextType" Type="int16" Value="2"/>
-																<Property Name="EnableSourceFadeOut" Type="bool" Value="True"/>
-																<Property Name="ExitSourceAt" Type="int16" Value="0"/>
-															</PropertyList>
-															<ReferenceList>
-																<Reference Name="DestinationContextObject">
-																	<ObjectRef Name="Menu" ID="{C31F4DFA-5F23-4A6F-A4F7-D2AA76711154}" WorkUnitID="{A34694F1-E656-4321-AC2E-27E578728E1B}"/>
-																</Reference>
-															</ReferenceList>
-															<TransitionInfo>
-																<SourceFadeOut>
-																	<MusicFade Name="Source Fade-out" ID="{1DC8D08A-D61F-4708-8B1D-B355FAD149F5}">
-																		<PropertyList>
-																			<Property Name="FadeTime" Type="Real64" Value="0.1"/>
-																			<Property Name="FadeType" Type="int16" Value="1"/>
-																		</PropertyList>
-																	</MusicFade>
-																</SourceFadeOut>
-															</TransitionInfo>
-														</MusicTransition>
-													</ChildrenList>
-													<TransitionInfo/>
 												</MusicTransition>
 											</ChildrenList>
 											<TransitionInfo/>
@@ -1530,7 +1531,7 @@
 															<PropertyList>
 																<Property Name="EndTrimOffset" Type="Real64" Value="7200"/>
 																<Property Name="FadeInMode" Type="int16" Value="0"/>
-																<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																<Property Name="FadeOutDuration" Type="Real64" Value="294.111398044251"/>
 															</PropertyList>
 															<AudioSourceRef Name="MX_LOSE" ID="{F5050CB1-3BEC-40AC-A403-71B180295A0A}"/>
 														</MusicClip>
@@ -1555,7 +1556,7 @@
 						</MusicSegment>
 						<MusicSegment Name="Win" ID="{78088224-5E2C-4F49-990C-B4DE93E8440A}" ShortID="229706700">
 							<PropertyList>
-								<Property Name="EndPosition" Type="Real64" Value="7200"/>
+								<Property Name="EndPosition" Type="Real64" Value="10650"/>
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
@@ -1598,11 +1599,70 @@
 													<ObjectList Name="Clips">
 														<MusicClip Name="MX_WIN" ID="{0C8BF50A-44DB-449D-82B2-0DA16E7EEA62}">
 															<PropertyList>
-																<Property Name="EndTrimOffset" Type="Real64" Value="7200"/>
+																<Property Name="EndTrimOffset" Type="Real64" Value="6450"/>
 																<Property Name="FadeInMode" Type="int16" Value="0"/>
-																<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																<Property Name="FadeOutDuration" Type="Real64" Value="1146.42522161949"/>
 															</PropertyList>
 															<AudioSourceRef Name="MX_WIN" ID="{D22E5E23-AFBA-44FF-9FCD-1843244D92D6}"/>
+															<PropertyCurveList>
+																<PropertyCurve PropertyName="Highpass">
+																	<Curve Name="" ID="{E0435C15-7FFA-4688-BAC8-C61A62C3E83A}">
+																		<PropertyList>
+																			<Property Name="Flags" Type="int32" Value="1"/>
+																		</PropertyList>
+																		<PointList>
+																			<Point>
+																				<XPos>0</XPos>
+																				<YPos>0</YPos>
+																				<Flags>5</Flags>
+																			</Point>
+																			<Point>
+																				<XPos>6.45</XPos>
+																				<YPos>0</YPos>
+																				<Flags>37</Flags>
+																			</Point>
+																		</PointList>
+																	</Curve>
+																</PropertyCurve>
+																<PropertyCurve PropertyName="Lowpass">
+																	<Curve Name="" ID="{7CC61FA8-4D43-4CC3-B37E-0C909BFB9EF2}">
+																		<PropertyList>
+																			<Property Name="Flags" Type="int32" Value="1"/>
+																		</PropertyList>
+																		<PointList>
+																			<Point>
+																				<XPos>0</XPos>
+																				<YPos>0</YPos>
+																				<Flags>5</Flags>
+																			</Point>
+																			<Point>
+																				<XPos>6.45</XPos>
+																				<YPos>0</YPos>
+																				<Flags>37</Flags>
+																			</Point>
+																		</PointList>
+																	</Curve>
+																</PropertyCurve>
+																<PropertyCurve PropertyName="Volume">
+																	<Curve Name="" ID="{8C30A10D-37FF-45D0-AEE9-CB82C4AC3274}">
+																		<PropertyList>
+																			<Property Name="Flags" Type="int32" Value="3"/>
+																		</PropertyList>
+																		<PointList>
+																			<Point>
+																				<XPos>0</XPos>
+																				<YPos>0</YPos>
+																				<Flags>5</Flags>
+																			</Point>
+																			<Point>
+																				<XPos>6.45</XPos>
+																				<YPos>0</YPos>
+																				<Flags>37</Flags>
+																			</Point>
+																		</PointList>
+																	</Curve>
+																</PropertyCurve>
+															</PropertyCurveList>
 														</MusicClip>
 													</ObjectList>
 												</ObjectLists>
@@ -1785,6 +1845,210 @@
 						<ActiveSource Name="WHSH_Wood Whoosh Slicing 01_PSE_ODE_SMh32" ID="{2462B803-4C14-4A2B-85CE-3058040DB0A3}" Platform="Linked"/>
 					</ActiveSourceList>
 				</Sound>
+				<Folder Name="UI" ID="{DBEC86A2-952D-4240-9E4E-5D6ABB5AAC77}" ShortID="82805464">
+					<ChildrenList>
+						<RandomSequenceContainer Name="MainMenuSelect" ID="{AF87693A-D925-4CEB-9947-9E60592FEF79}" ShortID="761918641">
+							<PropertyList>
+								<Property Name="Lowpass" Type="int16">
+									<ValueList>
+										<Value>5</Value>
+									</ValueList>
+									<ModifierList>
+										<ModifierInfo>
+											<Modifier Name="" ID="{B36E39DC-8549-49DD-94A9-5737C3CBAEFB}">
+												<PropertyList>
+													<Property Name="Enabled" Type="bool" Value="True"/>
+													<Property Name="Max" Type="Real64" Value="4"/>
+												</PropertyList>
+											</Modifier>
+										</ModifierInfo>
+									</ModifierList>
+								</Property>
+								<Property Name="Pitch" Type="int32">
+									<ModifierList>
+										<ModifierInfo>
+											<Modifier Name="" ID="{53BCE5AF-DFA6-4260-AE72-FD36B7AE7231}">
+												<PropertyList>
+													<Property Name="Enabled" Type="bool" Value="True"/>
+													<Property Name="Max" Type="Real64" Value="100"/>
+													<Property Name="Min" Type="Real64" Value="-100"/>
+												</PropertyList>
+											</Modifier>
+										</ModifierInfo>
+									</ModifierList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{27A99372-CB67-4916-AF17-D30902E2B362}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{61536535-147B-468A-8F3E-289CD0D8DF37}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="SFX_OpenBookpage01" ID="{8D949410-042A-4DE6-9236-4C8B0AFA0312}" ShortID="363728140">
+									<PropertyList>
+										<Property Name="Pitch" Type="int32">
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{A6AA7D93-7F49-45D0-9BF4-891F1599367B}"/>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{27A99372-CB67-4916-AF17-D30902E2B362}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{61536535-147B-468A-8F3E-289CD0D8DF37}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="SFX_OpenBookpage01" ID="{03D25E97-12F7-4E9F-956C-B5E63EE0F521}">
+											<Language>SFX</Language>
+											<AudioFile>SFX_OpenBookpage01.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="514606697"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="SFX_OpenBookpage01" ID="{03D25E97-12F7-4E9F-956C-B5E63EE0F521}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="SFX_OpenBookpage02" ID="{BCC3FFBC-E5EC-4EC0-8470-3E782FD58CC2}" ShortID="355938068">
+									<PropertyList>
+										<Property Name="Pitch" Type="int32">
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{B8BDE358-DAE8-408C-978B-1AA1869A2C85}"/>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{27A99372-CB67-4916-AF17-D30902E2B362}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{61536535-147B-468A-8F3E-289CD0D8DF37}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="SFX_OpenBookpage02" ID="{536C915D-1C15-415B-8815-DAE53D2F94E3}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>SFX_OpenBookpage02.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="667100378"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="SFX_OpenBookpage02" ID="{536C915D-1C15-415B-8815-DAE53D2F94E3}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="SFX_OpenBookpage03" ID="{CB8E9FBA-52E0-4FB4-9755-1D7EDEF74E4B}" ShortID="633291560">
+									<PropertyList>
+										<Property Name="Pitch" Type="int32">
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{C752CE79-0C8D-48F6-89CD-EC58597F8050}"/>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{27A99372-CB67-4916-AF17-D30902E2B362}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{61536535-147B-468A-8F3E-289CD0D8DF37}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="SFX_OpenBookpage03" ID="{DC9B31D3-6DE3-4FF4-BEC8-A979E86EF0EF}">
+											<Language>SFX</Language>
+											<AudioFile>SFX_OpenBookpage03.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="363011958"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="SFX_OpenBookpage03" ID="{DC9B31D3-6DE3-4FF4-BEC8-A979E86EF0EF}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="SFX_OpenBookpage04" ID="{21B5E599-7BE9-49FA-86E4-65B48DC3F392}" ShortID="733405355">
+									<PropertyList>
+										<Property Name="Pitch" Type="int32">
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{C37621E3-9CC5-4CB4-B745-5A57C5AA3FE7}"/>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{27A99372-CB67-4916-AF17-D30902E2B362}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{61536535-147B-468A-8F3E-289CD0D8DF37}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="SFX_OpenBookpage04" ID="{7F7CF139-F10B-4BC2-B86F-FCF668531E4E}">
+											<Language>SFX</Language>
+											<AudioFile>SFX_OpenBookpage04.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="370056555"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="SFX_OpenBookpage04" ID="{7F7CF139-F10B-4BC2-B86F-FCF668531E4E}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="SFX_OpenBookpage05" ID="{848361B6-A27E-4116-890B-70E4F0B86057}" ShortID="852749984">
+									<PropertyList>
+										<Property Name="Pitch" Type="int32">
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{4DC6901D-122E-4E82-9D57-62950E693DA0}"/>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{27A99372-CB67-4916-AF17-D30902E2B362}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{61536535-147B-468A-8F3E-289CD0D8DF37}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="SFX_OpenBookpage05" ID="{7509C9AD-508F-4D14-9CA6-610BAB0E844F}">
+											<Language>SFX</Language>
+											<AudioFile>SFX_OpenBookpage05.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="25202423"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="SFX_OpenBookpage05" ID="{7509C9AD-508F-4D14-9CA6-610BAB0E844F}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</RandomSequenceContainer>
+					</ChildrenList>
+				</Folder>
 			</ChildrenList>
 		</WorkUnit>
 	</Containers>
