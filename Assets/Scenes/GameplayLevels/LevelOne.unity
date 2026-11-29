@@ -3796,6 +3796,10 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: -50
       objectReference: {fileID: 0}
+    - target: {fileID: 2761910629256939057, guid: aab8dc5b08ec67742a214c5b1dc05ece, type: 3}
+      propertyPath: mainMenuTimeLoad
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 3800843044665151128, guid: aab8dc5b08ec67742a214c5b1dc05ece, type: 3}
       propertyPath: m_AnchorMax.y
       value: 1
