@@ -27,17 +27,6 @@
 								</Action>
 							</ChildrenList>
 						</Event>
-						<Event Name="Landing_character" ID="{1BD35A79-4065-4A2F-A9BB-67194E27B2E1}">
-							<ChildrenList>
-								<Action Name="" ID="{3E08C09E-183A-42CD-A287-3AC58623DE16}" ShortID="49358349">
-									<ReferenceList>
-										<Reference Name="Target">
-											<ObjectRef Name="SFX_LANDING_V2" ID="{A6AF9015-F156-41A4-95A0-103E3E59AED8}" WorkUnitID="{EDA905B6-B650-44E5-A032-A63C4979B815}"/>
-										</Reference>
-									</ReferenceList>
-								</Action>
-							</ChildrenList>
-						</Event>
 						<Event Name="Steps" ID="{17FEE182-0336-469D-BFAF-AD719469A638}">
 							<ChildrenList>
 								<Action Name="" ID="{4A2C35E3-17F3-44CB-840F-881113036EAC}" ShortID="777494440">
@@ -110,6 +99,17 @@
 								</Event>
 							</ChildrenList>
 						</Folder>
+						<Event Name="Landing_character" ID="{FA5FFD86-7CAD-4439-A948-5AD9057038B4}">
+							<ChildrenList>
+								<Action Name="" ID="{302F1C57-B9EF-4F17-AFC6-B1DDEAC0D066}" ShortID="47908957">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SFX_LANDING_V2" ID="{A6AF9015-F156-41A4-95A0-103E3E59AED8}" WorkUnitID="{EDA905B6-B650-44E5-A032-A63C4979B815}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
 					</ChildrenList>
 				</Folder>
 				<Folder Name="OBJECTS" ID="{0FCA3118-45F6-46D0-A532-511697D88C68}" ShortID="373453263">

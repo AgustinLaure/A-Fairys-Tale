@@ -519,7 +519,7 @@
 								</Property>
 								<Property Name="Volume" Type="Real64">
 									<ValueList>
-										<Value>-6</Value>
+										<Value>-3</Value>
 									</ValueList>
 								</Property>
 							</PropertyList>
@@ -567,6 +567,11 @@
 										</ModifierInfo>
 									</ModifierList>
 								</Property>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>6</Value>
+									</ValueList>
+								</Property>
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
@@ -579,7 +584,7 @@
 							<ChildrenList>
 								<AudioFileSource Name="SFX_LANDING_V2" ID="{9472889D-9C9E-4458-B8F6-1847F94DB247}">
 									<PropertyList>
-										<Property Name="FadeInDuration" Type="Real64" Value="0.01667"/>
+										<Property Name="FadeInDuration" Type="Real64" Value="0.01284"/>
 										<Property Name="FadeOutDuration" Type="Real64" Value="0.27589"/>
 										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
 										<Property Name="TrimEnd" Type="Real64" Value="0.49764"/>
