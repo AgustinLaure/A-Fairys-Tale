@@ -9,6 +9,8 @@ public class GameManager : MonoSingleton<GameManager>
 
     private LevelManager activeLevelManager;
 
+    private EventBus eventBus;
+
     public LevelManager levelManager { get { return activeLevelManager; } }
     public LevelData levelData { get { return activeLevelData; } }
 
@@ -17,6 +19,11 @@ public class GameManager : MonoSingleton<GameManager>
     public Action OnSceneChangeStart;
 
     public LoadingScreen loadingScreen;
+
+    private void Start()
+    {
+        eventBus = ServiceLocator.Instance.GetService<EventBus>();
+    }
 
     public void SetActiveLevelManager(LevelManager levelManager)
     {
@@ -51,8 +58,7 @@ public class GameManager : MonoSingleton<GameManager>
 
         Debug.Log("Started level " + activeLevelData.levelName);
 
-
-        LoadScene(activeLevelData.sceneName, (activeLevelData.GetLevelType() == LevelType.Gameplay) ? GameplayLevelManager.extraLevelLoadTime : 0.0f);
+        LoadScene(activeLevelData.sceneName, (activeLevelData.GetLevelType() == LevelType.Gameplay) ? GameplayLevelManager.extraLevelLoadTime : GameplayLevelManager.extraLevelLoadTime * 0.7f);
     }
 
     public void LoadScene(string name, float loadTime = 0.0f)
@@ -83,15 +89,36 @@ public class GameManager : MonoSingleton<GameManager>
         AsyncOperation operation = SceneManager.LoadSceneAsync(name);
         loadingScreen.Show();
 
+        eventBus.Raise<OnPause>(true);
+
+        Time.timeScale = 0f;
+
+        bool hasRaisedEvent = false;
+
         while (!operation.isDone)
         {
             float progress = Mathf.Clamp01(operation.progress / 0.9f);
 
             loadingScreen.UpdateProgress(progress);
 
+            if (!hasRaisedEvent && progress > 0.2f)
+            {
+                eventBus.Raise<OnSceneLoaded>(name);
+                hasRaisedEvent = true;
+            }
+
             yield return null;
         }
 
         loadingScreen.Hide();
+
+        while (loadingScreen.WaitForLoadingCoroutine != null)
+        {
+            yield return null;
+        }
+
+        Time.timeScale = 1f;
+
+        eventBus.Raise<OnPause>(false);
     }
 }

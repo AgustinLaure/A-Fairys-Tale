@@ -339,23 +339,11 @@
 								</Sound>
 							</ChildrenList>
 						</RandomSequenceContainer>
-						<RandomSequenceContainer Name="FAILED_CRAFTING" ID="{AEECDAA6-57AF-4775-8691-A187932A355E}" ShortID="481110941">
+						<RandomSequenceContainer Name="Bag" ID="{89F1744D-9DFD-4213-8B28-37F83336880F}" ShortID="646000351">
 							<PropertyList>
-								<Property Name="MaxSoundPerInstance" Type="int16">
+								<Property Name="Volume" Type="Real64">
 									<ValueList>
-										<Value>1</Value>
-									</ValueList>
-								</Property>
-								<Property Name="Pitch" Type="int32">
-									<ModifierList>
-										<ModifierInfo>
-											<Modifier Name="" ID="{2E9826CE-3947-452E-8027-4CC983C7117A}"/>
-										</ModifierInfo>
-									</ModifierList>
-								</Property>
-								<Property Name="UseMaxSoundPerInstance" Type="bool">
-									<ValueList>
-										<Value>True</Value>
+										<Value>12</Value>
 									</ValueList>
 								</Property>
 							</PropertyList>
@@ -368,7 +356,7 @@
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
-								<Sound Name="SFX_FAILED_CRAFTING" ID="{325C7A7B-B0A1-4186-AEBA-594816BA1D5C}" ShortID="443016312">
+								<Sound Name="BAG3" ID="{E13F4F70-1DF0-4DFA-9D76-97C3B9D5715E}" ShortID="617617603">
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{27A99372-CB67-4916-AF17-D30902E2B362}"/>
@@ -378,24 +366,24 @@
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
-										<AudioFileSource Name="SFX_FAILED_CRAFTING" ID="{BD5D4CD4-E106-4FE2-B2A6-836CDFAB2162}">
+										<AudioFileSource Name="BAG3" ID="{CCEE7902-3A35-4FAD-8126-F031895F0851}">
 											<PropertyList>
-												<Property Name="FadeOutDuration" Type="Real64" Value="1.842"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.4051"/>
+												<Property Name="LoopBegin" Type="Real64" Value="0"/>
 												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
-												<Property Name="TrimEnd" Type="Real64" Value="2.21101"/>
 											</PropertyList>
 											<Language>SFX</Language>
-											<AudioFile>SFX_FAILED_CRAFTING.wav</AudioFile>
+											<AudioFile>BAG3.wav</AudioFile>
 											<MediaIDList>
-												<MediaID ID="5107588"/>
+												<MediaID ID="62111257"/>
 											</MediaIDList>
 										</AudioFileSource>
 									</ChildrenList>
 									<ActiveSourceList>
-										<ActiveSource Name="SFX_FAILED_CRAFTING" ID="{BD5D4CD4-E106-4FE2-B2A6-836CDFAB2162}" Platform="Linked"/>
+										<ActiveSource Name="BAG3" ID="{CCEE7902-3A35-4FAD-8126-F031895F0851}" Platform="Linked"/>
 									</ActiveSourceList>
 								</Sound>
-								<Sound Name="SFX_FAILED_CRAFTING2" ID="{7EE2EF4E-8D46-4517-9B45-1C8F4CD291BB}" ShortID="625973174">
+								<Sound Name="BAG1" ID="{07BC2374-C75B-45AC-A589-4E5A22A5368E}" ShortID="903552884">
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{27A99372-CB67-4916-AF17-D30902E2B362}"/>
@@ -405,25 +393,106 @@
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
-										<AudioFileSource Name="SFX_FAILED_CRAFTING2" ID="{902F2418-379A-4464-8F53-05A91DDDB970}">
+										<AudioFileSource Name="BAG1" ID="{A3F5CCD7-A2CF-4A46-8C54-684B321F5070}">
 											<PropertyList>
-												<Property Name="FadeOutDuration" Type="Real64" Value="1.43611"/>
+												<Property Name="FadeInDuration" Type="Real64" Value="0.0182"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.46551"/>
 												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
-												<Property Name="TrimEnd" Type="Real64" Value="1.74709"/>
 											</PropertyList>
 											<Language>SFX</Language>
-											<AudioFile>SFX_FAILED_CRAFTING2.wav</AudioFile>
+											<AudioFile>BAG1.wav</AudioFile>
 											<MediaIDList>
-												<MediaID ID="580291203"/>
+												<MediaID ID="1025942802"/>
 											</MediaIDList>
 										</AudioFileSource>
 									</ChildrenList>
 									<ActiveSourceList>
-										<ActiveSource Name="SFX_FAILED_CRAFTING2" ID="{902F2418-379A-4464-8F53-05A91DDDB970}" Platform="Linked"/>
+										<ActiveSource Name="BAG1" ID="{A3F5CCD7-A2CF-4A46-8C54-684B321F5070}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="BAG2" ID="{06EAE677-A6F8-4120-AF53-A9F0E55235C1}" ShortID="11364899">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{27A99372-CB67-4916-AF17-D30902E2B362}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{61536535-147B-468A-8F3E-289CD0D8DF37}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="BAG2" ID="{1A38E11C-ED4C-45DE-919F-B693FBA9B60C}">
+											<PropertyList>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.23479"/>
+												<Property Name="LoopBegin" Type="Real64" Value="0"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>BAG2.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="836302109"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="BAG2" ID="{1A38E11C-ED4C-45DE-919F-B693FBA9B60C}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="BAG4" ID="{0E236990-1CDC-40EA-BA12-AEF37B349ADC}" ShortID="635006679">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{27A99372-CB67-4916-AF17-D30902E2B362}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{61536535-147B-468A-8F3E-289CD0D8DF37}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="BAG4" ID="{B24859E5-0A6F-4C1F-9E19-81DC21DED86F}">
+											<PropertyList>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.35055"/>
+												<Property Name="LoopBegin" Type="Real64" Value="0"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>BAG4.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="607147343"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="BAG4" ID="{B24859E5-0A6F-4C1F-9E19-81DC21DED86F}" Platform="Linked"/>
 									</ActiveSourceList>
 								</Sound>
 							</ChildrenList>
 						</RandomSequenceContainer>
+						<Sound Name="Craft" ID="{2E411996-46B4-4950-A355-C81368BB0C76}" ShortID="3130724">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{27A99372-CB67-4916-AF17-D30902E2B362}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{61536535-147B-468A-8F3E-289CD0D8DF37}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="SFX_WINGSSHAKE v2" ID="{87F44ED0-D01A-4073-95A4-DAA1D504C938}">
+									<PropertyList>
+										<Property Name="FadeOutDuration" Type="Real64" Value="0.14984"/>
+										<Property Name="LoopBegin" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>SFX_WINGSSHAKE v2.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="92140405"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="SFX_WINGSSHAKE v2" ID="{87F44ED0-D01A-4073-95A4-DAA1D504C938}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
 					</ChildrenList>
 				</Folder>
 				<Folder Name="HADA" ID="{EEBFAFD6-7E53-4747-B959-D9B683F56359}" ShortID="97754833">
@@ -1062,7 +1131,7 @@
 								</Reference>
 							</ReferenceList>
 						</Sound>
-						<BlendContainer Name="PAPERPLANE" ID="{20618218-8AE6-412F-9358-8877F695B4C3}" ShortID="169953198">
+						<BlendContainer Name="ThrowPlane" ID="{20618218-8AE6-412F-9358-8877F695B4C3}" ShortID="169953198">
 							<PropertyList>
 								<Property Name="Volume" Type="Real64">
 									<ValueList>
