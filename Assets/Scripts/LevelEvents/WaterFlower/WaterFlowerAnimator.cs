@@ -66,6 +66,8 @@ public class WaterFlowerAnimator : MonoBehaviour
     {
         ServiceLocator serviceLocator = ServiceLocator.Instance;
         eventBus = serviceLocator.GetService<EventBus>();
+        eventBus.Subscribe<OnWin>((Action)HandleEnd);
+        eventBus.Subscribe<OnLose>((Action)HandleEnd);
 
         Phase1 phase1State = new Phase1(this);
         eventBus.Subscribe<OnWaterFlowerKnocked>((Action)phase1State.OnKnock);
@@ -103,6 +105,11 @@ public class WaterFlowerAnimator : MonoBehaviour
         fsm = new FSM(states);
 
         fsm.SetInitialState(typeof(Phase1));
+    }
+
+    private void HandleEnd()
+    {
+        enabled = false;
     }
 
     private void Update()
@@ -304,8 +311,8 @@ public class WaterFlowerAnimator : MonoBehaviour
 
             if (!hasRaisedLoseEvent && loseTimer >= birdAnimator.phase3ToLoseTime)
             {
-                birdAnimator.eventBus.Raise<OnLose>();
                 hasRaisedLoseEvent = true;
+                birdAnimator.eventBus.Raise<OnLose>();
             }
         }
 
