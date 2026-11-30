@@ -31,6 +31,7 @@ namespace AK
         static const AkUniqueID MX = 1685527054U;
         static const AkUniqueID NARRATOR = 3272864290U;
         static const AkUniqueID OBJECT_PICKUP = 3492552507U;
+        static const AkUniqueID PAGEFLIP = 2880955877U;
         static const AkUniqueID PAPERPLANE = 610481649U;
         static const AkUniqueID PAPERPLANE_HIT = 759833779U;
         static const AkUniqueID PLANE_CHANGE = 2344998400U;
@@ -40,7 +41,6 @@ namespace AK
         static const AkUniqueID UI_FILTER = 2465147784U;
         static const AkUniqueID UI_HOVER = 2118900976U;
         static const AkUniqueID UI_OPEN = 3282376362U;
-        static const AkUniqueID UI_PAGECHANGE = 3944791791U;
         static const AkUniqueID UP_ARROW = 2763948644U;
     } // namespace EVENTS
 
@@ -54,8 +54,10 @@ namespace AK
             {
                 static const AkUniqueID FOLDING = 488247572U;
                 static const AkUniqueID GAMEPLAY = 89505537U;
+                static const AkUniqueID LOSE = 221232726U;
                 static const AkUniqueID MENU = 2607556080U;
                 static const AkUniqueID NONE = 748895195U;
+                static const AkUniqueID WIN = 979765101U;
             } // namespace STATE
         } // namespace MX_STATE
 

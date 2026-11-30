@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{701ECBBD-9C7B-4030-8CDB-749EE5D1C7B9}",
     "Language": "SFX",
-    "Hash": "{B15F07E0-FC4D-751E-3229-D5896A741B53}",
+    "Hash": "{2C2E1405-2BB8-5280-0A06-C7C6DD617103}",
     "ObjectPath": "Init",
     "ShortName": "Init",
     "Path": "Init.bnk",
@@ -56,6 +56,12 @@
         "GUID": "{279DAC17-DB17-4913-BA9F-E97CF482C945}"
        },
        {
+        "Id": "221232726",
+        "Name": "Lose",
+        "ObjectPath": "\\States\\Solar\\MX_State\\Lose",
+        "GUID": "{B2F52190-EFC8-4E78-8355-D4D6F50CFAEF}"
+       },
+       {
         "Id": "488247572",
         "Name": "Folding",
         "ObjectPath": "\\States\\Solar\\MX_State\\Folding",
@@ -68,6 +74,12 @@
         "GUID": "{6C329C88-665A-435A-9F54-C7CF9BBF1DB6}"
        },
        {
+        "Id": "979765101",
+        "Name": "Win",
+        "ObjectPath": "\\States\\Solar\\MX_State\\Win",
+        "GUID": "{B1764BCB-8166-4844-BF41-B05DD84D8789}"
+       },
+       {
         "Id": "2607556080",
         "Name": "Menu",
         "ObjectPath": "\\States\\Solar\\MX_State\\Menu",
@@ -78,6 +90,6 @@
     ]
    }
   ],
-  "FileHash": "{E59B3006-EDEE-642F-8EB5-8CEE1E7752CA}"
+  "FileHash": "{89C1BDAD-9EA6-8A80-BCF7-3A43B4F761BB}"
  }
 }

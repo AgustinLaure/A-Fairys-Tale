@@ -3,8 +3,10 @@ State Group	ID	Name			Wwise Object Path	Notes
 
 State	ID	Name	State Group			Notes
 	89505537	Gameplay	MX_State			
+	221232726	Lose	MX_State			
 	488247572	Folding	MX_State			
 	748895195	None	MX_State			
+	979765101	Win	MX_State			
 	2607556080	Menu	MX_State			
 
 Audio Bus	ID	Name			Wwise Object Path	Notes

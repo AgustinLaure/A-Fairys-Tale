@@ -10,7 +10,17 @@
 				<Folder Name="UI" ID="{82B7A5D2-7DEB-4519-BF80-34FD3936A1DC}" ShortID="371631947">
 					<ChildrenList>
 						<Event Name="UI_filter" ID="{148E3FC3-D58B-4B75-9686-18E65A310789}"/>
-						<Event Name="UI_pagechange" ID="{2F80DB29-CF7A-400C-B09B-2E96F0D39899}"/>
+						<Event Name="PageFlip" ID="{2F80DB29-CF7A-400C-B09B-2E96F0D39899}">
+							<ChildrenList>
+								<Action Name="" ID="{C1E8EFC0-28C6-4848-B0FA-BEC9A0D13783}" ShortID="469717302">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="MainMenuButton" ID="{AF87693A-D925-4CEB-9947-9E60592FEF79}" WorkUnitID="{A34694F1-E656-4321-AC2E-27E578728E1B}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
 						<Event Name="UI_click" ID="{037E0EDB-75D4-414A-9EA6-1936391632FD}"/>
 						<Event Name="UI_hover" ID="{491A539D-B88E-42CB-AECD-0E4331A2F95C}"/>
 						<Event Name="UI_open" ID="{34DFCCC8-89A7-4E41-86F5-29BCF8810D2D}"/>
