@@ -48,7 +48,7 @@ public class LevelManager : MonoBehaviour
 
     public void GoToNextLevel()
     {
-        if(levelData.nextLevel == null)
+        if (levelData.nextLevel == null)
         {
             Debug.LogError("No next level selected for this level manager!");
         }
