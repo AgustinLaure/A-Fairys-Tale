@@ -27,7 +27,7 @@ This is a game being developed by students from <a href="https://www.imagecampus
 - **Nicolás Comparato** - *QA*
 - **Luis Ganga Alonso** - *QA*
 - **Agustina Mailen Islas** - *QA*
-- **Canderlaria Pedriel Montes** - *QA*
+- **Candelaria Pedriel Montes** - *QA*
 - **Maximiliano Pola** - *QA*
 - **Luis Carlos Soucre Venezuela** - *QA*
 
