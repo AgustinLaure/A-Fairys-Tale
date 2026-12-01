@@ -84,34 +84,4 @@ public class GameManager : MonoSingleton<GameManager>
             //unmute logic
         }
     }
-
-    IEnumerator LoadSceneAsync(string name)
-    {
-        AsyncOperation operation = SceneManager.LoadSceneAsync(name);
-        loadingScreen.Show();
-
-        eventBus.Raise<OnPause>(true);
-
-        Time.timeScale = 0f;
-
-        while (!operation.isDone)
-        {
-            float progress = Mathf.Clamp01(operation.progress / 0.9f);
-
-            loadingScreen.UpdateProgress(progress);
-
-            yield return null;
-        }
-
-        loadingScreen.Hide();
-
-        while (loadingScreen.WaitForLoadingCoroutine != null)
-        {
-            yield return null;
-        }
-
-        Time.timeScale = 1f;
-
-        eventBus.Raise<OnPause>(false);
-    }
 }
