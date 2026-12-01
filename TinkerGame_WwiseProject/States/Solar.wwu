@@ -13,6 +13,14 @@
 						<State Name="Lose" ID="{B2F52190-EFC8-4E78-8355-D4D6F50CFAEF}"/>
 					</ChildrenList>
 				</StateGroup>
+				<StateGroup Name="AmbianceLayer" ID="{6621AA84-461F-4944-8D0E-EEA15B00A47B}">
+					<ChildrenList>
+						<State Name="None" ID="{1AFDE506-2B40-48C6-A7BA-98B8F49E5190}"/>
+						<State Name="Layer0" ID="{D42185ED-294D-47D0-A8E7-8FAD8C336B7A}"/>
+						<State Name="Layer1" ID="{7DE74338-59B9-463B-8FD6-C748619F22F6}"/>
+						<State Name="Layer2" ID="{C6F34F33-BA6E-4BE7-B0BB-49AEDF31CA7C}"/>
+					</ChildrenList>
+				</StateGroup>
 			</ChildrenList>
 		</WorkUnit>
 	</States>
