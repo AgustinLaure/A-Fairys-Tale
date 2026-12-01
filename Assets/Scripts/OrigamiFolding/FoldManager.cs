@@ -67,6 +67,8 @@ public class FoldManager : MonoSingleton<FoldManager>
         IsFlipping = false;
         IsLevelActive = true;
 
+        paperMaterial.color = currentFigure.colorPaper;
+
         foreach (var face in activeFaces)
         {
             if (face != null) Destroy(face.gameObject);
