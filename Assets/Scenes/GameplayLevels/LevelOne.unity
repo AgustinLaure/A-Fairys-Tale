@@ -1841,6 +1841,34 @@ MonoBehaviour:
     idInternal: 0
     valueGuidInternal: 
     WwiseObjectReference: {fileID: 11400000, guid: 1a5da9225f172364e9888cd6d4a26810, type: 2}
+--- !u!114 &251104254
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 251104250}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fdc758e981afa2743b23a5d99adcbb98, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CraftSFX
+  craftUp:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: d316f9a97d37d7d439b2f54a3eeb00d0, type: 2}
+  craftDown:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 5869ab8ce52debd499003717c5b1219f, type: 2}
+  craftLeft:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 040e537b74658704cb541d91e7baf909, type: 2}
+  craftRight:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 8598a9f25f1499b4da217e608d65f760, type: 2}
 --- !u!1001 &256853647
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -8927,6 +8955,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 3928817397006454078, guid: 3451fa684b66210438445686bb62aced, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 5476181119961727974, guid: 3451fa684b66210438445686bb62aced, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.17123
@@ -12013,6 +12045,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 6052420212933365123, guid: 64563a84c39897644811cfcd217abd0a, type: 3}
       insertIndex: -1
       addedObject: {fileID: 251104253}
+    - targetCorrespondingSourceObject: {fileID: 6052420212933365123, guid: 64563a84c39897644811cfcd217abd0a, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 251104254}
   m_SourcePrefab: {fileID: 100100000, guid: 64563a84c39897644811cfcd217abd0a, type: 3}
 --- !u!1 &1621342808
 GameObject:
