@@ -97,6 +97,6 @@ public class PauseManager : MonoBehaviour
     public void OnExit()
     {
         BootStrapper.OnReset();
-        ServiceLocator.Instance.GetService<GameManager>().LoadScene("MainMenu");
+        SceneLoader.Instance.LoadScene("MainMenu");
     }
 }
