@@ -784,54 +784,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 166504087}
   m_CullTransparentMesh: 1
---- !u!1 &215818018
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 215818020}
-  - component: {fileID: 215818019}
-  m_Layer: 0
-  m_Name: SceneLoader
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &215818019
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 215818018}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a4bbf52c0d941de498a2d872311c3261, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SceneLoader
-  dontDestroyOnLoad: 1
-  loadingScreen: {fileID: 0}
-  transitionManager: {fileID: 0}
---- !u!4 &215818020
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 215818018}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: -0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 1653397163}
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &279126073
 GameObject:
   m_ObjectHideFlags: 0
@@ -1567,17 +1519,6 @@ CanvasGroup:
   m_Interactable: 1
   m_BlocksRaycasts: 1
   m_IgnoreParentGroups: 0
---- !u!114 &511850355 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 3928817397006454078, guid: 3451fa684b66210438445686bb62aced, type: 3}
-  m_PrefabInstance: {fileID: 1487070041}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5789a21cab1f7f64e91831c06bf28bc7, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::LoadingScreen
 --- !u!1 &587584871
 GameObject:
   m_ObjectHideFlags: 0
@@ -4025,79 +3966,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Button
---- !u!1001 &1487070041
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 215818020}
-    m_Modifications:
-    - target: {fileID: 3928817397006454078, guid: 3451fa684b66210438445686bb62aced, type: 3}
-      propertyPath: m_Enabled
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 5476181119961727974, guid: 3451fa684b66210438445686bb62aced, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 128.79878
-      objectReference: {fileID: 0}
-    - target: {fileID: 5476181119961727974, guid: 3451fa684b66210438445686bb62aced, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5476181119961727974, guid: 3451fa684b66210438445686bb62aced, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: -403.2099
-      objectReference: {fileID: 0}
-    - target: {fileID: 5476181119961727974, guid: 3451fa684b66210438445686bb62aced, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 5476181119961727974, guid: 3451fa684b66210438445686bb62aced, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5476181119961727974, guid: 3451fa684b66210438445686bb62aced, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5476181119961727974, guid: 3451fa684b66210438445686bb62aced, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5476181119961727974, guid: 3451fa684b66210438445686bb62aced, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5476181119961727974, guid: 3451fa684b66210438445686bb62aced, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5476181119961727974, guid: 3451fa684b66210438445686bb62aced, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7486547146936388033, guid: 3451fa684b66210438445686bb62aced, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7763126905733465470, guid: 3451fa684b66210438445686bb62aced, type: 3}
-      propertyPath: m_Name
-      value: LoadingScreen
-      objectReference: {fileID: 0}
-    - target: {fileID: 7763126905733465470, guid: 3451fa684b66210438445686bb62aced, type: 3}
-      propertyPath: m_IsActive
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 8390720818692748932, guid: 3451fa684b66210438445686bb62aced, type: 3}
-      propertyPath: m_sharedMaterial
-      value: 
-      objectReference: {fileID: -1044127021470210141, guid: 743a38b56630e4b46916ca2e7a9b6bf0, type: 2}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 3451fa684b66210438445686bb62aced, type: 3}
 --- !u!1 &1553042012
 GameObject:
   m_ObjectHideFlags: 0
@@ -4182,11 +4050,6 @@ RectTransform:
 CanvasGroup:
   m_CorrespondingSourceObject: {fileID: 7460270951893627830, guid: 35e6a9f5db3cb464e94df0ffb1357c12, type: 3}
   m_PrefabInstance: {fileID: 4845970885977339756}
-  m_PrefabAsset: {fileID: 0}
---- !u!4 &1653397163 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 5476181119961727974, guid: 3451fa684b66210438445686bb62aced, type: 3}
-  m_PrefabInstance: {fileID: 1487070041}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &1662577682
 GameObject:
@@ -4315,52 +4178,6 @@ MonoBehaviour:
   m_ShadowLayerMask: 1
   m_RenderingLayers: 1
   m_ShadowRenderingLayers: 1
---- !u!1 &1750286147
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1750286149}
-  - component: {fileID: 1750286148}
-  m_Layer: 0
-  m_Name: PageTransitionManager
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &1750286148
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1750286147}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: cc9f40292190171429d0f288a132718f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PageTransitionManager
-  dontDestroyOnLoad: 1
-  pageTransitionPrefab: {fileID: 3338912139305983762, guid: 67a912115cb0b0843b819ea4a79c0ca6, type: 3}
---- !u!4 &1750286149
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1750286147}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: -0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1809044284
 GameObject:
   m_ObjectHideFlags: 0
@@ -5595,7 +5412,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameManager
   dontDestroyOnLoad: 1
-  loadingScreen: {fileID: 511850355}
+  loadingScreen: {fileID: 0}
 --- !u!114 &2547865579808398289 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 8687949384716523069, guid: 49b3d3659692f794aa36d97c9e55d612, type: 3}
@@ -6457,8 +6274,6 @@ SceneRoots:
   - {fileID: 1868948357}
   - {fileID: 1662577684}
   - {fileID: 4044293382245519262}
-  - {fileID: 215818020}
-  - {fileID: 1750286149}
   - {fileID: 1925599934}
   - {fileID: 1248113187}
   - {fileID: 658762531}

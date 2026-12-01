@@ -16,32 +16,41 @@ public class PageTransitionManager : MonoSingleton<PageTransitionManager>
         ServiceLocator.Instance.AddServiceAsGameObject<PageTransitionManager>(this);
     }
 
-    public Coroutine StartTransition(Action onFirstPageReady = null)
+    public Coroutine StartTransition(Action onFirstPageReady = null, IEnumerator betweenCaptures = null)
     {
         if (IsTransitioning || pageTransitionPrefab == null)
         {
             if (pageTransitionPrefab == null)
-                Debug.LogError($"PageTransition prefab is not assigned on '{gameObject.name}'.", this);
+            {
+                Debug.LogError("[PageTransitionManager] PageTransition prefab is not assigned.", this);
+            }
+
             onFirstPageReady?.Invoke();
-            return null;
+            return betweenCaptures != null ? StartCoroutine(betweenCaptures) : null;
         }
 
-        return StartCoroutine(TransitionRoutine(onFirstPageReady));
+        return StartCoroutine(TransitionRoutine(onFirstPageReady, betweenCaptures));
     }
 
-    private IEnumerator TransitionRoutine(Action onFirstPageReady)
+    private IEnumerator TransitionRoutine(Action onFirstPageReady, IEnumerator betweenCaptures)
     {
         IsTransitioning = true;
         OnTransitionStart?.Invoke();
 
         PageTransition activeTransition = Instantiate(pageTransitionPrefab, transform);
-        Camera sceneCamera = FindActiveSceneCamera(activeTransition.TransitionCamera);
 
         yield return activeTransition.CaptureFirstPage();
-        activeTransition.CaptureSecondPage(sceneCamera);
-
-        activeTransition.BeginSwap(sceneCamera);
+        activeTransition.BeginSwap(null);
         onFirstPageReady?.Invoke();
+
+        if (betweenCaptures != null)
+        {
+            yield return StartCoroutine(betweenCaptures);
+        }
+
+        Camera sceneCamera = FindActiveSceneCamera(activeTransition.TransitionCamera);
+        activeTransition.CaptureSecondPage(sceneCamera);
+        activeTransition.BeginSwap(sceneCamera);
 
         yield return activeTransition.PlayTransition();
 
