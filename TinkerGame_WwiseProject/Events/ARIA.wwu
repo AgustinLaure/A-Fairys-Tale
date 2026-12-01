@@ -153,7 +153,7 @@
 								<Action Name="" ID="{C6C7336A-20D0-46C7-9474-E11DB77FD1F0}" ShortID="66317410">
 									<ReferenceList>
 										<Reference Name="Target">
-											<ObjectRef Name="AMB LVL1" ID="{B63652B2-4899-4240-A869-E64B4454D2C9}" WorkUnitID="{EDA905B6-B650-44E5-A032-A63C4979B815}"/>
+											<ObjectRef Name="AMB1" ID="{B63652B2-4899-4240-A869-E64B4454D2C9}" WorkUnitID="{EDA905B6-B650-44E5-A032-A63C4979B815}"/>
 										</Reference>
 									</ReferenceList>
 								</Action>
