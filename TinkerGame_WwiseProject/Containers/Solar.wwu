@@ -491,9 +491,18 @@
 											<ChildrenList>
 												<MusicTransition Name="Transition" ID="{92BA2A9D-1851-4A49-BCAE-C1E4E64E1661}">
 													<PropertyList>
+														<Property Name="EnableDestinationFadeIn" Type="bool" Value="True"/>
 														<Property Name="PlayDestinationPreEntry" Type="bool" Value="False"/>
 													</PropertyList>
-													<TransitionInfo/>
+													<TransitionInfo>
+														<DestinationFadeIn>
+															<MusicFade Name="Destination Fade-in" ID="{EB88E9E3-B2C4-44CD-B127-0ABCE88B07D9}">
+																<PropertyList>
+																	<Property Name="FadeTime" Type="Real64" Value="1"/>
+																</PropertyList>
+															</MusicFade>
+														</DestinationFadeIn>
+													</TransitionInfo>
 												</MusicTransition>
 											</ChildrenList>
 											<TransitionInfo/>
@@ -931,9 +940,14 @@
 											<ChildrenList>
 												<MusicTransition Name="Transition" ID="{45F1A43E-498C-42A3-8ACF-6169FCD0AA94}">
 													<PropertyList>
+														<Property Name="EnableDestinationFadeIn" Type="bool" Value="True"/>
 														<Property Name="PlayDestinationPreEntry" Type="bool" Value="False"/>
 													</PropertyList>
-													<TransitionInfo/>
+													<TransitionInfo>
+														<DestinationFadeIn>
+															<MusicFade Name="Destination Fade-in" ID="{8B4A7083-4B5A-45EC-A89F-4834904A341F}"/>
+														</DestinationFadeIn>
+													</TransitionInfo>
 												</MusicTransition>
 											</ChildrenList>
 											<TransitionInfo/>
@@ -1347,7 +1361,20 @@
 											</PropertyList>
 											<ChildrenList>
 												<MusicTransition Name="Transition" ID="{0C12C457-63A3-4200-A47B-5C5C975A0975}">
-													<TransitionInfo/>
+													<PropertyList>
+														<Property Name="EnableDestinationFadeIn" Type="bool" Value="True"/>
+														<Property Name="PlayDestinationPreEntry" Type="bool" Value="False"/>
+													</PropertyList>
+													<TransitionInfo>
+														<DestinationFadeIn>
+															<MusicFade Name="Destination Fade-in" ID="{A814950D-C692-4CCF-BD95-BEB660D4B4AC}">
+																<PropertyList>
+																	<Property Name="FadeCurve" Type="int16" Value="7"/>
+																	<Property Name="FadeTime" Type="Real64" Value="1"/>
+																</PropertyList>
+															</MusicFade>
+														</DestinationFadeIn>
+													</TransitionInfo>
 												</MusicTransition>
 											</ChildrenList>
 											<TransitionInfo/>

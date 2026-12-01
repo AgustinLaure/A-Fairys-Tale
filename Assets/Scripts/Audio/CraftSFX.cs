@@ -8,6 +8,9 @@ public class CraftSFX : MonoBehaviour
     private EventBus eventBus;
 
     public AK.Wwise.Event craftUp;
+    public AK.Wwise.Event craftDown;
+    public AK.Wwise.Event craftLeft;
+    public AK.Wwise.Event craftRight;
 
     void Start()
     {
@@ -23,5 +26,18 @@ public class CraftSFX : MonoBehaviour
         {
             craftUp.Post(gameObject);
         }
+        if (Craft.move == Move.Down)
+        {
+            craftDown.Post(gameObject);
+        }
+        if (Craft.move == Move.Right)
+        {
+            craftRight.Post(gameObject);
+        }
+        if (Craft.move == Move.Left)
+        {
+            craftLeft.Post(gameObject);
+        }
+
     }
 }

@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6828d441fcde57344b94e894e03c3670, type: 3}
+  m_Name: 09E0467C-ECF8-4F78-94F0-92542D29EAB2
+  m_EditorClassIdentifier: AK.Wwise.Unity.API.WwiseTypes::WwiseEventReference
+  objectName: Down_arrow
+  id: 2769177551
+  guid: 09E0467C-ECF8-4F78-94F0-92542D29EAB2
+  IsInUserDefinedSoundBank: 0

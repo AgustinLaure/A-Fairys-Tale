@@ -6,6 +6,13 @@
 				<Folder Name="FAIRY" ID="{A336EA97-F795-41DC-BCD7-3AD1F36C8A86}" ShortID="696403800">
 					<ChildrenList>
 						<Event Name="Bag" ID="{17ED814D-3DC4-4BD2-94C5-8C02670C7F36}">
+							<PropertyList>
+								<Property Name="InstanceLimit" Type="int16">
+									<ValueList>
+										<Value>1</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
 							<ChildrenList>
 								<Action Name="" ID="{0FBEC85F-B64F-4287-8454-D5E71ABA0C51}" ShortID="378192694">
 									<ReferenceList>
@@ -17,6 +24,13 @@
 							</ChildrenList>
 						</Event>
 						<Event Name="Jump" ID="{27BBF5CD-C26A-434D-AC5C-E030D6A84701}">
+							<PropertyList>
+								<Property Name="InstanceLimit" Type="int16">
+									<ValueList>
+										<Value>1</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
 							<ChildrenList>
 								<Action Name="" ID="{5AD878A3-4E27-4E7C-A7F2-98A5308B1234}" ShortID="100926606">
 									<ReferenceList>
@@ -28,6 +42,13 @@
 							</ChildrenList>
 						</Event>
 						<Event Name="Steps" ID="{17FEE182-0336-469D-BFAF-AD719469A638}">
+							<PropertyList>
+								<Property Name="InstanceLimit" Type="int16">
+									<ValueList>
+										<Value>1</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
 							<ChildrenList>
 								<Action Name="" ID="{4A2C35E3-17F3-44CB-840F-881113036EAC}" ShortID="777494440">
 									<ReferenceList>
@@ -100,6 +121,13 @@
 							</ChildrenList>
 						</Folder>
 						<Event Name="Landing_character" ID="{FA5FFD86-7CAD-4439-A948-5AD9057038B4}">
+							<PropertyList>
+								<Property Name="InstanceLimit" Type="int16">
+									<ValueList>
+										<Value>1</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
 							<ChildrenList>
 								<Action Name="" ID="{302F1C57-B9EF-4F17-AFC6-B1DDEAC0D066}" ShortID="47908957">
 									<ReferenceList>

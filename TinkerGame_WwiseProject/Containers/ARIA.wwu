@@ -39,6 +39,11 @@
 							<ChildrenList>
 								<Sound Name="SFX_CRAFT_DO3" ID="{7F486124-106C-40BA-998B-C2CAB543C882}" ShortID="232392390">
 									<PropertyList>
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>3</Value>
+											</ValueList>
+										</Property>
 										<Property Name="Weight" Type="Real64">
 											<ValueList>
 												<Value>60</Value>
@@ -67,6 +72,13 @@
 									</ActiveSourceList>
 								</Sound>
 								<Sound Name="SFX_CRAFT_DO3_STRONG" ID="{81D99327-4EAE-4234-8488-24A7F744D8E5}" ShortID="889124796">
+									<PropertyList>
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>-5</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{27A99372-CB67-4916-AF17-D30902E2B362}"/>
@@ -122,6 +134,11 @@
 							<ChildrenList>
 								<Sound Name="SFX_CRAFT_DO4" ID="{AE309F86-1D03-44B6-AF5A-66FDF80E7760}" ShortID="172615796">
 									<PropertyList>
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>3</Value>
+											</ValueList>
+										</Property>
 										<Property Name="Weight" Type="Real64">
 											<ValueList>
 												<Value>60</Value>
@@ -150,6 +167,13 @@
 									</ActiveSourceList>
 								</Sound>
 								<Sound Name="SFX_CRAFT_DO4_STRONG" ID="{561E8991-E9F6-4F77-B811-72FC99B28CDB}" ShortID="180880827">
+									<PropertyList>
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>-3</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{27A99372-CB67-4916-AF17-D30902E2B362}"/>
@@ -205,6 +229,11 @@
 							<ChildrenList>
 								<Sound Name="SFX_CRAFT_FA3" ID="{9FA7387B-D550-474D-8B56-E80C56E40B41}" ShortID="651422190">
 									<PropertyList>
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>3</Value>
+											</ValueList>
+										</Property>
 										<Property Name="Weight" Type="Real64">
 											<ValueList>
 												<Value>60</Value>
@@ -233,6 +262,13 @@
 									</ActiveSourceList>
 								</Sound>
 								<Sound Name="SFX_CRAFT_FA3_STRONG" ID="{1962DFA5-72CD-4CC7-8358-3E7D2671A571}" ShortID="823535037">
+									<PropertyList>
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>-5</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{27A99372-CB67-4916-AF17-D30902E2B362}"/>
@@ -288,6 +324,11 @@
 							<ChildrenList>
 								<Sound Name="SFX_CRAFT_LAb3" ID="{A09BE4D6-A96B-436E-84DF-1E55E0A9E659}" ShortID="170997288">
 									<PropertyList>
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>3</Value>
+											</ValueList>
+										</Property>
 										<Property Name="Weight" Type="Real64">
 											<ValueList>
 												<Value>60</Value>
@@ -316,6 +357,13 @@
 									</ActiveSourceList>
 								</Sound>
 								<Sound Name="SFX_CRAFT_LAb3_STRONG" ID="{5DD781E9-84AD-4A48-BD42-79FB0BE6C6D9}" ShortID="903267828">
+									<PropertyList>
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>-3</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{27A99372-CB67-4916-AF17-D30902E2B362}"/>
@@ -554,6 +602,19 @@
 						</Sound>
 						<Sound Name="SFX_LANDING_V2" ID="{A6AF9015-F156-41A4-95A0-103E3E59AED8}" ShortID="967187830">
 							<PropertyList>
+								<Property Name="IgnoreParentMaxSoundInstance" Type="bool" Value="True"/>
+								<Property Name="InitialDelay" Type="Real64">
+									<ValueList>
+										<Value>0.2</Value>
+									</ValueList>
+								</Property>
+								<Property Name="IsGlobalLimit" Type="int16" Value="1"/>
+								<Property Name="MaxReachedBehavior" Type="int16" Value="1"/>
+								<Property Name="MaxSoundPerInstance" Type="int16">
+									<ValueList>
+										<Value>1</Value>
+									</ValueList>
+								</Property>
 								<Property Name="Pitch" Type="int32">
 									<ModifierList>
 										<ModifierInfo>
@@ -566,6 +627,11 @@
 											</Modifier>
 										</ModifierInfo>
 									</ModifierList>
+								</Property>
+								<Property Name="UseMaxSoundPerInstance" Type="bool">
+									<ValueList>
+										<Value>True</Value>
+									</ValueList>
 								</Property>
 								<Property Name="Volume" Type="Real64">
 									<ValueList>
@@ -586,8 +652,7 @@
 									<PropertyList>
 										<Property Name="FadeInDuration" Type="Real64" Value="0.01284"/>
 										<Property Name="FadeOutDuration" Type="Real64" Value="0.27589"/>
-										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
-										<Property Name="TrimEnd" Type="Real64" Value="0.49764"/>
+										<Property Name="LoopBegin" Type="Real64" Value="0"/>
 									</PropertyList>
 									<Language>SFX</Language>
 									<AudioFile>SFX_LANDING_V2.wav</AudioFile>
@@ -1276,7 +1341,7 @@
 										</Property>
 										<Property Name="InitialDelay" Type="Real64">
 											<ValueList>
-												<Value>1</Value>
+												<Value>0.5</Value>
 											</ValueList>
 										</Property>
 										<Property Name="Pitch" Type="int32">
@@ -1365,7 +1430,6 @@
 						</Sound>
 					</ChildrenList>
 				</Folder>
-				<Folder Name="UI" ID="{8CE4484E-45F3-4610-81D0-510A3B3A5E09}" ShortID="864868225"/>
 			</ChildrenList>
 		</WorkUnit>
 	</Containers>
