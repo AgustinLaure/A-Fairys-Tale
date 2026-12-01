@@ -9,6 +9,8 @@ public class GameManager : MonoSingleton<GameManager>
 
     private LevelManager activeLevelManager;
 
+    private EventBus eventBus;
+
     public LevelManager levelManager { get { return activeLevelManager; } }
     public LevelData levelData { get { return activeLevelData; } }
 
@@ -17,6 +19,11 @@ public class GameManager : MonoSingleton<GameManager>
     public Action OnSceneChangeStart;
 
     public LoadingScreen loadingScreen;
+
+    protected override void OnAwaken()
+    {
+        ServiceLocator.Instance.AddServiceAsGameObject<GameManager>(this);
+    }
 
     public void SetActiveLevelManager(LevelManager levelManager)
     {
@@ -52,17 +59,17 @@ public class GameManager : MonoSingleton<GameManager>
         Debug.Log("Started level " + activeLevelData.levelName);
 
 
-        LoadScene(activeLevelData.sceneName, (activeLevelData.GetLevelType() == LevelType.Gameplay) ? GameplayLevelManager.extraLevelLoadTime : 0.0f);
+        ServiceLocator.Instance.GetService<SceneLoader>().LoadScene(activeLevelData.sceneName, (activeLevelData.GetLevelType() == LevelType.Gameplay) ? GameplayLevelManager.extraLevelLoadTime : 0.0f);
     }
 
-    public void LoadScene(string name, float loadTime = 0.0f)
-    {
-        Debug.Log("Load scene: " + name);
+    //public void LoadScene(string name, float loadTime = 0.0f)
+    //{
+    //    Debug.Log("Load scene: " + name);
 
-        loadingScreen.extraLoadTime = loadTime;
+    //    loadingScreen.extraLoadTime = loadTime;
 
-        StartCoroutine(LoadSceneAsync(name));
-    }
+    //    StartCoroutine(LoadSceneAsync(name));
+    //}
 
     public void HandleToggleMute()
     {
@@ -76,22 +83,5 @@ public class GameManager : MonoSingleton<GameManager>
         {
             //unmute logic
         }
-    }
-
-    IEnumerator LoadSceneAsync(string name)
-    {
-        AsyncOperation operation = SceneManager.LoadSceneAsync(name);
-        loadingScreen.Show();
-
-        while (!operation.isDone)
-        {
-            float progress = Mathf.Clamp01(operation.progress / 0.9f);
-
-            loadingScreen.UpdateProgress(progress);
-
-            yield return null;
-        }
-
-        loadingScreen.Hide();
     }
 }

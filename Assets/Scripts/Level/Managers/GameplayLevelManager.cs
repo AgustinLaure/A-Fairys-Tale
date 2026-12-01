@@ -6,10 +6,8 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.Rendering;
 
-
 public class GameplayLevelManager : LevelManager
 {
-
     [SerializeField] private SortingGroup playerSortingGroup;
 
     [SerializeField] private GameObject playerGameObject;
@@ -208,7 +206,7 @@ public class GameplayLevelManager : LevelManager
             rb.position = layers[currentLayerIndex].GetPropRespawnTransform().position;
             rb.linearVelocity = Vector3.zero;
             rb.angularVelocity = Vector3.zero;
-            rb.rotation = Quaternion.identity;
+            rb.rotation = Quaternion.AngleAxis(UnityEngine.Random.Range(0, 360), Vector3.forward);
         }
     }
 

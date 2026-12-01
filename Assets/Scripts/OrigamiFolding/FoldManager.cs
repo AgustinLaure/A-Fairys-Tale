@@ -37,9 +37,11 @@ public class FoldManager : MonoSingleton<FoldManager>
     private List<ShapeRenderer> previewRenderers = new List<ShapeRenderer>();
 
     public OrigamiFigure GetCurrentFigure() { return currentFigure; }
+
     public void SetCurrentFigure(OrigamiFigure figure) 
     { 
         currentFigure = figure;
+        Debug.Log("name is: " + currentFigure.figureName);
         nameText.text = currentFigure.figureName;
     }
 
@@ -64,6 +66,8 @@ public class FoldManager : MonoSingleton<FoldManager>
         currentObjectiveIndex = 0;
         IsFlipping = false;
         IsLevelActive = true;
+
+        paperMaterial.color = currentFigure.colorPaper;
 
         foreach (var face in activeFaces)
         {

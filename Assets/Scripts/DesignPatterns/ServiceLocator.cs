@@ -29,30 +29,27 @@ public class ServiceLocator : Singleton<ServiceLocator>
        AddService(gO.GetComponent<T>());
    }
 
-    public void AddServiceAsGameObject<T>(Func<object[], bool> function, object[] param = null) where T : MonoBehaviour
+    public void AddServiceAsGameObject<T>(T instance = null) where T : MonoBehaviour
     {
         Debug.Log("Add Game object as service");
 
-        GameObject gameObjectHandle = new GameObject();
-        gameObjectHandle.name = typeof(T).ToString();
+        GameObject gameObjectHandle;
+        T service;
+        if (instance)
+        {
+            gameObjectHandle = instance.gameObject;
+            service = instance;
+        }
+        else
+        {
+            gameObjectHandle = new GameObject();
+            gameObjectHandle.name = typeof(T).ToString();
+            service = gameObjectHandle.AddComponent<T>();
+        }
         UnityEngine.Object.DontDestroyOnLoad(gameObjectHandle);
-
-        T service = gameObjectHandle.AddComponent<T>();
 
         AddService(service);
 
-        if (function == null) return;
-
-        if (param == null)
-        {
-            Debug.LogWarning($"{gameObjectHandle.name} had null params!");
-            return;
-        }
-
-        if (function(param))
-        {
-            Debug.LogWarning($"{gameObjectHandle.name} couldn't run function");
-        }
         return;
     }
 

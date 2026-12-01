@@ -88,7 +88,7 @@ public class ResultManager : MonoBehaviour
 
         while (t < 1)
         {
-            t += Time.deltaTime / fadeTime;
+            t += Time.unscaledDeltaTime / fadeTime;
             newColor.a = t;
             fade.color = newColor;
 
@@ -104,7 +104,7 @@ public class ResultManager : MonoBehaviour
 
         while (t > 0f)
         {
-            t -= Time.deltaTime / unFadeTime;
+            t -= Time.unscaledDeltaTime / unFadeTime;
             newColor.a = t;
             fade.color = newColor;
 
@@ -114,23 +114,28 @@ public class ResultManager : MonoBehaviour
         newColor.a = 0;
         fade.color = newColor;
 
+        Time.timeScale = 0f;
+
         fadeCoroutine = null;
     }
 
     private void HandleMainMenuButton()
     {
+        Time.timeScale = 1f;
         BootStrapper.OnReset();
         SceneManager.LoadSceneAsync(mainMenuSceneName);
     }
 
     private void HandleRestartButton()
     {
+        Time.timeScale = 1f;
         BootStrapper.OnReset();
         SceneManager.LoadSceneAsync(SceneManager.GetActiveScene().name);
     }
 
     private void HandleContinueButton()
     {
+        Time.timeScale = 1f;
         BootStrapper.OnReset();
         ServiceLocator.Instance.GetService<GameManager>().levelManager.GoToNextLevel();
     }
@@ -141,7 +146,7 @@ public class ResultManager : MonoBehaviour
         restartButton.onClick.RemoveListener(HandleRestartButton);
         continueButton.onClick.RemoveListener(HandleContinueButton);
 
-        eventBus.Subscribe<OnWin>((Action)HandleWin);
-        eventBus.Subscribe<OnLose>((Action)HandleLose);
+        eventBus.Unsubscribe<OnWin>((Action)HandleWin);
+        eventBus.Unsubscribe<OnLose>((Action)HandleLose);
     }
 }
