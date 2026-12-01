@@ -367,10 +367,10 @@ MonoBehaviour:
   nextPageImage: {fileID: 3846438026798517532}
   mainTransform: {fileID: 470157467972412675}
   zoomedOutScale: {x: 0.75, y: 0.75, z: 1}
-  zoomOutTime: 1
-  zoomInTime: 1
+  zoomOutTime: 0.5
+  zoomInTime: 0.35
   coverTransform: {fileID: 7427761458866982370}
-  pageAnimationTime: 1
+  pageAnimationTime: 0.75
   endAngle: -180
   transitionWaitTime: 0.25
   coverSlideOffsetX: 0
@@ -662,7 +662,7 @@ Camera:
     y: 0
     width: 1
     height: 1
-  near clip plane: 0.3
+  near clip plane: 50
   far clip plane: 1000
   field of view: 60
   orthographic: 0
