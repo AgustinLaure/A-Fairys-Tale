@@ -14,7 +14,8 @@ public static class BootStrapper
         serviceLocator.AddService(new EventBus());
 
         serviceLocator.AddServiceAsGameObject<InputHandler>(null);
-        serviceLocator.AddServiceAsGameObject<GameManager>(null);
+        //serviceLocator.AddServiceAsGameObject<GameManager>(null);
+        //serviceLocator.AddServiceAsGameObject<SceneLoader>(null);
 
         //CreateMonoSingletonGameObject<CheatManager>();
     }

@@ -1,10 +1,9 @@
 using System;
 using System.Collections;
-using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
-public class PageTransition : MonoBehaviour
+public class PageTransitionUi : MonoBehaviour
 {
     [Header("Page Flip")]
     [SerializeField] private RectTransform coverTransform;

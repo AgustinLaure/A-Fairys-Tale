@@ -18,6 +18,11 @@ public class GameManager : MonoSingleton<GameManager>
 
     public LoadingScreen loadingScreen;
 
+    protected override void OnAwaken()
+    {
+        ServiceLocator.Instance.AddServiceAsGameObject<GameManager>(this);
+    }
+
     public void SetActiveLevelManager(LevelManager levelManager)
     {
         activeLevelManager = levelManager;
@@ -52,17 +57,17 @@ public class GameManager : MonoSingleton<GameManager>
         Debug.Log("Started level " + activeLevelData.levelName);
 
 
-        LoadScene(activeLevelData.sceneName, (activeLevelData.GetLevelType() == LevelType.Gameplay) ? GameplayLevelManager.extraLevelLoadTime : 0.0f);
+        ServiceLocator.Instance.GetService<SceneLoader>().LoadScene(activeLevelData.sceneName, (activeLevelData.GetLevelType() == LevelType.Gameplay) ? GameplayLevelManager.extraLevelLoadTime : 0.0f);
     }
 
-    public void LoadScene(string name, float loadTime = 0.0f)
-    {
-        Debug.Log("Load scene: " + name);
+    //public void LoadScene(string name, float loadTime = 0.0f)
+    //{
+    //    Debug.Log("Load scene: " + name);
 
-        loadingScreen.extraLoadTime = loadTime;
+    //    loadingScreen.extraLoadTime = loadTime;
 
-        StartCoroutine(LoadSceneAsync(name));
-    }
+    //    StartCoroutine(LoadSceneAsync(name));
+    //}
 
     public void HandleToggleMute()
     {
