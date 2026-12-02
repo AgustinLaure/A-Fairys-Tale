@@ -12,6 +12,8 @@ public class LevelManager : MonoBehaviour
 
     public bool IsPaused { get { return isPaused; } }
 
+    public LevelData GetLevelData { get { return levelData; } }
+
 
     public virtual void Awake()
     {

@@ -31,7 +31,6 @@ public class MusicPlayer : MonoBehaviour
 
         eventBus = ServiceLocator.Instance.GetService<EventBus>();
 
-        ChangeState(SceneManager.GetActiveScene().name);
         OnRestart();
     }
     private void Start()
