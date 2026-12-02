@@ -563,7 +563,7 @@ public class PlayerAnimator : MonoBehaviour
 
         public override void Exit()
         {
-
+            playerAnimator.eventBus.Raise<OnPlayerLandAnimStarted>();
         }
     }
 

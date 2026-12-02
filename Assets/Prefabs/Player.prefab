@@ -7578,7 +7578,7 @@ SpriteRenderer:
   m_Size: {x: 10.03, y: 14.01}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 1
+  m_WasSpriteAssigned: 0
   m_SpriteSortPoint: 0
 --- !u!114 &4345442012831366607
 MonoBehaviour:
