@@ -1006,7 +1006,7 @@
 												</Property>
 												<Property Name="Volume" Type="Real64">
 													<ValueList>
-														<Value>-12</Value>
+														<Value>-6</Value>
 													</ValueList>
 												</Property>
 											</PropertyList>
@@ -1071,7 +1071,7 @@
 												</Property>
 												<Property Name="Volume" Type="Real64">
 													<ValueList>
-														<Value>-8</Value>
+														<Value>-12</Value>
 													</ValueList>
 												</Property>
 											</PropertyList>
@@ -1362,6 +1362,23 @@
 							</ReferenceList>
 						</RandomSequenceContainer>
 						<Sound Name="FROG" ID="{761BB785-B183-49B4-B48C-ED4340643FE6}" ShortID="925790667">
+							<PropertyList>
+								<Property Name="Highpass" Type="int16">
+									<ValueList>
+										<Value>40</Value>
+									</ValueList>
+								</Property>
+								<Property Name="Pitch" Type="int32">
+									<ValueList>
+										<Value>-30</Value>
+									</ValueList>
+								</Property>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-3</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{27A99372-CB67-4916-AF17-D30902E2B362}"/>
@@ -1370,6 +1387,24 @@
 									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{61536535-147B-468A-8F3E-289CD0D8DF37}"/>
 								</Reference>
 							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Frog" ID="{E275E7EA-3980-4CFB-B893-0B58B475CACA}">
+									<PropertyList>
+										<Property Name="FadeInDuration" Type="Real64" Value="0.02531"/>
+										<Property Name="FadeOutDuration" Type="Real64" Value="0.12683"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="0.12687"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>Frog.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="90765923"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Frog" ID="{E275E7EA-3980-4CFB-B893-0B58B475CACA}" Platform="Linked"/>
+							</ActiveSourceList>
 						</Sound>
 						<BlendContainer Name="ThrowPlane" ID="{20618218-8AE6-412F-9358-8877F695B4C3}" ShortID="169953198">
 							<PropertyList>
@@ -1564,6 +1599,26 @@
 								<BlendTrack Name="New Blend Track" ID="{CBDBA58D-69DE-4E76-9842-0C81552A858C}" ShortID="275401481"/>
 							</BlendTrackList>
 						</BlendContainer>
+						<RandomSequenceContainer Name="FOX" ID="{E26F2B7A-80C9-4159-8276-E4D2C063E561}" ShortID="221488697">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{27A99372-CB67-4916-AF17-D30902E2B362}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{61536535-147B-468A-8F3E-289CD0D8DF37}"/>
+								</Reference>
+							</ReferenceList>
+						</RandomSequenceContainer>
+						<Sound Name="BUNNY" ID="{78946C2E-F2BC-4100-8A2B-45A4DAD374B1}" ShortID="232830134">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{27A99372-CB67-4916-AF17-D30902E2B362}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{61536535-147B-468A-8F3E-289CD0D8DF37}"/>
+								</Reference>
+							</ReferenceList>
+						</Sound>
 					</ChildrenList>
 				</Folder>
 				<Folder Name="LVL1 NARRATOR" ID="{CD2890D1-D59F-4252-AD77-AC5E2EF3BAA4}" ShortID="175656989">

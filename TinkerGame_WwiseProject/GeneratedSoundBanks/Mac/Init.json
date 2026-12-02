@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{701ECBBD-9C7B-4030-8CDB-749EE5D1C7B9}",
     "Language": "SFX",
-    "Hash": "{8DF94D35-95D2-20F8-B62C-83B5EE75FA0F}",
+    "Hash": "{5E6F8A45-4000-E64E-A70A-E1C0D27C51C0}",
     "ObjectPath": "Init",
     "ShortName": "Init",
     "Path": "Init.bnk",
@@ -40,6 +40,14 @@
       "Name": "Main Audio Bus",
       "ObjectPath": "\\Busses\\Default Work Unit\\Main Audio Bus",
       "GUID": "{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}"
+     }
+    ],
+    "GameParameters": [
+     {
+      "Id": "3671138082",
+      "Name": "New_Game_Parameter",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\New_Game_Parameter",
+      "GUID": "{B5D375E1-9D20-4661-8B3B-97E3FDE5B66F}"
      }
     ],
     "StateGroups": [
@@ -122,6 +130,6 @@
     ]
    }
   ],
-  "FileHash": "{AA3725B0-7A50-8902-EBFF-384FE225FF69}"
+  "FileHash": "{F75F07E0-2DB4-C7F6-D0F6-DECE297BE0F3}"
  }
 }

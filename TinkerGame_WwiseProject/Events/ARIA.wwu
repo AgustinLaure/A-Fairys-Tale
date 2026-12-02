@@ -185,7 +185,17 @@
 								</Action>
 							</ChildrenList>
 						</Event>
-						<Event Name="FROG_SFX" ID="{509B6601-33DC-45FD-9E55-F379DAD99FFD}"/>
+						<Event Name="FROG_SFX" ID="{509B6601-33DC-45FD-9E55-F379DAD99FFD}">
+							<ChildrenList>
+								<Action Name="" ID="{4B1A8370-A654-4893-B684-9FC4AB5102D1}" ShortID="329321301">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="FROG" ID="{761BB785-B183-49B4-B48C-ED4340643FE6}" WorkUnitID="{EDA905B6-B650-44E5-A032-A63C4979B815}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
 						<Event Name="Paperplane" ID="{C04D380D-5415-4E60-8764-402C2B4BC88C}">
 							<ChildrenList>
 								<Action Name="" ID="{A79F3407-739C-47B9-AF2F-1091CC1A8E0A}" ShortID="724777900">

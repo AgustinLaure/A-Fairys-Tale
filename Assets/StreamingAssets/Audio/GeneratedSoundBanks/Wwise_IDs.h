@@ -36,8 +36,10 @@ namespace AK
         static const AkUniqueID PAPERPLANE = 610481649U;
         static const AkUniqueID PAPERPLANE_HIT = 759833779U;
         static const AkUniqueID PLANE_CHANGE = 2344998400U;
+        static const AkUniqueID PLAY_LEVEL1 = 3659125941U;
         static const AkUniqueID RIGHT_ARROW = 497650671U;
         static const AkUniqueID STEPS = 1718617278U;
+        static const AkUniqueID STOP_LEVEL1 = 1761439791U;
         static const AkUniqueID UI_CLICK = 2249769530U;
         static const AkUniqueID UI_FILTER = 2465147784U;
         static const AkUniqueID UI_HOVER = 2118900976U;
@@ -76,6 +78,11 @@ namespace AK
         } // namespace MX_STATE
 
     } // namespace STATES
+
+    namespace GAME_PARAMETERS
+    {
+        static const AkUniqueID NEW_GAME_PARAMETER = 3671138082U;
+    } // namespace GAME_PARAMETERS
 
     namespace BANKS
     {
