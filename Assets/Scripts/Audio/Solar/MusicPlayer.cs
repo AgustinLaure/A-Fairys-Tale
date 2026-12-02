@@ -1,5 +1,7 @@
-using UnityEngine;
 using System;
+using UnityEngine;
+using UnityEngine.SceneManagement;
+
 
 public class MusicPlayer : MonoBehaviour
 {
@@ -28,6 +30,8 @@ public class MusicPlayer : MonoBehaviour
         DontDestroyOnLoad(gameObject);
 
         eventBus = ServiceLocator.Instance.GetService<EventBus>();
+
+        ChangeState(SceneManager.GetActiveScene().name);
         OnRestart();
     }
     private void Start()
@@ -35,21 +39,29 @@ public class MusicPlayer : MonoBehaviour
         serviceLocator = ServiceLocator.Instance;
         eventBus = serviceLocator.GetService<EventBus>();
 
-        MenuState.SetValue();
+        ChangeState(SceneManager.GetActiveScene().name);
         music.Post(gameObject);
     }
+
+    //agregué esto porque noté que no me estaba funcionando bien en el Restart
     private void HandleSceneLoad(OnSceneLoaded data)
     {
-        if (data.sceneName == "MainMenu")
+        ChangeState(data.sceneName);
+    }
+    
+
+    private void ChangeState(string sceneName)
+    {
+        if (sceneName == "MainMenu")
         {
             MenuState.SetValue();
         }
-        else if (data.sceneName.StartsWith("Folding"))
+        else if (sceneName.StartsWith("Folding"))
         {
             FoldState.SetValue();
             Debug.Log("Folding");
         }
-        else if (data.sceneName.StartsWith("Level"))
+        else if (sceneName.StartsWith("Level"))
         {
             PlayState.SetValue();
             eventBus.Subscribe<OnWin>((Action)ChangeToWinState);
@@ -71,6 +83,8 @@ public class MusicPlayer : MonoBehaviour
 
     public void OnRestart()
     {
+        //esto quiza es redundante
+        ChangeState(SceneManager.GetActiveScene().name);
         eventBus.Subscribe<OnSceneLoaded>((Action<OnSceneLoaded>)HandleSceneLoad);
     }
 

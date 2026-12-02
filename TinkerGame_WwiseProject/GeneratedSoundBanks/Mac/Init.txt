@@ -1,7 +1,12 @@
 State Group	ID	Name			Wwise Object Path	Notes
+	3045191520	AmbianceLayer			\Solar\AmbianceLayer	
 	3401741472	MX_State			\Solar\MX_State	
 
 State	ID	Name	State Group			Notes
+	748895195	None	AmbianceLayer			
+	3298531296	Layer0	AmbianceLayer			
+	3298531297	Layer1	AmbianceLayer			
+	3298531298	Layer2	AmbianceLayer			
 	89505537	Gameplay	MX_State			
 	221232726	Lose	MX_State			
 	488247572	Folding	MX_State			

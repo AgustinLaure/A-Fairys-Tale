@@ -881,14 +881,7 @@
 				</Folder>
 				<Folder Name="AMBIENTES" ID="{60157A37-C069-4F16-8A44-26A7B3CDCB0A}" ShortID="265424888">
 					<ChildrenList>
-						<Sound Name="AMB3" ID="{E10A7C64-4E13-4CB1-AFDC-46CD4D10EFEF}" ShortID="581437378">
-							<PropertyList>
-								<Property Name="Volume" Type="Real64">
-									<ValueList>
-										<Value>-12</Value>
-									</ValueList>
-								</Property>
-							</PropertyList>
+						<BlendContainer Name="Level1" ID="{7B18083F-BDB8-4B90-BE69-7757082C9B00}" ShortID="207277457">
 							<ReferenceList>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{27A99372-CB67-4916-AF17-D30902E2B362}"/>
@@ -898,91 +891,14 @@
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
-								<AudioFileSource Name="SFX__AMB1-St" ID="{53FD7FFA-56FE-4065-A36A-7B7D6352885B}">
-									<Language>SFX</Language>
-									<AudioFile>SFX__AMB1-St.wav</AudioFile>
-									<MediaIDList>
-										<MediaID ID="144355519"/>
-									</MediaIDList>
-								</AudioFileSource>
-							</ChildrenList>
-							<ActiveSourceList>
-								<ActiveSource Name="SFX__AMB1-St" ID="{53FD7FFA-56FE-4065-A36A-7B7D6352885B}" Platform="Linked"/>
-							</ActiveSourceList>
-						</Sound>
-						<Sound Name="AMB1" ID="{B63652B2-4899-4240-A869-E64B4454D2C9}" ShortID="370979899">
-							<PropertyList>
-								<Property Name="Highpass" Type="int16">
-									<ValueList>
-										<Value>25</Value>
-									</ValueList>
-								</Property>
-								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
-								<Property Name="Volume" Type="Real64">
-									<ValueList>
-										<Value>-12</Value>
-									</ValueList>
-								</Property>
-							</PropertyList>
-							<ReferenceList>
-								<Reference Name="Conversion">
-									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{27A99372-CB67-4916-AF17-D30902E2B362}"/>
-								</Reference>
-								<Reference Name="OutputBus">
-									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{61536535-147B-468A-8F3E-289CD0D8DF37}"/>
-								</Reference>
-							</ReferenceList>
-							<ChildrenList>
-								<AudioFileSource Name="SFX__AMB2-St" ID="{6F768BEC-26DB-4BAC-A42F-44F7C7E575B5}">
+								<Sound Name="AMB1" ID="{B63652B2-4899-4240-A869-E64B4454D2C9}" ShortID="370979899">
 									<PropertyList>
-										<Property Name="FadeInDuration" Type="Real64" Value="0.93416"/>
-										<Property Name="LoopBegin" Type="Real64" Value="0.96081"/>
-										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
-									</PropertyList>
-									<Language>SFX</Language>
-									<AudioFile>SFX__AMB2-St.wav</AudioFile>
-									<MediaIDList>
-										<MediaID ID="338993078"/>
-									</MediaIDList>
-								</AudioFileSource>
-							</ChildrenList>
-							<ActiveSourceList>
-								<ActiveSource Name="SFX__AMB2-St" ID="{6F768BEC-26DB-4BAC-A42F-44F7C7E575B5}" Platform="Linked"/>
-							</ActiveSourceList>
-						</Sound>
-						<BlendContainer Name="AMB2" ID="{F3D05227-A6AE-4021-92A3-5E1C63DA7F92}" ShortID="217880642">
-							<PropertyList>
-								<Property Name="Volume" Type="Real64">
-									<ValueList>
-										<Value>-11</Value>
-									</ValueList>
-								</Property>
-							</PropertyList>
-							<ReferenceList>
-								<Reference Name="Conversion">
-									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{27A99372-CB67-4916-AF17-D30902E2B362}"/>
-								</Reference>
-								<Reference Name="OutputBus">
-									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{61536535-147B-468A-8F3E-289CD0D8DF37}"/>
-								</Reference>
-							</ReferenceList>
-							<ChildrenList>
-								<Sound Name="LITTLECASCADE" ID="{A75E025D-87AA-4176-893E-1EF5365F0B41}" ShortID="203829860">
-									<PropertyList>
-										<Property Name="3DSpatialization" Type="int16" Value="1"/>
-										<Property Name="EnableAttenuation" Type="bool" Value="False"/>
 										<Property Name="Highpass" Type="int16">
 											<ValueList>
-												<Value>40</Value>
+												<Value>25</Value>
 											</ValueList>
 										</Property>
 										<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
-										<Property Name="OverrideEffect" Type="bool" Value="True"/>
-										<Property Name="Pitch" Type="int32">
-											<ValueList>
-												<Value>-400</Value>
-											</ValueList>
-										</Property>
 										<Property Name="Volume" Type="Real64">
 											<ValueList>
 												<Value>-12</Value>
@@ -998,59 +914,68 @@
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
-										<AudioFileSource Name="Small stream in forest" ID="{7D88BABB-6C84-47D6-B3F6-9E7A4DC3EE94}">
+										<AudioFileSource Name="SFX__AMB2-St" ID="{6F768BEC-26DB-4BAC-A42F-44F7C7E575B5}">
 											<PropertyList>
-												<Property Name="LoopBegin" Type="Real64" Value="1.98273"/>
-												<Property Name="LoopEnd" Type="Real64" Value="8.33068"/>
+												<Property Name="FadeInDuration" Type="Real64" Value="0.93416"/>
+												<Property Name="LoopBegin" Type="Real64" Value="0.96081"/>
 												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
 											</PropertyList>
 											<Language>SFX</Language>
-											<AudioFile>Small stream in forest.wav</AudioFile>
+											<AudioFile>SFX__AMB2-St.wav</AudioFile>
 											<MediaIDList>
-												<MediaID ID="528331367"/>
+												<MediaID ID="338993078"/>
 											</MediaIDList>
 										</AudioFileSource>
 									</ChildrenList>
-									<ObjectLists>
-										<ObjectList Name="Effects">
-											<EffectSlot Name="" ID="{5199C902-C374-4B05-B5F1-356B9475A3BD}" ShortID="59686170">
-												<ReferenceList>
-													<Reference Name="Effect">
-														<Custom>
-															<Effect Name="Parametric EQ (Custom)" ID="{4E924505-F6A4-4ACC-B612-387763C04C03}" ShortID="561686079" PluginName="Wwise Parametric EQ" CompanyID="0" PluginID="105" PluginType="3">
-																<PropertyList>
-																	<Property Name="FrequencyBand1" Type="Real32" Value="834.3045"/>
-																	<Property Name="FrequencyBand2" Type="Real32" Value="10499.31"/>
-																	<Property Name="FrequencyBand3" Type="Real32" Value="2061.215"/>
-																	<Property Name="GainBand1" Type="Real32" Value="-17.53846"/>
-																	<Property Name="GainBand2" Type="Real32" Value="-6.153846"/>
-																	<Property Name="GainBand3" Type="Real32" Value="-3.538461"/>
-																	<Property Name="OnOffBand3" Type="bool" Value="True"/>
-																	<Property Name="QFactorBand2" Type="Real32" Value="0.4"/>
-																	<Property Name="QFactorBand3" Type="Real32" Value="0.5"/>
-																</PropertyList>
-															</Effect>
-														</Custom>
-													</Reference>
-												</ReferenceList>
-											</EffectSlot>
-										</ObjectList>
-									</ObjectLists>
+									<StateInfo>
+										<StateGroupList>
+											<StateGroupInfo>
+												<StateGroupRef Name="AmbianceLayer" ID="{6621AA84-461F-4944-8D0E-EEA15B00A47B}"/>
+												<StateGroupInfo Name="" ID="{74D90D36-E96C-4DD6-81DD-8DEFE2890DDB}" ShortID="767717317"/>
+											</StateGroupInfo>
+										</StateGroupList>
+										<CustomStateList>
+											<CustomState>
+												<StateRef Name="Layer1" ID="{7DE74338-59B9-463B-8FD6-C748619F22F6}"/>
+												<CustomState Name="" ID="{77316F80-1F91-4F4F-9D0F-B54698BE328D}" ShortID="71167133">
+													<PropertyList>
+														<Property Name="Lowpass" Type="int16" Value="-15"/>
+														<Property Name="Volume" Type="Real64" Value="-6"/>
+													</PropertyList>
+												</CustomState>
+											</CustomState>
+											<CustomState>
+												<StateRef Name="Layer0" ID="{D42185ED-294D-47D0-A8E7-8FAD8C336B7A}"/>
+												<CustomState Name="" ID="{4F333215-1953-445C-9157-C60867C62576}" ShortID="146399391"/>
+											</CustomState>
+											<CustomState>
+												<StateRef Name="None" ID="{1AFDE506-2B40-48C6-A7BA-98B8F49E5190}"/>
+												<CustomState Name="" ID="{CF06560A-3E5C-4725-801A-A4E64722C591}" ShortID="835473533">
+													<PropertyList>
+														<Property Name="Volume" Type="Real64" Value="-108"/>
+													</PropertyList>
+												</CustomState>
+											</CustomState>
+											<CustomState>
+												<StateRef Name="Layer2" ID="{C6F34F33-BA6E-4BE7-B0BB-49AEDF31CA7C}"/>
+												<CustomState Name="" ID="{72D6E1C5-CF2F-43E4-B033-07DAC540BFFF}" ShortID="935882037">
+													<PropertyList>
+														<Property Name="Lowpass" Type="int16" Value="-20"/>
+														<Property Name="Volume" Type="Real64" Value="-12"/>
+													</PropertyList>
+												</CustomState>
+											</CustomState>
+										</CustomStateList>
+									</StateInfo>
 									<ActiveSourceList>
-										<ActiveSource Name="Small stream in forest" ID="{7D88BABB-6C84-47D6-B3F6-9E7A4DC3EE94}" Platform="Linked"/>
+										<ActiveSource Name="SFX__AMB2-St" ID="{6F768BEC-26DB-4BAC-A42F-44F7C7E575B5}" Platform="Linked"/>
 									</ActiveSourceList>
 								</Sound>
-								<Sound Name="WINDVege_Macclesfield Forest, Morning, Medium Wind, Trees, Recording 4_JW Audio" ID="{415DAC6E-9736-45CC-B625-E6A487765426}" ShortID="404561877">
+								<BlendContainer Name="AMB2" ID="{F3D05227-A6AE-4021-92A3-5E1C63DA7F92}" ShortID="217880642">
 									<PropertyList>
-										<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
-										<Property Name="Lowpass" Type="int16">
-											<ValueList>
-												<Value>40</Value>
-											</ValueList>
-										</Property>
 										<Property Name="Volume" Type="Real64">
 											<ValueList>
-												<Value>-8</Value>
+												<Value>-11</Value>
 											</ValueList>
 										</Property>
 									</PropertyList>
@@ -1063,23 +988,238 @@
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
-										<AudioFileSource Name="WINDVege_Macclesfield Forest, Morning, Medium Wind, Trees, Recording 4_JW Audio" ID="{C02C2FD8-917F-468B-BC09-948792A086A1}">
+										<Sound Name="LITTLECASCADE" ID="{A75E025D-87AA-4176-893E-1EF5365F0B41}" ShortID="203829860">
 											<PropertyList>
-												<Property Name="FadeInDuration" Type="Real64" Value="0.98556"/>
-												<Property Name="LoopBegin" Type="Real64" Value="30.30559"/>
-												<Property Name="LoopEnd" Type="Real64" Value="125.41093"/>
+												<Property Name="3DSpatialization" Type="int16" Value="1"/>
+												<Property Name="EnableAttenuation" Type="bool" Value="False"/>
+												<Property Name="Highpass" Type="int16">
+													<ValueList>
+														<Value>40</Value>
+													</ValueList>
+												</Property>
+												<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+												<Property Name="OverrideEffect" Type="bool" Value="True"/>
+												<Property Name="Pitch" Type="int32">
+													<ValueList>
+														<Value>-400</Value>
+													</ValueList>
+												</Property>
+												<Property Name="Volume" Type="Real64">
+													<ValueList>
+														<Value>-12</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{27A99372-CB67-4916-AF17-D30902E2B362}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{61536535-147B-468A-8F3E-289CD0D8DF37}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="Small stream in forest" ID="{7D88BABB-6C84-47D6-B3F6-9E7A4DC3EE94}">
+													<PropertyList>
+														<Property Name="LoopBegin" Type="Real64" Value="1.98273"/>
+														<Property Name="LoopEnd" Type="Real64" Value="8.33068"/>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>Small stream in forest.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="528331367"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ObjectLists>
+												<ObjectList Name="Effects">
+													<EffectSlot Name="" ID="{5199C902-C374-4B05-B5F1-356B9475A3BD}" ShortID="59686170">
+														<ReferenceList>
+															<Reference Name="Effect">
+																<Custom>
+																	<Effect Name="Parametric EQ (Custom)" ID="{4E924505-F6A4-4ACC-B612-387763C04C03}" ShortID="561686079" PluginName="Wwise Parametric EQ" CompanyID="0" PluginID="105" PluginType="3">
+																		<PropertyList>
+																			<Property Name="FrequencyBand1" Type="Real32" Value="834.3045"/>
+																			<Property Name="FrequencyBand2" Type="Real32" Value="10499.31"/>
+																			<Property Name="FrequencyBand3" Type="Real32" Value="2061.215"/>
+																			<Property Name="GainBand1" Type="Real32" Value="-17.53846"/>
+																			<Property Name="GainBand2" Type="Real32" Value="-6.153846"/>
+																			<Property Name="GainBand3" Type="Real32" Value="-3.538461"/>
+																			<Property Name="OnOffBand3" Type="bool" Value="True"/>
+																			<Property Name="QFactorBand2" Type="Real32" Value="0.4"/>
+																			<Property Name="QFactorBand3" Type="Real32" Value="0.5"/>
+																		</PropertyList>
+																	</Effect>
+																</Custom>
+															</Reference>
+														</ReferenceList>
+													</EffectSlot>
+												</ObjectList>
+											</ObjectLists>
+											<ActiveSourceList>
+												<ActiveSource Name="Small stream in forest" ID="{7D88BABB-6C84-47D6-B3F6-9E7A4DC3EE94}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="WINDVege_Macclesfield Forest, Morning, Medium Wind, Trees, Recording 4_JW Audio" ID="{415DAC6E-9736-45CC-B625-E6A487765426}" ShortID="404561877">
+											<PropertyList>
+												<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+												<Property Name="Lowpass" Type="int16">
+													<ValueList>
+														<Value>40</Value>
+													</ValueList>
+												</Property>
+												<Property Name="Volume" Type="Real64">
+													<ValueList>
+														<Value>-8</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{27A99372-CB67-4916-AF17-D30902E2B362}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{61536535-147B-468A-8F3E-289CD0D8DF37}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="WINDVege_Macclesfield Forest, Morning, Medium Wind, Trees, Recording 4_JW Audio" ID="{C02C2FD8-917F-468B-BC09-948792A086A1}">
+													<PropertyList>
+														<Property Name="FadeInDuration" Type="Real64" Value="0.98556"/>
+														<Property Name="LoopBegin" Type="Real64" Value="30.30559"/>
+														<Property Name="LoopEnd" Type="Real64" Value="125.41093"/>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="7.39166"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>WINDVege_Macclesfield Forest, Morning, Medium Wind, Trees, Recording 4_JW Audio.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="567407598"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="WINDVege_Macclesfield Forest, Morning, Medium Wind, Trees, Recording 4_JW Audio" ID="{C02C2FD8-917F-468B-BC09-948792A086A1}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+									</ChildrenList>
+									<StateInfo>
+										<StateGroupList>
+											<StateGroupInfo>
+												<StateGroupRef Name="AmbianceLayer" ID="{6621AA84-461F-4944-8D0E-EEA15B00A47B}"/>
+												<StateGroupInfo Name="" ID="{8ED07120-5F8C-43FE-B537-A94D0417B01B}" ShortID="190061419"/>
+											</StateGroupInfo>
+										</StateGroupList>
+										<CustomStateList>
+											<CustomState>
+												<StateRef Name="Layer1" ID="{7DE74338-59B9-463B-8FD6-C748619F22F6}"/>
+												<CustomState Name="" ID="{E678B190-92EC-4AAE-AA9A-95722CD5EE38}" ShortID="478642359"/>
+											</CustomState>
+											<CustomState>
+												<StateRef Name="Layer0" ID="{D42185ED-294D-47D0-A8E7-8FAD8C336B7A}"/>
+												<CustomState Name="" ID="{D17B1350-79FE-46A6-9156-80F200128830}" ShortID="351128224">
+													<PropertyList>
+														<Property Name="Lowpass" Type="int16" Value="-15"/>
+														<Property Name="Volume" Type="Real64" Value="-6"/>
+													</PropertyList>
+												</CustomState>
+											</CustomState>
+											<CustomState>
+												<StateRef Name="None" ID="{1AFDE506-2B40-48C6-A7BA-98B8F49E5190}"/>
+												<CustomState Name="" ID="{02DC0DF9-8964-4DD1-B2DA-C26E298C1579}" ShortID="654811255">
+													<PropertyList>
+														<Property Name="Volume" Type="Real64" Value="-108"/>
+													</PropertyList>
+												</CustomState>
+											</CustomState>
+											<CustomState>
+												<StateRef Name="Layer2" ID="{C6F34F33-BA6E-4BE7-B0BB-49AEDF31CA7C}"/>
+												<CustomState Name="" ID="{0FC7B720-A406-4CAD-BCB8-7FEEFA29842E}" ShortID="330570111">
+													<PropertyList>
+														<Property Name="Lowpass" Type="int16" Value="-15"/>
+														<Property Name="Volume" Type="Real64" Value="-6"/>
+													</PropertyList>
+												</CustomState>
+											</CustomState>
+										</CustomStateList>
+									</StateInfo>
+								</BlendContainer>
+								<Sound Name="AMB3" ID="{E10A7C64-4E13-4CB1-AFDC-46CD4D10EFEF}" ShortID="581437378">
+									<PropertyList>
+										<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>-12</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{27A99372-CB67-4916-AF17-D30902E2B362}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{61536535-147B-468A-8F3E-289CD0D8DF37}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="SFX__AMB1-St" ID="{53FD7FFA-56FE-4065-A36A-7B7D6352885B}">
+											<PropertyList>
+												<Property Name="CrossfadeDuration" Type="Real64" Value="3679.02"/>
+												<Property Name="LoopBegin" Type="Real64" Value="5.12398"/>
+												<Property Name="LoopEnd" Type="Real64" Value="106.81518"/>
 												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
-												<Property Name="TrimBegin" Type="Real64" Value="7.39166"/>
+												<Property Name="TrimEnd" Type="Real64" Value="108.65469"/>
 											</PropertyList>
 											<Language>SFX</Language>
-											<AudioFile>WINDVege_Macclesfield Forest, Morning, Medium Wind, Trees, Recording 4_JW Audio.wav</AudioFile>
+											<AudioFile>SFX__AMB1-St.wav</AudioFile>
 											<MediaIDList>
-												<MediaID ID="567407598"/>
+												<MediaID ID="144355519"/>
 											</MediaIDList>
 										</AudioFileSource>
 									</ChildrenList>
+									<StateInfo>
+										<StateGroupList>
+											<StateGroupInfo>
+												<StateGroupRef Name="AmbianceLayer" ID="{6621AA84-461F-4944-8D0E-EEA15B00A47B}"/>
+												<StateGroupInfo Name="" ID="{320A7D06-64FF-4D7A-B6AB-EBA9E9AE9BB5}" ShortID="569073133"/>
+											</StateGroupInfo>
+										</StateGroupList>
+										<CustomStateList>
+											<CustomState>
+												<StateRef Name="Layer1" ID="{7DE74338-59B9-463B-8FD6-C748619F22F6}"/>
+												<CustomState Name="" ID="{62B7B95E-CBD2-435C-8694-261FFCF10E1F}" ShortID="194362435">
+													<PropertyList>
+														<Property Name="Lowpass" Type="int16" Value="-15"/>
+														<Property Name="Volume" Type="Real64" Value="-6"/>
+													</PropertyList>
+												</CustomState>
+											</CustomState>
+											<CustomState>
+												<StateRef Name="Layer0" ID="{D42185ED-294D-47D0-A8E7-8FAD8C336B7A}"/>
+												<CustomState Name="" ID="{4D13D03F-B291-4B9A-BF07-C70AE3F8D48F}" ShortID="636826981">
+													<PropertyList>
+														<Property Name="Lowpass" Type="int16" Value="-20"/>
+														<Property Name="Volume" Type="Real64" Value="-12"/>
+													</PropertyList>
+												</CustomState>
+											</CustomState>
+											<CustomState>
+												<StateRef Name="None" ID="{1AFDE506-2B40-48C6-A7BA-98B8F49E5190}"/>
+												<CustomState Name="" ID="{FCF73B3A-2B0E-47EE-8650-A70B930E4DC9}" ShortID="132051949">
+													<PropertyList>
+														<Property Name="Volume" Type="Real64" Value="-108"/>
+													</PropertyList>
+												</CustomState>
+											</CustomState>
+											<CustomState>
+												<StateRef Name="Layer2" ID="{C6F34F33-BA6E-4BE7-B0BB-49AEDF31CA7C}"/>
+												<CustomState Name="" ID="{5B827ABE-CBBB-42F9-82EC-0CCB9545AE6C}" ShortID="69217405"/>
+											</CustomState>
+										</CustomStateList>
+									</StateInfo>
 									<ActiveSourceList>
-										<ActiveSource Name="WINDVege_Macclesfield Forest, Morning, Medium Wind, Trees, Recording 4_JW Audio" ID="{C02C2FD8-917F-468B-BC09-948792A086A1}" Platform="Linked"/>
+										<ActiveSource Name="SFX__AMB1-St" ID="{53FD7FFA-56FE-4065-A36A-7B7D6352885B}" Platform="Linked"/>
 									</ActiveSourceList>
 								</Sound>
 							</ChildrenList>

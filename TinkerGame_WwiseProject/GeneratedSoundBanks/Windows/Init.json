@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{701ECBBD-9C7B-4030-8CDB-749EE5D1C7B9}",
     "Language": "SFX",
-    "Hash": "{474AA5C0-F5CE-8BE3-1DD3-8288FBFE92C4}",
+    "Hash": "{0ACF8608-B97F-5AB8-6FD7-305F00558902}",
     "ObjectPath": "Init",
     "ShortName": "Init",
     "Path": "Init.bnk",
@@ -42,7 +42,47 @@
       "GUID": "{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}"
      }
     ],
+    "GameParameters": [
+     {
+      "Id": "3671138082",
+      "Name": "New_Game_Parameter",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\New_Game_Parameter",
+      "GUID": "{B5D375E1-9D20-4661-8B3B-97E3FDE5B66F}"
+     }
+    ],
     "StateGroups": [
+     {
+      "Id": "3045191520",
+      "Name": "AmbianceLayer",
+      "ObjectPath": "\\States\\Solar\\AmbianceLayer",
+      "GUID": "{6621AA84-461F-4944-8D0E-EEA15B00A47B}",
+      "States": [
+       {
+        "Id": "748895195",
+        "Name": "None",
+        "ObjectPath": "\\States\\Solar\\AmbianceLayer\\None",
+        "GUID": "{1AFDE506-2B40-48C6-A7BA-98B8F49E5190}"
+       },
+       {
+        "Id": "3298531296",
+        "Name": "Layer0",
+        "ObjectPath": "\\States\\Solar\\AmbianceLayer\\Layer0",
+        "GUID": "{D42185ED-294D-47D0-A8E7-8FAD8C336B7A}"
+       },
+       {
+        "Id": "3298531297",
+        "Name": "Layer1",
+        "ObjectPath": "\\States\\Solar\\AmbianceLayer\\Layer1",
+        "GUID": "{7DE74338-59B9-463B-8FD6-C748619F22F6}"
+       },
+       {
+        "Id": "3298531298",
+        "Name": "Layer2",
+        "ObjectPath": "\\States\\Solar\\AmbianceLayer\\Layer2",
+        "GUID": "{C6F34F33-BA6E-4BE7-B0BB-49AEDF31CA7C}"
+       }
+      ]
+     },
      {
       "Id": "3401741472",
       "Name": "MX_State",
@@ -90,6 +130,6 @@
     ]
    }
   ],
-  "FileHash": "{DD12C1D3-BF82-04FE-0574-04DA1102C58E}"
+  "FileHash": "{CB3C1882-6DCC-924F-A2C6-F4A27EEA1F47}"
  }
 }
