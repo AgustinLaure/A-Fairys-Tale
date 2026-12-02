@@ -14,6 +14,9 @@
 					</ChildrenList>
 				</StateGroup>
 				<StateGroup Name="AmbianceLayer" ID="{6621AA84-461F-4944-8D0E-EEA15B00A47B}">
+					<PropertyList>
+						<Property Name="DefaultTransitionTime" Type="Real64" Value="0.05"/>
+					</PropertyList>
 					<ChildrenList>
 						<State Name="None" ID="{1AFDE506-2B40-48C6-A7BA-98B8F49E5190}"/>
 						<State Name="Layer0" ID="{D42185ED-294D-47D0-A8E7-8FAD8C336B7A}"/>

@@ -43,6 +43,39 @@
 						</Action>
 					</ChildrenList>
 				</Event>
+				<Folder Name="Ambiance" ID="{CF099915-D1F6-4740-A6CF-AD631BFD49DB}" ShortID="60445276">
+					<ChildrenList>
+						<Event Name="Play_Level1" ID="{3F268AAE-879F-48ED-AF7E-6D8E069C8D61}">
+							<ChildrenList>
+								<Action Name="" ID="{570F02B6-8395-46D6-BF17-730F07CD74E0}" ShortID="1045758668">
+									<PropertyList>
+										<Property Name="FadeTime" Type="Real64" Value="0.5"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Level1" ID="{7B18083F-BDB8-4B90-BE69-7757082C9B00}" WorkUnitID="{EDA905B6-B650-44E5-A032-A63C4979B815}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Stop_Level1" ID="{1BF0694E-8FED-4E47-8185-87F16760C940}">
+							<ChildrenList>
+								<Action Name="" ID="{32A06EB8-B9CB-4C26-954B-EFF73F461650}" ShortID="937935362">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="2"/>
+										<Property Name="FadeTime" Type="Real64" Value="0.5"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Level1" ID="{7B18083F-BDB8-4B90-BE69-7757082C9B00}" WorkUnitID="{EDA905B6-B650-44E5-A032-A63C4979B815}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+					</ChildrenList>
+				</Folder>
 			</ChildrenList>
 		</WorkUnit>
 	</Events>
