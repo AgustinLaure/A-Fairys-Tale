@@ -1,6 +1,5 @@
 using System;
 using UnityEngine;
-using static PlayerCraft;
 
 
 public class FROG_SFX : MonoBehaviour
@@ -9,6 +8,7 @@ public class FROG_SFX : MonoBehaviour
     private EventBus eventBus;
 
     public AK.Wwise.Event frogSFX;
+
     private void Start()
     {
         serviceLocator = ServiceLocator.Instance;
@@ -20,7 +20,7 @@ public class FROG_SFX : MonoBehaviour
     private void playFrog(OnOrigamiUsed data)
     {
 
-        if (data.tag == "Airplane")
+        if (data.tag == "Frog")
         {
             frogSFX.Post(gameObject);
             Debug.Log("FUNCIONO");

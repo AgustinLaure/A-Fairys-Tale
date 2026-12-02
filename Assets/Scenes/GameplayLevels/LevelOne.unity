@@ -1881,6 +1881,22 @@ MonoBehaviour:
     idInternal: 0
     valueGuidInternal: 
     WwiseObjectReference: {fileID: 11400000, guid: 8598a9f25f1499b4da217e608d65f760, type: 2}
+--- !u!114 &251104260
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 251104250}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 46c554c28dc9a1c4bb8b832df9afa9e7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FROG_SFX
+  frogSFX:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 730f13d1fa65d1c429fbde3b48641889, type: 2}
 --- !u!1001 &256853647
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -12063,6 +12079,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 6052420212933365123, guid: 64563a84c39897644811cfcd217abd0a, type: 3}
       insertIndex: -1
       addedObject: {fileID: 251104255}
+    - targetCorrespondingSourceObject: {fileID: 6052420212933365123, guid: 64563a84c39897644811cfcd217abd0a, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 251104260}
   m_SourcePrefab: {fileID: 100100000, guid: 64563a84c39897644811cfcd217abd0a, type: 3}
 --- !u!1 &1621342808
 GameObject:
