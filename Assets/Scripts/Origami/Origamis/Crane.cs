@@ -168,7 +168,7 @@ public class Crane : Origami
             flyCoroutine = StartCoroutine(FlyCoroutine());
         }
 
-        eventBus.Raise<OnOrigamiUsed>(tag);
+        eventBus.Raise<OnOrigamiUsed>("Crane");
 
         sphereCollider.gameObject.layer = baseLayer;
 
