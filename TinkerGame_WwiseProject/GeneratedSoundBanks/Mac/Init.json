@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{701ECBBD-9C7B-4030-8CDB-749EE5D1C7B9}",
     "Language": "SFX",
-    "Hash": "{B15F07E0-FC4D-751E-3229-D5896A741B53}",
+    "Hash": "{8DF94D35-95D2-20F8-B62C-83B5EE75FA0F}",
     "ObjectPath": "Init",
     "ShortName": "Init",
     "Path": "Init.bnk",
@@ -43,6 +43,38 @@
      }
     ],
     "StateGroups": [
+     {
+      "Id": "3045191520",
+      "Name": "AmbianceLayer",
+      "ObjectPath": "\\States\\Solar\\AmbianceLayer",
+      "GUID": "{6621AA84-461F-4944-8D0E-EEA15B00A47B}",
+      "States": [
+       {
+        "Id": "748895195",
+        "Name": "None",
+        "ObjectPath": "\\States\\Solar\\AmbianceLayer\\None",
+        "GUID": "{1AFDE506-2B40-48C6-A7BA-98B8F49E5190}"
+       },
+       {
+        "Id": "3298531296",
+        "Name": "Layer0",
+        "ObjectPath": "\\States\\Solar\\AmbianceLayer\\Layer0",
+        "GUID": "{D42185ED-294D-47D0-A8E7-8FAD8C336B7A}"
+       },
+       {
+        "Id": "3298531297",
+        "Name": "Layer1",
+        "ObjectPath": "\\States\\Solar\\AmbianceLayer\\Layer1",
+        "GUID": "{7DE74338-59B9-463B-8FD6-C748619F22F6}"
+       },
+       {
+        "Id": "3298531298",
+        "Name": "Layer2",
+        "ObjectPath": "\\States\\Solar\\AmbianceLayer\\Layer2",
+        "GUID": "{C6F34F33-BA6E-4BE7-B0BB-49AEDF31CA7C}"
+       }
+      ]
+     },
      {
       "Id": "3401741472",
       "Name": "MX_State",
@@ -90,6 +122,6 @@
     ]
    }
   ],
-  "FileHash": "{CD793A45-05DF-3DA7-AC99-A10F2B80C446}"
+  "FileHash": "{AA3725B0-7A50-8902-EBFF-384FE225FF69}"
  }
 }

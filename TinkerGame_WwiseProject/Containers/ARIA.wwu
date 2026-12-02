@@ -879,7 +879,7 @@
 						</RandomSequenceContainer>
 					</ChildrenList>
 				</Folder>
-				<Folder Name="AMBIENTES" ID="{60157A37-C069-4F16-8A44-26A7B3CDCB0A}" ShortID="265424888">
+				<Folder Name="AMBIENTES LVL1" ID="{60157A37-C069-4F16-8A44-26A7B3CDCB0A}" ShortID="265424888">
 					<ChildrenList>
 						<Sound Name="AMB3" ID="{E10A7C64-4E13-4CB1-AFDC-46CD4D10EFEF}" ShortID="581437378">
 							<PropertyList>
@@ -1460,6 +1460,7 @@
 						</Sound>
 					</ChildrenList>
 				</Folder>
+				<Folder Name="AMBIENTES LVL2" ID="{0705AF93-7B7A-40E2-866B-5DCF732712BD}" ShortID="791816112"/>
 			</ChildrenList>
 		</WorkUnit>
 	</Containers>

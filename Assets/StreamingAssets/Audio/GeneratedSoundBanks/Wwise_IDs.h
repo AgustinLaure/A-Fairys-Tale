@@ -47,6 +47,19 @@ namespace AK
 
     namespace STATES
     {
+        namespace AMBIANCELAYER
+        {
+            static const AkUniqueID GROUP = 3045191520U;
+
+            namespace STATE
+            {
+                static const AkUniqueID LAYER0 = 3298531296U;
+                static const AkUniqueID LAYER1 = 3298531297U;
+                static const AkUniqueID LAYER2 = 3298531298U;
+                static const AkUniqueID NONE = 748895195U;
+            } // namespace STATE
+        } // namespace AMBIANCELAYER
+
         namespace MX_STATE
         {
             static const AkUniqueID GROUP = 3401741472U;
