@@ -1,7 +1,6 @@
 using System;
 using UnityEngine;
 
-
 public class FROG_SFX : MonoBehaviour
 {
     private ServiceLocator serviceLocator;
