@@ -882,6 +882,13 @@
 				<Folder Name="AMBIENTES LVL1" ID="{60157A37-C069-4F16-8A44-26A7B3CDCB0A}" ShortID="265424888">
 					<ChildrenList>
 						<BlendContainer Name="Level1" ID="{7B18083F-BDB8-4B90-BE69-7757082C9B00}" ShortID="207277457">
+							<PropertyList>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-3</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{27A99372-CB67-4916-AF17-D30902E2B362}"/>
@@ -895,13 +902,18 @@
 									<PropertyList>
 										<Property Name="Highpass" Type="int16">
 											<ValueList>
-												<Value>25</Value>
+												<Value>20</Value>
 											</ValueList>
 										</Property>
 										<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+										<Property Name="Lowpass" Type="int16">
+											<ValueList>
+												<Value>21</Value>
+											</ValueList>
+										</Property>
 										<Property Name="Volume" Type="Real64">
 											<ValueList>
-												<Value>-12</Value>
+												<Value>-18</Value>
 											</ValueList>
 										</Property>
 									</PropertyList>
@@ -940,7 +952,6 @@
 												<CustomState Name="" ID="{77316F80-1F91-4F4F-9D0F-B54698BE328D}" ShortID="71167133">
 													<PropertyList>
 														<Property Name="Lowpass" Type="int16" Value="-15"/>
-														<Property Name="Volume" Type="Real64" Value="-6"/>
 													</PropertyList>
 												</CustomState>
 											</CustomState>
@@ -950,18 +961,21 @@
 											</CustomState>
 											<CustomState>
 												<StateRef Name="None" ID="{1AFDE506-2B40-48C6-A7BA-98B8F49E5190}"/>
-												<CustomState Name="" ID="{CF06560A-3E5C-4725-801A-A4E64722C591}" ShortID="835473533">
-													<PropertyList>
-														<Property Name="Volume" Type="Real64" Value="-108"/>
-													</PropertyList>
-												</CustomState>
+												<CustomState Name="" ID="{CF06560A-3E5C-4725-801A-A4E64722C591}" ShortID="835473533"/>
 											</CustomState>
 											<CustomState>
 												<StateRef Name="Layer2" ID="{C6F34F33-BA6E-4BE7-B0BB-49AEDF31CA7C}"/>
 												<CustomState Name="" ID="{72D6E1C5-CF2F-43E4-B033-07DAC540BFFF}" ShortID="935882037">
 													<PropertyList>
-														<Property Name="Lowpass" Type="int16" Value="-20"/>
-														<Property Name="Volume" Type="Real64" Value="-12"/>
+														<Property Name="Volume" Type="Real64" Value="-3"/>
+													</PropertyList>
+												</CustomState>
+											</CustomState>
+											<CustomState>
+												<StateRef Name="Layer3" ID="{4660A216-6DA0-4C31-AE69-A9183F8AF022}"/>
+												<CustomState Name="" ID="{42DF7B5B-CBB1-48E4-A108-7BD58B0FDD40}" ShortID="479811963">
+													<PropertyList>
+														<Property Name="Volume" Type="Real64" Value="-5"/>
 													</PropertyList>
 												</CustomState>
 											</CustomState>
@@ -1063,6 +1077,11 @@
 										</Sound>
 										<Sound Name="WINDVege_Macclesfield Forest, Morning, Medium Wind, Trees, Recording 4_JW Audio" ID="{415DAC6E-9736-45CC-B625-E6A487765426}" ShortID="404561877">
 											<PropertyList>
+												<Property Name="Inclusion" Type="bool">
+													<ValueList>
+														<Value>False</Value>
+													</ValueList>
+												</Property>
 												<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 												<Property Name="Lowpass" Type="int16">
 													<ValueList>
@@ -1114,43 +1133,52 @@
 										<CustomStateList>
 											<CustomState>
 												<StateRef Name="Layer1" ID="{7DE74338-59B9-463B-8FD6-C748619F22F6}"/>
-												<CustomState Name="" ID="{E678B190-92EC-4AAE-AA9A-95722CD5EE38}" ShortID="478642359"/>
-											</CustomState>
-											<CustomState>
-												<StateRef Name="Layer0" ID="{D42185ED-294D-47D0-A8E7-8FAD8C336B7A}"/>
-												<CustomState Name="" ID="{D17B1350-79FE-46A6-9156-80F200128830}" ShortID="351128224">
+												<CustomState Name="" ID="{E678B190-92EC-4AAE-AA9A-95722CD5EE38}" ShortID="478642359">
 													<PropertyList>
-														<Property Name="Lowpass" Type="int16" Value="-15"/>
-														<Property Name="Volume" Type="Real64" Value="-6"/>
+														<Property Name="Lowpass" Type="int16" Value="40"/>
+														<Property Name="Volume" Type="Real64" Value="-7"/>
 													</PropertyList>
 												</CustomState>
 											</CustomState>
 											<CustomState>
-												<StateRef Name="None" ID="{1AFDE506-2B40-48C6-A7BA-98B8F49E5190}"/>
-												<CustomState Name="" ID="{02DC0DF9-8964-4DD1-B2DA-C26E298C1579}" ShortID="654811255">
+												<StateRef Name="Layer0" ID="{D42185ED-294D-47D0-A8E7-8FAD8C336B7A}"/>
+												<CustomState Name="" ID="{D17B1350-79FE-46A6-9156-80F200128830}" ShortID="351128224">
 													<PropertyList>
 														<Property Name="Volume" Type="Real64" Value="-108"/>
 													</PropertyList>
 												</CustomState>
 											</CustomState>
 											<CustomState>
+												<StateRef Name="None" ID="{1AFDE506-2B40-48C6-A7BA-98B8F49E5190}"/>
+												<CustomState Name="" ID="{02DC0DF9-8964-4DD1-B2DA-C26E298C1579}" ShortID="654811255"/>
+											</CustomState>
+											<CustomState>
 												<StateRef Name="Layer2" ID="{C6F34F33-BA6E-4BE7-B0BB-49AEDF31CA7C}"/>
-												<CustomState Name="" ID="{0FC7B720-A406-4CAD-BCB8-7FEEFA29842E}" ShortID="330570111">
+												<CustomState Name="" ID="{0FC7B720-A406-4CAD-BCB8-7FEEFA29842E}" ShortID="330570111"/>
+											</CustomState>
+											<CustomState>
+												<StateRef Name="Layer3" ID="{4660A216-6DA0-4C31-AE69-A9183F8AF022}"/>
+												<CustomState Name="" ID="{6A804BE0-0922-475A-8CF6-613DFA96C1C2}" ShortID="1010804693">
 													<PropertyList>
-														<Property Name="Lowpass" Type="int16" Value="-15"/>
-														<Property Name="Volume" Type="Real64" Value="-6"/>
+														<Property Name="Lowpass" Type="int16" Value="38"/>
+														<Property Name="Volume" Type="Real64" Value="-15"/>
 													</PropertyList>
 												</CustomState>
 											</CustomState>
 										</CustomStateList>
 									</StateInfo>
 								</BlendContainer>
-								<Sound Name="AMB3" ID="{E10A7C64-4E13-4CB1-AFDC-46CD4D10EFEF}" ShortID="581437378">
+								<Sound Name="AMB0" ID="{E10A7C64-4E13-4CB1-AFDC-46CD4D10EFEF}" ShortID="581437378">
 									<PropertyList>
+										<Property Name="Highpass" Type="int16">
+											<ValueList>
+												<Value>22</Value>
+											</ValueList>
+										</Property>
 										<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 										<Property Name="Volume" Type="Real64">
 											<ValueList>
-												<Value>-12</Value>
+												<Value>-20</Value>
 											</ValueList>
 										</Property>
 									</PropertyList>
@@ -1190,36 +1218,112 @@
 												<StateRef Name="Layer1" ID="{7DE74338-59B9-463B-8FD6-C748619F22F6}"/>
 												<CustomState Name="" ID="{62B7B95E-CBD2-435C-8694-261FFCF10E1F}" ShortID="194362435">
 													<PropertyList>
-														<Property Name="Lowpass" Type="int16" Value="-15"/>
+														<Property Name="Lowpass" Type="int16" Value="25"/>
 														<Property Name="Volume" Type="Real64" Value="-6"/>
 													</PropertyList>
 												</CustomState>
 											</CustomState>
 											<CustomState>
 												<StateRef Name="Layer0" ID="{D42185ED-294D-47D0-A8E7-8FAD8C336B7A}"/>
-												<CustomState Name="" ID="{4D13D03F-B291-4B9A-BF07-C70AE3F8D48F}" ShortID="636826981">
-													<PropertyList>
-														<Property Name="Lowpass" Type="int16" Value="-20"/>
-														<Property Name="Volume" Type="Real64" Value="-12"/>
-													</PropertyList>
-												</CustomState>
+												<CustomState Name="" ID="{4D13D03F-B291-4B9A-BF07-C70AE3F8D48F}" ShortID="636826981"/>
 											</CustomState>
 											<CustomState>
 												<StateRef Name="None" ID="{1AFDE506-2B40-48C6-A7BA-98B8F49E5190}"/>
-												<CustomState Name="" ID="{FCF73B3A-2B0E-47EE-8650-A70B930E4DC9}" ShortID="132051949">
+												<CustomState Name="" ID="{FCF73B3A-2B0E-47EE-8650-A70B930E4DC9}" ShortID="132051949"/>
+											</CustomState>
+											<CustomState>
+												<StateRef Name="Layer2" ID="{C6F34F33-BA6E-4BE7-B0BB-49AEDF31CA7C}"/>
+												<CustomState Name="" ID="{5B827ABE-CBBB-42F9-82EC-0CCB9545AE6C}" ShortID="69217405">
 													<PropertyList>
-														<Property Name="Volume" Type="Real64" Value="-108"/>
+														<Property Name="Lowpass" Type="int16" Value="23"/>
+														<Property Name="Volume" Type="Real64" Value="-15"/>
 													</PropertyList>
 												</CustomState>
 											</CustomState>
 											<CustomState>
-												<StateRef Name="Layer2" ID="{C6F34F33-BA6E-4BE7-B0BB-49AEDF31CA7C}"/>
-												<CustomState Name="" ID="{5B827ABE-CBBB-42F9-82EC-0CCB9545AE6C}" ShortID="69217405"/>
+												<StateRef Name="Layer3" ID="{4660A216-6DA0-4C31-AE69-A9183F8AF022}"/>
+												<CustomState Name="" ID="{3140A1E2-29F5-4DA6-9881-FD5DB3B8F325}" ShortID="960399844">
+													<PropertyList>
+														<Property Name="Lowpass" Type="int16" Value="50"/>
+														<Property Name="Volume" Type="Real64" Value="-30"/>
+													</PropertyList>
+												</CustomState>
 											</CustomState>
 										</CustomStateList>
 									</StateInfo>
 									<ActiveSourceList>
 										<ActiveSource Name="SFX__AMB1-St" ID="{53FD7FFA-56FE-4065-A36A-7B7D6352885B}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="AMB3" ID="{E56BCD2E-AEC2-4116-AC45-2A4EE007AD82}" ShortID="479760173">
+									<PropertyList>
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>-11</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{27A99372-CB67-4916-AF17-D30902E2B362}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{61536535-147B-468A-8F3E-289CD0D8DF37}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Ambiance_Forest_Birds_Loop_Stereo" ID="{674EE867-2678-442D-B04A-49CE655B80ED}">
+											<Language>SFX</Language>
+											<AudioFile>Ambiance_Forest_Birds_Loop_Stereo.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="728828753"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<StateInfo>
+										<StateGroupList>
+											<StateGroupInfo>
+												<StateGroupRef Name="AmbianceLayer" ID="{6621AA84-461F-4944-8D0E-EEA15B00A47B}"/>
+												<StateGroupInfo Name="" ID="{4F6E4FDC-DCE1-44D9-86EF-0CD093222C3A}" ShortID="185841166"/>
+											</StateGroupInfo>
+										</StateGroupList>
+										<CustomStateList>
+											<CustomState>
+												<StateRef Name="Layer1" ID="{7DE74338-59B9-463B-8FD6-C748619F22F6}"/>
+												<CustomState Name="" ID="{66E6877D-922C-4B34-9124-855BCC2FF14A}" ShortID="52312458">
+													<PropertyList>
+														<Property Name="Volume" Type="Real64" Value="-21"/>
+													</PropertyList>
+												</CustomState>
+											</CustomState>
+											<CustomState>
+												<StateRef Name="Layer0" ID="{D42185ED-294D-47D0-A8E7-8FAD8C336B7A}"/>
+												<CustomState Name="" ID="{F04EBF20-32EA-426C-9E0E-BA50B21FF006}" ShortID="141586925">
+													<PropertyList>
+														<Property Name="Volume" Type="Real64" Value="-30"/>
+													</PropertyList>
+												</CustomState>
+											</CustomState>
+											<CustomState>
+												<StateRef Name="None" ID="{1AFDE506-2B40-48C6-A7BA-98B8F49E5190}"/>
+												<CustomState Name="" ID="{6D005F85-C31E-4BB7-963D-6F6409522E9E}" ShortID="437194411"/>
+											</CustomState>
+											<CustomState>
+												<StateRef Name="Layer2" ID="{C6F34F33-BA6E-4BE7-B0BB-49AEDF31CA7C}"/>
+												<CustomState Name="" ID="{644C52FD-8A11-41E1-8A79-5306740D09A9}" ShortID="30067336">
+													<PropertyList>
+														<Property Name="Volume" Type="Real64" Value="-10"/>
+													</PropertyList>
+												</CustomState>
+											</CustomState>
+											<CustomState>
+												<StateRef Name="Layer3" ID="{4660A216-6DA0-4C31-AE69-A9183F8AF022}"/>
+												<CustomState Name="" ID="{BB5629B9-1CED-4ABF-82D6-6ED5547FA11F}" ShortID="144146819"/>
+											</CustomState>
+										</CustomStateList>
+									</StateInfo>
+									<ActiveSourceList>
+										<ActiveSource Name="Ambiance_Forest_Birds_Loop_Stereo" ID="{674EE867-2678-442D-B04A-49CE655B80ED}" Platform="Linked"/>
 									</ActiveSourceList>
 								</Sound>
 							</ChildrenList>

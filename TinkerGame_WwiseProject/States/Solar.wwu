@@ -22,6 +22,7 @@
 						<State Name="Layer0" ID="{D42185ED-294D-47D0-A8E7-8FAD8C336B7A}"/>
 						<State Name="Layer1" ID="{7DE74338-59B9-463B-8FD6-C748619F22F6}"/>
 						<State Name="Layer2" ID="{C6F34F33-BA6E-4BE7-B0BB-49AEDF31CA7C}"/>
+						<State Name="Layer3" ID="{4660A216-6DA0-4C31-AE69-A9183F8AF022}"/>
 					</ChildrenList>
 				</StateGroup>
 			</ChildrenList>

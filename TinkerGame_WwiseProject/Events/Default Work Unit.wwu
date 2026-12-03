@@ -5,6 +5,17 @@
 			<ChildrenList>
 				<WorkUnit Name="Solar" ID="{54D9F245-91D3-49A7-9373-C7A97C2B1E19}" PersistMode="Reference"/>
 				<WorkUnit Name="ARIA" ID="{47B80597-BA6C-4E62-90EC-9E0DBA4F0246}" PersistMode="Reference"/>
+				<Event Name="Play_Birdsong" ID="{2D3DB83D-E3B8-49D7-B7C6-B8C255E572DF}">
+					<ChildrenList>
+						<Action Name="" ID="{7C926E58-273B-4D27-8A2A-3775088299D3}" ShortID="570399876">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Birdsong" ID="{F423272A-0384-4710-A09B-504C3EE358DE}" WorkUnitID="{A34694F1-E656-4321-AC2E-27E578728E1B}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
 			</ChildrenList>
 		</WorkUnit>
 	</Events>

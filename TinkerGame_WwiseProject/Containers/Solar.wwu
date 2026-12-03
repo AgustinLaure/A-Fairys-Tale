@@ -2081,6 +2081,197 @@
 						</RandomSequenceContainer>
 					</ChildrenList>
 				</Folder>
+				<RandomSequenceContainer Name="Birdsong" ID="{F423272A-0384-4710-A09B-504C3EE358DE}" ShortID="269315724">
+					<PropertyList>
+						<Property Name="InitialDelay" Type="Real64">
+							<ValueList>
+								<Value>5</Value>
+							</ValueList>
+						</Property>
+						<Property Name="PlayMechanismSpecialTransitions" Type="bool" Value="True"/>
+						<Property Name="PlayMechanismSpecialTransitionsType" Type="int16" Value="1"/>
+						<Property Name="PlayMechanismSpecialTransitionsValue" Type="Real64" Value="0">
+							<ModifierList>
+								<ModifierInfo>
+									<Modifier Name="" ID="{BAC1C532-5FFC-47C7-929A-296B9C6F88EE}">
+										<PropertyList>
+											<Property Name="Enabled" Type="bool" Value="True"/>
+											<Property Name="Max" Type="Real64" Value="8"/>
+										</PropertyList>
+									</Modifier>
+								</ModifierInfo>
+							</ModifierList>
+						</Property>
+						<Property Name="PlayMechanismStepOrContinuous" Type="int16" Value="0"/>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>-8</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{27A99372-CB67-4916-AF17-D30902E2B362}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{61536535-147B-468A-8F3E-289CD0D8DF37}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Sound Name="STINGER_BIRD01" ID="{7AD569C2-D846-4FDA-A543-00038B92F7CD}" ShortID="776416550">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{27A99372-CB67-4916-AF17-D30902E2B362}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{61536535-147B-468A-8F3E-289CD0D8DF37}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="STINGER_BIRD01" ID="{88485942-D87E-4C36-BA66-987F23174475}">
+									<Language>SFX</Language>
+									<AudioFile>STINGER_BIRD01.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="1042329394"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="STINGER_BIRD01" ID="{88485942-D87E-4C36-BA66-987F23174475}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="STINGER_BIRD02" ID="{C7D6602B-27DB-4E00-A0BC-8369E36EA7F1}" ShortID="549595992">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{27A99372-CB67-4916-AF17-D30902E2B362}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{61536535-147B-468A-8F3E-289CD0D8DF37}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="STINGER_BIRD02" ID="{FFDFF412-EAB2-4BAB-A984-89A7B30F2099}">
+									<Language>SFX</Language>
+									<AudioFile>STINGER_BIRD02.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="836192850"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="STINGER_BIRD02" ID="{FFDFF412-EAB2-4BAB-A984-89A7B30F2099}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="STINGER_BIRD03" ID="{6354D26A-9A86-4AB1-8621-346634270A1C}" ShortID="975761519">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{27A99372-CB67-4916-AF17-D30902E2B362}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{61536535-147B-468A-8F3E-289CD0D8DF37}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="STINGER_BIRD03" ID="{13EB670B-075E-4342-9A0B-1805FF64FB6C}">
+									<Language>SFX</Language>
+									<AudioFile>STINGER_BIRD03.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="891369761"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="STINGER_BIRD03" ID="{13EB670B-075E-4342-9A0B-1805FF64FB6C}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="STINGER_BIRD04" ID="{45D3F68A-806E-4345-9DFB-25C6E45BABA2}" ShortID="1063594236">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{27A99372-CB67-4916-AF17-D30902E2B362}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{61536535-147B-468A-8F3E-289CD0D8DF37}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="STINGER_BIRD04" ID="{81230642-2DDB-4A0C-A699-A3023EA46808}">
+									<Language>SFX</Language>
+									<AudioFile>STINGER_BIRD04.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="862672598"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="STINGER_BIRD04" ID="{81230642-2DDB-4A0C-A699-A3023EA46808}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="STINGER_BIRD05" ID="{EA6DB570-1F9A-45EE-BFD3-B62FAEAA41C7}" ShortID="646381513">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{27A99372-CB67-4916-AF17-D30902E2B362}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{61536535-147B-468A-8F3E-289CD0D8DF37}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="STINGER_BIRD05" ID="{69C21BBA-2CD1-41DC-9C29-7A5E75138183}">
+									<Language>SFX</Language>
+									<AudioFile>STINGER_BIRD05.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="100478080"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="STINGER_BIRD05" ID="{69C21BBA-2CD1-41DC-9C29-7A5E75138183}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+					<StateInfo>
+						<StateGroupList>
+							<StateGroupInfo>
+								<StateGroupRef Name="AmbianceLayer" ID="{6621AA84-461F-4944-8D0E-EEA15B00A47B}"/>
+								<StateGroupInfo Name="" ID="{0D4F5ED3-DA07-41C4-8F47-74384354D265}" ShortID="931044587"/>
+							</StateGroupInfo>
+						</StateGroupList>
+						<CustomStateList>
+							<CustomState>
+								<StateRef Name="Layer1" ID="{7DE74338-59B9-463B-8FD6-C748619F22F6}"/>
+								<CustomState Name="" ID="{E2213437-6274-40C8-97B5-9E64873C4468}" ShortID="257741681">
+									<PropertyList>
+										<Property Name="Volume" Type="Real64" Value="-23"/>
+									</PropertyList>
+								</CustomState>
+							</CustomState>
+							<CustomState>
+								<StateRef Name="Layer0" ID="{D42185ED-294D-47D0-A8E7-8FAD8C336B7A}"/>
+								<CustomState Name="" ID="{2CDBDDD1-DC19-4A4A-AD94-26864D20DA44}" ShortID="456068713">
+									<PropertyList>
+										<Property Name="Volume" Type="Real64" Value="-108"/>
+									</PropertyList>
+								</CustomState>
+							</CustomState>
+							<CustomState>
+								<StateRef Name="None" ID="{1AFDE506-2B40-48C6-A7BA-98B8F49E5190}"/>
+								<CustomState Name="" ID="{E9A2C95E-B6A9-4C7B-BE23-D9307FC7F286}" ShortID="129922390"/>
+							</CustomState>
+							<CustomState>
+								<StateRef Name="Layer2" ID="{C6F34F33-BA6E-4BE7-B0BB-49AEDF31CA7C}"/>
+								<CustomState Name="" ID="{6761CE1B-7EBB-4500-BA0B-EDA8B13BBC0E}" ShortID="277167157">
+									<PropertyList>
+										<Property Name="Volume" Type="Real64" Value="-10"/>
+									</PropertyList>
+								</CustomState>
+							</CustomState>
+							<CustomState>
+								<StateRef Name="Layer3" ID="{4660A216-6DA0-4C31-AE69-A9183F8AF022}"/>
+								<CustomState Name="" ID="{0C3CFB74-733E-455B-B757-FA05ED1FEF11}" ShortID="1030452381"/>
+							</CustomState>
+						</CustomStateList>
+					</StateInfo>
+				</RandomSequenceContainer>
 			</ChildrenList>
 		</WorkUnit>
 	</Containers>

@@ -36,6 +36,7 @@ namespace AK
         static const AkUniqueID PAPERPLANE = 610481649U;
         static const AkUniqueID PAPERPLANE_HIT = 759833779U;
         static const AkUniqueID PLANE_CHANGE = 2344998400U;
+        static const AkUniqueID PLAY_BIRDSONG = 22640720U;
         static const AkUniqueID PLAY_LEVEL1 = 3659125941U;
         static const AkUniqueID RIGHT_ARROW = 497650671U;
         static const AkUniqueID STEPS = 1718617278U;
@@ -58,6 +59,7 @@ namespace AK
                 static const AkUniqueID LAYER0 = 3298531296U;
                 static const AkUniqueID LAYER1 = 3298531297U;
                 static const AkUniqueID LAYER2 = 3298531298U;
+                static const AkUniqueID LAYER3 = 3298531299U;
                 static const AkUniqueID NONE = 748895195U;
             } // namespace STATE
         } // namespace AMBIANCELAYER

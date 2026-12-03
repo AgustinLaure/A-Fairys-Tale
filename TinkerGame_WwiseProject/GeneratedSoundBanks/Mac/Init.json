@@ -80,6 +80,12 @@
         "Name": "Layer2",
         "ObjectPath": "\\States\\Solar\\AmbianceLayer\\Layer2",
         "GUID": "{C6F34F33-BA6E-4BE7-B0BB-49AEDF31CA7C}"
+       },
+       {
+        "Id": "3298531299",
+        "Name": "Layer3",
+        "ObjectPath": "\\States\\Solar\\AmbianceLayer\\Layer3",
+        "GUID": "{4660A216-6DA0-4C31-AE69-A9183F8AF022}"
        }
       ]
      },
@@ -130,6 +136,6 @@
     ]
    }
   ],
-  "FileHash": "{F75F07E0-2DB4-C7F6-D0F6-DECE297BE0F3}"
+  "FileHash": "{D26ED48A-10D5-32A3-E496-DE8A589B0425}"
  }
 }

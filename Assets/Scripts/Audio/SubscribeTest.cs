@@ -17,6 +17,6 @@ public class SubscribeTest : MonoBehaviour
 
     private void playBird()
     {
-        AkUnitySoundEngine.PostEvent("Bird", gameObject);
+        Bird.Post(gameObject);
     }
 }
