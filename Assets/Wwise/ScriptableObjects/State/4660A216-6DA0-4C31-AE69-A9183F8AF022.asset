@@ -15,4 +15,4 @@ MonoBehaviour:
   objectName: Layer3
   id: 3298531299
   guid: 4660A216-6DA0-4C31-AE69-A9183F8AF022
-  WwiseStateGroupReference: {fileID: 0}
+  WwiseStateGroupReference: {fileID: 11400000, guid: d2284b8c4b9df3349a96f20339326f08, type: 2}
