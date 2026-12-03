@@ -69,6 +69,7 @@ public class PlayerAnimator : MonoBehaviour
     #endregion
 
     private const float epsilon = 1e-06f;
+    private const float animEpsilon = 0.01f;
 
     private const float fallStateChangeSpeed = 5f;
 
@@ -349,6 +350,7 @@ public class PlayerAnimator : MonoBehaviour
     {
         private PlayerAnimator playerAnimator;
         private float horizontalInput = 0f;
+        DragonBones.AnimationState state;
 
         public WalkState(PlayerAnimator playerAnimator)
         {
@@ -359,10 +361,27 @@ public class PlayerAnimator : MonoBehaviour
         {
             playerAnimator.armature.animation.timeScale = playerAnimator.walkAnimMult;
             playerAnimator.armature.animation.Play(PlayerAnimator.walkAnim, 0);
+
+            state = playerAnimator.armature.animation.lastAnimationState;
         }
 
         public override void Update()
         {
+            float progress = state.currentTime / state.totalTime;
+
+            if (progress > 0f - animEpsilon && progress < 0f + animEpsilon)
+            {
+                playerAnimator.eventBus.Raise<OnStep>();
+            }
+            else if (progress > 0.52f - animEpsilon && progress < 0.52f + animEpsilon)
+            {
+                playerAnimator.eventBus.Raise<OnStep>();
+            }
+            else if (progress > 1f - animEpsilon && progress < 1f + animEpsilon)
+            {
+                playerAnimator.eventBus.Raise<OnStep>();
+            }
+
             horizontalInput = playerAnimator.moveAction.ReadValue<Vector2>().x;
 
             if (playerAnimator.playerController.GetIsOnAir())
@@ -411,6 +430,7 @@ public class PlayerAnimator : MonoBehaviour
     {
         private PlayerAnimator playerAnimator;
         private float horizontalInput = 0;
+        DragonBones.AnimationState state;
 
         public WalkToIdleState(PlayerAnimator playerAnimator)
         {
@@ -421,10 +441,18 @@ public class PlayerAnimator : MonoBehaviour
         {
             playerAnimator.armature.animation.timeScale = playerAnimator.walkToIdleAnimMult;
             playerAnimator.armature.animation.Play(PlayerAnimator.walkToIdleAnim, 1);
+            state = playerAnimator.armature.animation.lastAnimationState;
         }
 
         public override void Update()
         {
+            float progress = state.currentTime / state.totalTime;
+
+            if (progress > 1f - animEpsilon && progress < 1f + animEpsilon)
+            {
+                playerAnimator.eventBus.Raise<OnStep>();
+            }
+
             horizontalInput = playerAnimator.moveAction.ReadValue<Vector2>().x;
 
             if (playerAnimator.playerController.GetIsOnAir())
@@ -563,7 +591,7 @@ public class PlayerAnimator : MonoBehaviour
 
         public override void Exit()
         {
-
+            playerAnimator.eventBus.Raise<OnPlayerLandAnimStarted>();
         }
     }
 
@@ -677,6 +705,7 @@ public class PlayerAnimator : MonoBehaviour
     private class LandToWalkState : global::State
     {
         private PlayerAnimator playerAnimator;
+        DragonBones.AnimationState state;
 
         public LandToWalkState(PlayerAnimator playerAnimator)
         {
@@ -687,12 +716,27 @@ public class PlayerAnimator : MonoBehaviour
         {
             playerAnimator.armature.animation.timeScale = playerAnimator.landToWalkAnimMult;
             playerAnimator.armature.animation.Play(PlayerAnimator.landToWalkAnim, 1);
-
+            state = playerAnimator.armature.animation.lastAnimationState;
             playerAnimator.eventBus.Raise<OnPlayerLandAnimFinished>();
         }
 
         public override void Update()
         {
+            float progress = state.currentTime / state.totalTime;
+
+            if (progress > 0.13f - animEpsilon && progress < 0.13f + animEpsilon)
+            {
+                playerAnimator.eventBus.Raise<OnStep>();
+            }
+            else if (progress > 0.56f - animEpsilon && progress < 0.56f + animEpsilon)
+            {
+                playerAnimator.eventBus.Raise<OnStep>();
+            }
+            else if (progress > 1f - animEpsilon && progress < 1f + animEpsilon)
+            {
+                playerAnimator.eventBus.Raise<OnStep>();
+            }
+
             if (AnimationUtils.GetAnimationEnded(playerAnimator.armature, PlayerAnimator.landToWalkAnim))
             {
                 playerAnimator.fsm.TryChange<LandToWalkState>(typeof(WalkState));

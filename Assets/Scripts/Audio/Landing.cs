@@ -1,5 +1,6 @@
 using UnityEngine;
 using System;
+using UnityEngine.InputSystem;
 
 
 public class Landing : MonoBehaviour
@@ -13,6 +14,14 @@ public class Landing : MonoBehaviour
         eventBus = serviceLocator.GetService<EventBus>();
 
         eventBus.Subscribe<OnPlayerLandAnimStarted>((Action)playLanding);
+    }
+
+    private void Update()
+    {
+        //if (Keyboard.current.gKey.wasPressedThisFrame)
+        //{
+        //    playLanding();
+        //}
     }
 
     private void playLanding()

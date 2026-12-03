@@ -603,11 +603,6 @@
 						<Sound Name="SFX_LANDING_V2" ID="{A6AF9015-F156-41A4-95A0-103E3E59AED8}" ShortID="967187830">
 							<PropertyList>
 								<Property Name="IgnoreParentMaxSoundInstance" Type="bool" Value="True"/>
-								<Property Name="InitialDelay" Type="Real64">
-									<ValueList>
-										<Value>0.2</Value>
-									</ValueList>
-								</Property>
 								<Property Name="IsGlobalLimit" Type="int16" Value="1"/>
 								<Property Name="MaxReachedBehavior" Type="int16" Value="1"/>
 								<Property Name="MaxSoundPerInstance" Type="int16">
@@ -631,11 +626,6 @@
 								<Property Name="UseMaxSoundPerInstance" Type="bool">
 									<ValueList>
 										<Value>True</Value>
-									</ValueList>
-								</Property>
-								<Property Name="Volume" Type="Real64">
-									<ValueList>
-										<Value>6</Value>
 									</ValueList>
 								</Property>
 							</PropertyList>
@@ -695,6 +685,11 @@
 										<Value>True</Value>
 									</ValueList>
 								</Property>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-6</Value>
+									</ValueList>
+								</Property>
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
@@ -705,50 +700,6 @@
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
-								<Sound Name="SFX_STEP1" ID="{80C5759A-C2D2-4FD0-BEB6-25676035F05E}" ShortID="725194383">
-									<ReferenceList>
-										<Reference Name="Conversion">
-											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{27A99372-CB67-4916-AF17-D30902E2B362}"/>
-										</Reference>
-										<Reference Name="OutputBus">
-											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{61536535-147B-468A-8F3E-289CD0D8DF37}"/>
-										</Reference>
-									</ReferenceList>
-									<ChildrenList>
-										<AudioFileSource Name="SFX_STEP1" ID="{605E853C-D198-4A8D-AF0D-E3D44BB946B3}">
-											<Language>SFX</Language>
-											<AudioFile>SFX_STEP1.wav</AudioFile>
-											<MediaIDList>
-												<MediaID ID="428393214"/>
-											</MediaIDList>
-										</AudioFileSource>
-									</ChildrenList>
-									<ActiveSourceList>
-										<ActiveSource Name="SFX_STEP1" ID="{605E853C-D198-4A8D-AF0D-E3D44BB946B3}" Platform="Linked"/>
-									</ActiveSourceList>
-								</Sound>
-								<Sound Name="SFX_STEP3" ID="{454A76EA-F7F6-47BE-8423-3AFF456A32D8}" ShortID="133685733">
-									<ReferenceList>
-										<Reference Name="Conversion">
-											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{27A99372-CB67-4916-AF17-D30902E2B362}"/>
-										</Reference>
-										<Reference Name="OutputBus">
-											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{61536535-147B-468A-8F3E-289CD0D8DF37}"/>
-										</Reference>
-									</ReferenceList>
-									<ChildrenList>
-										<AudioFileSource Name="SFX_STEP3" ID="{AB7C0DA6-BE6D-4657-BFD9-B3991A7ACD4F}">
-											<Language>SFX</Language>
-											<AudioFile>SFX_STEP3.wav</AudioFile>
-											<MediaIDList>
-												<MediaID ID="128503848"/>
-											</MediaIDList>
-										</AudioFileSource>
-									</ChildrenList>
-									<ActiveSourceList>
-										<ActiveSource Name="SFX_STEP3" ID="{AB7C0DA6-BE6D-4657-BFD9-B3991A7ACD4F}" Platform="Linked"/>
-									</ActiveSourceList>
-								</Sound>
 								<Sound Name="SFX_STEP4" ID="{2477AB0B-AAA4-4492-8F34-980CD78E6DC2}" ShortID="812201607">
 									<ReferenceList>
 										<Reference Name="Conversion">
@@ -1332,16 +1283,6 @@
 				</Folder>
 				<Folder Name="SFXS" ID="{2E6512C7-4C7F-4F03-871A-647A029B1DB9}" ShortID="457229487">
 					<ChildrenList>
-						<Sound Name="COBWEB-HIT" ID="{DBE4A747-523B-4BD9-9B86-649276A81050}" ShortID="41846983">
-							<ReferenceList>
-								<Reference Name="Conversion">
-									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{27A99372-CB67-4916-AF17-D30902E2B362}"/>
-								</Reference>
-								<Reference Name="OutputBus">
-									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{61536535-147B-468A-8F3E-289CD0D8DF37}"/>
-								</Reference>
-							</ReferenceList>
-						</Sound>
 						<RandomSequenceContainer Name="BIRD" ID="{68A1D6CA-3052-4105-8B21-2F2AE47AE354}" ShortID="90193758">
 							<PropertyList>
 								<Property Name="Lowpass" Type="int16">
@@ -1361,6 +1302,11 @@
 											</Modifier>
 										</ModifierInfo>
 									</ModifierList>
+								</Property>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-3</Value>
+									</ValueList>
 								</Property>
 							</PropertyList>
 							<ReferenceList>
@@ -1476,10 +1422,21 @@
 									<ValueList>
 										<Value>-30</Value>
 									</ValueList>
+									<ModifierList>
+										<ModifierInfo>
+											<Modifier Name="" ID="{5E23BB5B-DFF7-491E-82CA-2591D8E2C05F}">
+												<PropertyList>
+													<Property Name="Enabled" Type="bool" Value="True"/>
+													<Property Name="Max" Type="Real64" Value="50"/>
+													<Property Name="Min" Type="Real64" Value="-50"/>
+												</PropertyList>
+											</Modifier>
+										</ModifierInfo>
+									</ModifierList>
 								</Property>
 								<Property Name="Volume" Type="Real64">
 									<ValueList>
-										<Value>-3</Value>
+										<Value>-9</Value>
 									</ValueList>
 								</Property>
 							</PropertyList>
