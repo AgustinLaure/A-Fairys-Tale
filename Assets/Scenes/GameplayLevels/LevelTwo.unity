@@ -6906,6 +6906,63 @@ Transform:
   - {fileID: 835469305949828930}
   m_Father: {fileID: 345309207}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &1288579978
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 4220125513682727671, guid: 64563a84c39897644811cfcd217abd0a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.03
+      objectReference: {fileID: 0}
+    - target: {fileID: 4220125513682727671, guid: 64563a84c39897644811cfcd217abd0a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 7.37
+      objectReference: {fileID: 0}
+    - target: {fileID: 4220125513682727671, guid: 64563a84c39897644811cfcd217abd0a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 4220125513682727671, guid: 64563a84c39897644811cfcd217abd0a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4220125513682727671, guid: 64563a84c39897644811cfcd217abd0a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4220125513682727671, guid: 64563a84c39897644811cfcd217abd0a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4220125513682727671, guid: 64563a84c39897644811cfcd217abd0a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4220125513682727671, guid: 64563a84c39897644811cfcd217abd0a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4220125513682727671, guid: 64563a84c39897644811cfcd217abd0a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4220125513682727671, guid: 64563a84c39897644811cfcd217abd0a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6052420212933365123, guid: 64563a84c39897644811cfcd217abd0a, type: 3}
+      propertyPath: m_Name
+      value: CHAUDIO
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 64563a84c39897644811cfcd217abd0a, type: 3}
 --- !u!1 &1323306021
 GameObject:
   m_ObjectHideFlags: 0
@@ -13140,3 +13197,4 @@ SceneRoots:
   - {fileID: 2123496296}
   - {fileID: 2127084708062225907}
   - {fileID: 821430019}
+  - {fileID: 1288579978}
