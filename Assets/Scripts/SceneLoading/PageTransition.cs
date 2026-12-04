@@ -32,6 +32,8 @@ public class PageTransition : MonoBehaviour
     private RenderTexture firstPageRT;
     private RenderTexture secondPageRT;
 
+    public bool zoomOut = true;
+
     private void Awake()
     {
         transitionCanvas.SetActive(false);
@@ -105,6 +107,8 @@ public class PageTransition : MonoBehaviour
 
     private IEnumerator ZoomOutCoroutine()
     {
+        if (!zoomOut) yield break;
+
         float elapsed = 0f;
 
         while (elapsed < zoomOutTime)
@@ -139,6 +143,8 @@ public class PageTransition : MonoBehaviour
 
     private IEnumerator ZoomInCoroutine()
     {
+        if (!zoomOut) yield break;
+
         float elapsed = 0f;
 
         float coverStartScale = coverTransform.localScale.x;

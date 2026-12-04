@@ -9,6 +9,8 @@ public class PageTransitionManager : MonoSingleton<PageTransitionManager>
     public event Action OnTransitionStart;
     public event Action OnTransitionEnd;
 
+    public bool zoomOut = true;
+
     public bool IsTransitioning { get; private set; }
 
     protected override void OnAwaken()
@@ -29,6 +31,7 @@ public class PageTransitionManager : MonoSingleton<PageTransitionManager>
             return betweenCaptures != null ? StartCoroutine(betweenCaptures) : null;
         }
 
+        pageTransitionPrefab.zoomOut = zoomOut;
         return StartCoroutine(TransitionRoutine(onFirstPageReady, betweenCaptures));
     }
 

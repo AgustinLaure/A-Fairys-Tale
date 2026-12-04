@@ -11,6 +11,7 @@ public class SceneLoader : MonoSingleton<SceneLoader>
     public Action OnSceneChangeStart;
 
     private bool isLoading;
+    public  bool zoomOut = true;
 
     protected override void OnAwaken()
     {
@@ -58,6 +59,7 @@ public class SceneLoader : MonoSingleton<SceneLoader>
 
             if (transitionManager != null)
             {
+                transitionManager.zoomOut = zoomOut;
                 yield return transitionManager.StartTransition(() => loadingScreen?.Hide());
             }
             else
@@ -69,6 +71,7 @@ public class SceneLoader : MonoSingleton<SceneLoader>
         {
             if (transitionManager != null)
             {
+                transitionManager.zoomOut = zoomOut;
                 yield return transitionManager.StartTransition(betweenCaptures: FinishLoading(operation, extraLoadTime));
             }
             else
@@ -77,6 +80,7 @@ public class SceneLoader : MonoSingleton<SceneLoader>
             }
         }
 
+        zoomOut = false;
         isLoading = false;
     }
 
