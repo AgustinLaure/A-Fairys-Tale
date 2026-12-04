@@ -38,7 +38,13 @@ namespace AK
         static const AkUniqueID PAPERPLANE_HIT = 759833779U;
         static const AkUniqueID PLANE_CHANGE = 2344998400U;
         static const AkUniqueID PLAY_BIRDSONG = 22640720U;
+        static const AkUniqueID PLAY_DIG = 3092915530U;
         static const AkUniqueID PLAY_LEVEL1 = 3659125941U;
+        static const AkUniqueID PLAY_SFX_CHANT_001 = 3046699126U;
+        static const AkUniqueID PLAY_SFX_CHANT_002 = 3046699125U;
+        static const AkUniqueID PLAY_SFX_CHANT_003 = 3046699124U;
+        static const AkUniqueID PLAY_SFX_CHANT_004 = 3046699123U;
+        static const AkUniqueID PLAY_SFX_CHANT_005 = 3046699122U;
         static const AkUniqueID RIGHT_ARROW = 497650671U;
         static const AkUniqueID STEPS = 1718617278U;
         static const AkUniqueID STOP_LEVEL1 = 1761439791U;

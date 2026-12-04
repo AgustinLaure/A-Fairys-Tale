@@ -38,6 +38,16 @@
 										</Reference>
 									</ReferenceList>
 								</Action>
+								<Action Name="" ID="{3894B617-E62C-4E30-93EF-78E3D0010006}" ShortID="921195288">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="41"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Play_Dig" ID="{AB2DBD5F-55B2-430F-98ED-64C86BBAD78F}" WorkUnitID="{56C9CC7A-4A56-493A-904C-56B65AFB3036}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
 							</ChildrenList>
 						</Event>
 						<Event Name="Play_SFX_Chant_002" ID="{2C465BB0-16BC-46CA-BE50-F0AC9E144EC7}">
@@ -46,6 +56,16 @@
 									<ReferenceList>
 										<Reference Name="Target">
 											<ObjectRef Name="SFX_Chant-002" ID="{5352FF54-60FE-4CCA-9274-2C78CA5B4704}" WorkUnitID="{A34694F1-E656-4321-AC2E-27E578728E1B}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+								<Action Name="" ID="{92AE9CFE-E3ED-4A56-8BF6-508EF3375895}" ShortID="469045554">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="41"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Play_Dig" ID="{AB2DBD5F-55B2-430F-98ED-64C86BBAD78F}" WorkUnitID="{56C9CC7A-4A56-493A-904C-56B65AFB3036}"/>
 										</Reference>
 									</ReferenceList>
 								</Action>
@@ -60,6 +80,16 @@
 										</Reference>
 									</ReferenceList>
 								</Action>
+								<Action Name="" ID="{03236879-FE26-4DF2-A43F-631B10A93D34}" ShortID="66670275">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="41"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Play_Dig" ID="{AB2DBD5F-55B2-430F-98ED-64C86BBAD78F}" WorkUnitID="{56C9CC7A-4A56-493A-904C-56B65AFB3036}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
 							</ChildrenList>
 						</Event>
 						<Event Name="Play_SFX_Chant_004" ID="{31ECA4A6-4067-4B20-BF48-885D6A621EF4}">
@@ -71,6 +101,16 @@
 										</Reference>
 									</ReferenceList>
 								</Action>
+								<Action Name="" ID="{2D2F6E75-FF39-4C65-B5B8-004CFE00A831}" ShortID="1066771726">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="41"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Play_Dig" ID="{AB2DBD5F-55B2-430F-98ED-64C86BBAD78F}" WorkUnitID="{56C9CC7A-4A56-493A-904C-56B65AFB3036}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
 							</ChildrenList>
 						</Event>
 						<Event Name="Play_SFX_Chant_005" ID="{C074C744-115C-4D65-80B9-BE630378AF02}">
@@ -79,6 +119,16 @@
 									<ReferenceList>
 										<Reference Name="Target">
 											<ObjectRef Name="SFX_Chant-005" ID="{A60D98D1-2A3A-4446-9B15-79E2E2D86E54}" WorkUnitID="{A34694F1-E656-4321-AC2E-27E578728E1B}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+								<Action Name="" ID="{A15A4899-D066-4C82-BF08-81DE3FB9098C}" ShortID="986772627">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="41"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Play_Dig" ID="{AB2DBD5F-55B2-430F-98ED-64C86BBAD78F}" WorkUnitID="{56C9CC7A-4A56-493A-904C-56B65AFB3036}"/>
 										</Reference>
 									</ReferenceList>
 								</Action>
