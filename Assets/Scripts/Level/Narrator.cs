@@ -17,7 +17,7 @@ public class Narrator : MonoBehaviour
     [SerializeField] private float timeToSpeech;
     [SerializeField] private float textFadeTime;
 
-    private string[] phrases;
+    private NarratorPhrase[] narratorPhrases;
 
     private Coroutine showTextCoroutine = null;
     private Coroutine speechCoroutine = null;
@@ -39,7 +39,7 @@ public class Narrator : MonoBehaviour
         eventBus = serviceLocator.GetService<EventBus>();
         gameManager = serviceLocator.GetService<GameManager>();
 
-        phrases = gameManager.levelData.narratorPhrases;
+        narratorPhrases = gameManager.levelData.narratorConfig;
 
         eventBus.Subscribe<OnNarratorSpeech>((Action<OnNarratorSpeech>)HandleSpeech);
     }
@@ -61,7 +61,7 @@ public class Narrator : MonoBehaviour
                 StopCoroutine(speechCoroutine);
             }
 
-            if (data.phraseIndex > 0 && data.phraseIndex < phrases.Length)
+            if (data.phraseIndex > 0 && data.phraseIndex < narratorPhrases.Length)
             {
                 currentPhraseIndex = data.phraseIndex;
             }
@@ -75,8 +75,12 @@ public class Narrator : MonoBehaviour
 
     private IEnumerator ShowTextCoroutine()
     {
-        text.text = phrases[currentPhraseIndex];
+        NarratorPhrase phrase = narratorPhrases[currentPhraseIndex];
 
+        text.text = phrase.text;
+        phrase.sound.Post(gameObject);
+
+        //Shows text
         float t = 0f;
         while (t < 1f)
         {
@@ -87,8 +91,9 @@ public class Narrator : MonoBehaviour
         }
         t = 1f;
 
-        yield return textShowTimer;
+        yield return new WaitForSeconds(phrase.shownTime);
 
+        //Hides text
         t = 1f;
         while (t > 0)
         {
@@ -100,7 +105,7 @@ public class Narrator : MonoBehaviour
         t = 0f;
 
         currentPhraseIndex++;
-        if (currentPhraseIndex >= phrases.Length)
+        if (currentPhraseIndex >= narratorPhrases.Length)
         {
             currentPhraseIndex = 0;
         }

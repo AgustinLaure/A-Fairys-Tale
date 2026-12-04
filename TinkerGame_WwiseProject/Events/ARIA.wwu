@@ -207,6 +207,17 @@
 								</Action>
 							</ChildrenList>
 						</Event>
+						<Event Name="Mushroom" ID="{7082A169-9A83-44FE-9DA0-AF856AC78376}">
+							<ChildrenList>
+								<Action Name="" ID="{CAB70D8A-D7DF-444F-98FB-046C185EA5D2}" ShortID="640204493">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Mushroom" ID="{B9DA0038-F788-4E9F-BECB-136A8D2DB2AC}" WorkUnitID="{EDA905B6-B650-44E5-A032-A63C4979B815}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
 					</ChildrenList>
 				</Folder>
 			</ChildrenList>

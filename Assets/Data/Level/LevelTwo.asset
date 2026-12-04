@@ -16,7 +16,17 @@ MonoBehaviour:
   levelId: 1
   levelName: LevelTwo
   sceneName: LevelTwo
-  narratorPhrases:
-  - Someone might be living in that little hole over there. Should we say hello?
-  - That fox won't move unless you catch his attention...
+  narratorConfig:
+  - text: Someone might be living in that little hole over there. Should we say hello?
+    sound:
+      idInternal: 0
+      valueGuidInternal: 
+      WwiseObjectReference: {fileID: 0}
+    shownTime: 10
+  - text: That fox won't move unless you catch his attention...
+    sound:
+      idInternal: 0
+      valueGuidInternal: 
+      WwiseObjectReference: {fileID: 0}
+    shownTime: 8
   level: 0

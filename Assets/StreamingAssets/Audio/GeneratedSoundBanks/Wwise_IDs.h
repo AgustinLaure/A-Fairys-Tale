@@ -29,6 +29,7 @@ namespace AK
         static const AkUniqueID LEFT_ARROW = 2306322336U;
         static const AkUniqueID LEVEL_CHANGE = 3354685448U;
         static const AkUniqueID LITTLECASCADE = 3962657337U;
+        static const AkUniqueID MUSHROOM = 1941802987U;
         static const AkUniqueID MX = 1685527054U;
         static const AkUniqueID NARRATOR = 3272864290U;
         static const AkUniqueID OBJECT_PICKUP = 3492552507U;
