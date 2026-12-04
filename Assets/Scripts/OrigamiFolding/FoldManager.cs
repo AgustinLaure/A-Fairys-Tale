@@ -5,6 +5,23 @@ using UnityEngine;
 
 public class FoldManager : MonoSingleton<FoldManager>
 {
+    private struct FaceSnapshot
+    {
+        public string name;
+        public List<Vector2> vertices;
+        public List<Vector2> uvs;
+        public float zPos;
+    }
+
+    private struct FoldSnapshot
+    {
+        public List<FaceSnapshot> faces;
+        public int objectiveIndex;
+        public int foldsCount;
+    }
+
+    private readonly Stack<FoldSnapshot> moveHistory = new Stack<FoldSnapshot>();
+
     [Header("Settings")]
     public float foldTolerance = 0.2f;
     public Vector2 paperSize = new Vector2(10f, 10f);
@@ -61,6 +78,38 @@ public class FoldManager : MonoSingleton<FoldManager>
         }
     }
 
+    public void ResetLastMove()
+    {
+        if (IsFlipping || !IsLevelActive || IsComplete || moveHistory.Count == 0) return;
+
+        ClearPreview();
+
+        FoldSnapshot previousState = moveHistory.Pop();
+
+        foreach (var face in activeFaces)
+        {
+            if (face != null) Destroy(face.gameObject);
+        }
+        activeFaces.Clear();
+
+        foreach (var faceData in previousState.faces)
+        {
+            PaperFace restoredFace = CreateNewFace(
+                new List<Vector2>(faceData.vertices),
+                faceData.uvs != null ? new List<Vector2>(faceData.uvs) : null,
+                faceData.name
+            );
+            restoredFace.transform.position = new Vector3(0, 0, faceData.zPos);
+            activeFaces.Add(restoredFace);
+        }
+
+        folds = previousState.foldsCount;
+
+        LoadObjective(previousState.objectiveIndex);
+
+        EvaluateWinCondition();
+    }
+
     public void StartUp()
     {
         currentObjectiveIndex = 0;
@@ -68,6 +117,9 @@ public class FoldManager : MonoSingleton<FoldManager>
         IsLevelActive = true;
 
         paperMaterial.color = currentFigure.colorPaper;
+
+        folds = 0;
+        moveHistory.Clear();
 
         foreach (var face in activeFaces)
         {
@@ -200,8 +252,8 @@ public class FoldManager : MonoSingleton<FoldManager>
 
     public void ProcessFold(Vector2 startLine, Vector2 endLine)
     {
-        if (folds >= foldLimit || activeFaces.Count >= activerFacesLimit) { FoldFailed(); return; };
-
+        if (IsFlipping || !IsLevelActive || IsComplete) return;
+        if (folds >= foldLimit || activeFaces.Count >= activerFacesLimit) { FoldFailed(); return; }
 
         var candidateFaces = GetTargetedFaces(startLine, endLine);
         var newFaces = new List<PaperFace>();
@@ -221,6 +273,10 @@ public class FoldManager : MonoSingleton<FoldManager>
             }
         }
 
+        if (facesToRemove.Count == 0) return;
+
+        moveHistory.Push(CaptureSnapshot());
+
         foreach (var oldFace in facesToRemove)
         {
             activeFaces.Remove(oldFace);
@@ -228,9 +284,8 @@ public class FoldManager : MonoSingleton<FoldManager>
         }
 
         activeFaces.AddRange(newFaces);
-        EvaluateWinCondition();
-        
         folds++;
+        EvaluateWinCondition();
     }
 
     private List<PaperFace> GetTargetedFaces(Vector2 startLine, Vector2 endLine)
@@ -290,9 +345,34 @@ public class FoldManager : MonoSingleton<FoldManager>
         uiManager.OnExit();
     }
 
+    private FoldSnapshot CaptureSnapshot()
+    {
+        var snapshot = new FoldSnapshot
+        {
+            faces = new List<FaceSnapshot>(activeFaces.Count),
+            objectiveIndex = currentObjectiveIndex,
+            foldsCount = folds
+        };
+
+        foreach (var face in activeFaces)
+        {
+            snapshot.faces.Add(new FaceSnapshot
+            {
+                name = face.gameObject.name,
+                vertices = new List<Vector2>(face.vertices),
+                uvs = face.uvs != null ? new List<Vector2>(face.uvs) : null,
+                zPos = face.transform.position.z
+            });
+        }
+
+        return snapshot;
+    }
+
     public void Deactivate()
     {
         IsLevelActive = false;
+
+        moveHistory.Clear();
 
         foreach (var face in activeFaces)
         {

@@ -19,9 +19,12 @@ public class UiManager : MonoBehaviour
 
     public void OnRetry()
     {
-        BootStrapper.OnReset();
         SceneLoader.Instance.LoadScene(SceneManager.GetActiveScene().name);
-        Debug.LogError("Reloading scenes is currently broken");
+    }
+
+    public void OnBack()
+    {
+        (ServiceLocator.Instance.GetService<GameManager>().levelManager as FoldingLevelManager).foldManager.ResetLastMove();
     }
 
     public void OnToggleSound()
