@@ -16,6 +16,76 @@
 						</Action>
 					</ChildrenList>
 				</Event>
+				<Folder Name="Mole" ID="{024A1806-3419-4495-BDAE-2F3D64348C7F}" ShortID="563714506">
+					<ChildrenList>
+						<Event Name="Play_Dig" ID="{AB2DBD5F-55B2-430F-98ED-64C86BBAD78F}">
+							<ChildrenList>
+								<Action Name="" ID="{087CCC35-EF5D-4C42-BCE9-CAF4DEA1C6DE}" ShortID="844054369">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Dig" ID="{B9AD4878-536B-4D3D-BAA5-55B2642B1EE0}" WorkUnitID="{A34694F1-E656-4321-AC2E-27E578728E1B}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_SFX_Chant_001" ID="{BAFE1C46-1758-419C-A9AF-75DCCDC5E470}">
+							<ChildrenList>
+								<Action Name="" ID="{FD2D0267-893C-4A91-8B0E-A672A65AD70C}" ShortID="576918182">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SFX_Chant-001" ID="{F5AEE26E-6536-46B4-B649-AF9769D589E9}" WorkUnitID="{A34694F1-E656-4321-AC2E-27E578728E1B}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_SFX_Chant_002" ID="{2C465BB0-16BC-46CA-BE50-F0AC9E144EC7}">
+							<ChildrenList>
+								<Action Name="" ID="{C4A85D32-D8FE-433E-804B-EF4254E0E412}" ShortID="757928302">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SFX_Chant-002" ID="{5352FF54-60FE-4CCA-9274-2C78CA5B4704}" WorkUnitID="{A34694F1-E656-4321-AC2E-27E578728E1B}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_SFX_Chant_003" ID="{05E3C9D8-A9A4-4752-AF15-3C42AFB05A66}">
+							<ChildrenList>
+								<Action Name="" ID="{18FDF75D-BA44-4A51-ADF8-E0F47566143D}" ShortID="348456669">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SFX_Chant-003" ID="{85DEF102-9773-43D1-BF54-E4C1DD9486D7}" WorkUnitID="{A34694F1-E656-4321-AC2E-27E578728E1B}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_SFX_Chant_004" ID="{31ECA4A6-4067-4B20-BF48-885D6A621EF4}">
+							<ChildrenList>
+								<Action Name="" ID="{7CD48B29-6B2F-4A9F-ACEB-B640B777EA4E}" ShortID="816329027">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SFX_Chant-004" ID="{86E1B10F-8498-4B31-A04C-D1A0936DE6A8}" WorkUnitID="{A34694F1-E656-4321-AC2E-27E578728E1B}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_SFX_Chant_005" ID="{C074C744-115C-4D65-80B9-BE630378AF02}">
+							<ChildrenList>
+								<Action Name="" ID="{00A7B8AA-4876-4D45-8BA0-A5D56224E729}" ShortID="448228676">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SFX_Chant-005" ID="{A60D98D1-2A3A-4446-9B15-79E2E2D86E54}" WorkUnitID="{A34694F1-E656-4321-AC2E-27E578728E1B}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+					</ChildrenList>
+				</Folder>
 			</ChildrenList>
 		</WorkUnit>
 	</Events>

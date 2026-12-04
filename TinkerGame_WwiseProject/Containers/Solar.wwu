@@ -2272,6 +2272,272 @@
 						</CustomStateList>
 					</StateInfo>
 				</RandomSequenceContainer>
+				<Folder Name="Mole" ID="{2922C269-3047-4AA7-89FC-22A45A1CF758}" ShortID="387475454">
+					<ChildrenList>
+						<RandomSequenceContainer Name="Dig" ID="{B9AD4878-536B-4D3D-BAA5-55B2642B1EE0}" ShortID="718416632">
+							<PropertyList>
+								<Property Name="IgnoreParentMaxSoundInstance" Type="bool" Value="True"/>
+								<Property Name="MaxSoundPerInstance" Type="int16">
+									<ValueList>
+										<Value>5</Value>
+									</ValueList>
+								</Property>
+								<Property Name="Pitch" Type="int32">
+									<ModifierList>
+										<ModifierInfo>
+											<Modifier Name="" ID="{AF6E4669-7189-44D8-BC20-465692BD2694}">
+												<PropertyList>
+													<Property Name="Enabled" Type="bool" Value="True"/>
+													<Property Name="Max" Type="Real64" Value="200"/>
+													<Property Name="Min" Type="Real64" Value="-200"/>
+												</PropertyList>
+											</Modifier>
+										</ModifierInfo>
+									</ModifierList>
+								</Property>
+								<Property Name="UseMaxSoundPerInstance" Type="bool">
+									<ValueList>
+										<Value>True</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{27A99372-CB67-4916-AF17-D30902E2B362}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{61536535-147B-468A-8F3E-289CD0D8DF37}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="SFX_Mole-001" ID="{E90A8769-451F-4236-868B-F43187069E51}" ShortID="523209015">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{27A99372-CB67-4916-AF17-D30902E2B362}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{61536535-147B-468A-8F3E-289CD0D8DF37}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="SFX_Mole-001" ID="{4B146AD5-189F-4F39-9377-67E06668959A}">
+											<Language>SFX</Language>
+											<AudioFile>SFX_Mole-001.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="797790623"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="SFX_Mole-001" ID="{4B146AD5-189F-4F39-9377-67E06668959A}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="SFX_Mole-002" ID="{EB8863D4-62DD-4918-96EC-5C9AFFB16F26}" ShortID="929897979">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{27A99372-CB67-4916-AF17-D30902E2B362}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{61536535-147B-468A-8F3E-289CD0D8DF37}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="SFX_Mole-002" ID="{947B1A5A-21A1-4666-81B5-62E147E6F9E4}">
+											<Language>SFX</Language>
+											<AudioFile>SFX_Mole-002.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="1044119082"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="SFX_Mole-002" ID="{947B1A5A-21A1-4666-81B5-62E147E6F9E4}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="SFX_Mole-003" ID="{F24D7BCE-68AA-4999-AA9C-1BA09ABF5AE8}" ShortID="937917366">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{27A99372-CB67-4916-AF17-D30902E2B362}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{61536535-147B-468A-8F3E-289CD0D8DF37}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="SFX_Mole-003" ID="{2E731D06-6EAF-4033-B5D3-7FEA56C41E1A}">
+											<Language>SFX</Language>
+											<AudioFile>SFX_Mole-003.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="419460840"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="SFX_Mole-003" ID="{2E731D06-6EAF-4033-B5D3-7FEA56C41E1A}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="SFX_Mole-004" ID="{B5080097-AEF2-43EC-8133-AD3135A9C743}" ShortID="130582917">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{27A99372-CB67-4916-AF17-D30902E2B362}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{61536535-147B-468A-8F3E-289CD0D8DF37}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="SFX_Mole-004" ID="{B507AB4D-70CE-470E-AEF3-C775D366CB67}">
+											<Language>SFX</Language>
+											<AudioFile>SFX_Mole-004.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="764392160"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="SFX_Mole-004" ID="{B507AB4D-70CE-470E-AEF3-C775D366CB67}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="SFX_Mole-005" ID="{5DB29463-2183-471B-B24F-FFC8CBC42453}" ShortID="870979623">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{27A99372-CB67-4916-AF17-D30902E2B362}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{61536535-147B-468A-8F3E-289CD0D8DF37}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="SFX_Mole-005" ID="{5ED74936-5B78-4742-8241-1F5766C783F7}">
+											<Language>SFX</Language>
+											<AudioFile>SFX_Mole-005.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="839854603"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="SFX_Mole-005" ID="{5ED74936-5B78-4742-8241-1F5766C783F7}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</RandomSequenceContainer>
+						<Folder Name="Chant" ID="{7E350E5F-6203-4DD4-9582-C347D1AF7DFF}" ShortID="271494557">
+							<ChildrenList>
+								<Sound Name="SFX_Chant-001" ID="{F5AEE26E-6536-46B4-B649-AF9769D589E9}" ShortID="1011012595">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{27A99372-CB67-4916-AF17-D30902E2B362}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{61536535-147B-468A-8F3E-289CD0D8DF37}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="SFX_Chant-001" ID="{2B4A7EFD-AC73-4C46-9AD2-BD6A465477DF}">
+											<Language>SFX</Language>
+											<AudioFile>SFX_Chant-001.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="190216258"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="SFX_Chant-001" ID="{2B4A7EFD-AC73-4C46-9AD2-BD6A465477DF}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="SFX_Chant-002" ID="{5352FF54-60FE-4CCA-9274-2C78CA5B4704}" ShortID="194347738">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{27A99372-CB67-4916-AF17-D30902E2B362}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{61536535-147B-468A-8F3E-289CD0D8DF37}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="SFX_Chant-002" ID="{8F56330E-9BE6-4479-8E65-DCCED1156574}">
+											<Language>SFX</Language>
+											<AudioFile>SFX_Chant-002.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="359496254"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="SFX_Chant-002" ID="{8F56330E-9BE6-4479-8E65-DCCED1156574}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="SFX_Chant-003" ID="{85DEF102-9773-43D1-BF54-E4C1DD9486D7}" ShortID="551326211">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{27A99372-CB67-4916-AF17-D30902E2B362}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{61536535-147B-468A-8F3E-289CD0D8DF37}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="SFX_Chant-003" ID="{10E08DCD-8CB1-4D7A-B0B8-26D575D4B858}">
+											<Language>SFX</Language>
+											<AudioFile>SFX_Chant-003.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="458318470"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="SFX_Chant-003" ID="{10E08DCD-8CB1-4D7A-B0B8-26D575D4B858}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="SFX_Chant-004" ID="{86E1B10F-8498-4B31-A04C-D1A0936DE6A8}" ShortID="170625967">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{27A99372-CB67-4916-AF17-D30902E2B362}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{61536535-147B-468A-8F3E-289CD0D8DF37}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="SFX_Chant-004" ID="{E91D7171-851A-49AD-94FC-D69107D18775}">
+											<Language>SFX</Language>
+											<AudioFile>SFX_Chant-004.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="869639628"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="SFX_Chant-004" ID="{E91D7171-851A-49AD-94FC-D69107D18775}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="SFX_Chant-005" ID="{A60D98D1-2A3A-4446-9B15-79E2E2D86E54}" ShortID="214551190">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{27A99372-CB67-4916-AF17-D30902E2B362}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{61536535-147B-468A-8F3E-289CD0D8DF37}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="SFX_Chant-005" ID="{73350670-CCC0-4A1C-89CD-415767DAA00A}">
+											<Language>SFX</Language>
+											<AudioFile>SFX_Chant-005.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="132372353"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="SFX_Chant-005" ID="{73350670-CCC0-4A1C-89CD-415767DAA00A}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</Folder>
+					</ChildrenList>
+				</Folder>
 			</ChildrenList>
 		</WorkUnit>
 	</Containers>
