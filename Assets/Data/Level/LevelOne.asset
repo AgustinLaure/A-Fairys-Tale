@@ -21,7 +21,7 @@ MonoBehaviour:
     sound:
       idInternal: 0
       valueGuidInternal: 
-      WwiseObjectReference: {fileID: 11400000, guid: 730f13d1fa65d1c429fbde3b48641889, type: 2}
+      WwiseObjectReference: {fileID: 0}
     shownTime: 13
   - text: Uh oh! The flower seems a bit unstable... you should hurry
     sound:
