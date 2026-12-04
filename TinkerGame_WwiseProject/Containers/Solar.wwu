@@ -1327,6 +1327,13 @@
 							</ChildrenList>
 						</MusicPlaylistContainer>
 						<MusicPlaylistContainer Name="GameplayLevel" ID="{FB4A7A74-DE1D-476E-B45F-AD2516B94E9F}" ShortID="925190416">
+							<PropertyList>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>5</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{27A99372-CB67-4916-AF17-D30902E2B362}"/>
@@ -2274,6 +2281,7 @@
 				</RandomSequenceContainer>
 				<PropertyContainer Name="Mole" ID="{3A20EB81-F259-4432-A8C8-32EECFA17382}" ShortID="866739685">
 					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
 						<Property Name="Pitch" Type="int32">
 							<ModifierList>
 								<ModifierInfo>
@@ -2293,9 +2301,17 @@
 					<ChildrenList>
 						<PropertyContainer Name="Chant" ID="{490E7687-D947-4ABF-BCF6-2A5F0D41878C}" ShortID="463407760">
 							<PropertyList>
+								<Property Name="OverrideUserAuxSends" Type="bool" Value="True"/>
+								<Property Name="Pitch" Type="int32">
+									<ModifierList>
+										<ModifierInfo>
+											<Modifier Name="" ID="{06D62952-9214-422E-BEFC-B0F24C1C52F5}"/>
+										</ModifierInfo>
+									</ModifierList>
+								</Property>
 								<Property Name="Volume" Type="Real64">
 									<ValueList>
-										<Value>-9</Value>
+										<Value>-7</Value>
 									</ValueList>
 								</Property>
 							</PropertyList>
@@ -2305,6 +2321,9 @@
 								</Reference>
 								<Reference Name="OutputBus">
 									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{61536535-147B-468A-8F3E-289CD0D8DF37}"/>
+								</Reference>
+								<Reference Name="UserAuxSend0">
+									<ObjectRef Name="Reverb" ID="{8A290D85-58EA-4453-91ED-5CEB700865D4}" WorkUnitID="{61536535-147B-468A-8F3E-289CD0D8DF37}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -2418,6 +2437,50 @@
 										<ActiveSource Name="SFX_Chant-005" ID="{73350670-CCC0-4A1C-89CD-415767DAA00A}" Platform="Linked"/>
 									</ActiveSourceList>
 								</Sound>
+								<Sound Name="SFX_Chant-006" ID="{B2BBCB47-5B88-4DA9-9BB7-7D8004CF6297}" ShortID="820012366">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{27A99372-CB67-4916-AF17-D30902E2B362}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{61536535-147B-468A-8F3E-289CD0D8DF37}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="SFX_Chant-006" ID="{22DEB3A4-6C78-4644-BC02-6878EEDE1D71}">
+											<Language>SFX</Language>
+											<AudioFile>SFX_Chant-006.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="586376631"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="SFX_Chant-006" ID="{22DEB3A4-6C78-4644-BC02-6878EEDE1D71}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="SFX_Chant-007" ID="{C5BEDFD6-DE3F-4A5F-B4AA-FFD3930335D6}" ShortID="922251648">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{27A99372-CB67-4916-AF17-D30902E2B362}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{61536535-147B-468A-8F3E-289CD0D8DF37}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="SFX_Chant-007" ID="{ACD7CA35-E741-45A6-A11D-C9C69E263A6B}">
+											<Language>SFX</Language>
+											<AudioFile>SFX_Chant-007.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="424636450"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="SFX_Chant-007" ID="{ACD7CA35-E741-45A6-A11D-C9C69E263A6B}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
 							</ChildrenList>
 						</PropertyContainer>
 						<RandomSequenceContainer Name="Dig" ID="{B9AD4878-536B-4D3D-BAA5-55B2642B1EE0}" ShortID="718416632">
@@ -2444,6 +2507,11 @@
 								<Property Name="UseMaxSoundPerInstance" Type="bool">
 									<ValueList>
 										<Value>True</Value>
+									</ValueList>
+								</Property>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-5</Value>
 									</ValueList>
 								</Property>
 							</PropertyList>
@@ -2581,7 +2649,7 @@
 								<StateRef Name="Layer1" ID="{7DE74338-59B9-463B-8FD6-C748619F22F6}"/>
 								<CustomState Name="" ID="{D88F933B-1FA7-4D0F-BC09-BA49FC41C67B}" ShortID="469768573">
 									<PropertyList>
-										<Property Name="Volume" Type="Real64" Value="-6"/>
+										<Property Name="Volume" Type="Real64" Value="-4"/>
 									</PropertyList>
 								</CustomState>
 							</CustomState>
@@ -2589,7 +2657,7 @@
 								<StateRef Name="Layer0" ID="{D42185ED-294D-47D0-A8E7-8FAD8C336B7A}"/>
 								<CustomState Name="" ID="{B47D9A06-E68D-4C3B-8E04-AFE4B6242593}" ShortID="784499760">
 									<PropertyList>
-										<Property Name="Volume" Type="Real64" Value="-10"/>
+										<Property Name="Volume" Type="Real64" Value="-6"/>
 									</PropertyList>
 								</CustomState>
 							</CustomState>

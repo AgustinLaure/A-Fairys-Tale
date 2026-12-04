@@ -45,6 +45,8 @@ namespace AK
         static const AkUniqueID PLAY_SFX_CHANT_003 = 3046699124U;
         static const AkUniqueID PLAY_SFX_CHANT_004 = 3046699123U;
         static const AkUniqueID PLAY_SFX_CHANT_005 = 3046699122U;
+        static const AkUniqueID PLAY_SFX_CHANT_006 = 3046699121U;
+        static const AkUniqueID PLAY_SFX_CHANT_007 = 3046699120U;
         static const AkUniqueID RIGHT_ARROW = 497650671U;
         static const AkUniqueID STEPS = 1718617278U;
         static const AkUniqueID STOP_LEVEL1 = 1761439791U;
@@ -103,6 +105,11 @@ namespace AK
     {
         static const AkUniqueID MAIN_AUDIO_BUS = 2246998526U;
     } // namespace BUSSES
+
+    namespace AUX_BUSSES
+    {
+        static const AkUniqueID REVERB = 348963605U;
+    } // namespace AUX_BUSSES
 
     namespace AUDIO_DEVICES
     {

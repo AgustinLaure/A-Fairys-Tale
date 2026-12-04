@@ -9,6 +9,21 @@
 							<ObjectRef Name="System" ID="{7F55C0B2-5EF6-4F4E-A21A-A2888243C0E4}" WorkUnitID="{4165AA77-5E6E-4C82-ACDD-2158DAC7DB49}"/>
 						</Reference>
 					</ReferenceList>
+					<ChildrenList>
+						<AuxBus Name="Reverb" ID="{8A290D85-58EA-4453-91ED-5CEB700865D4}">
+							<ObjectLists>
+								<ObjectList Name="Effects">
+									<EffectSlot Name="" ID="{D9D53D16-B6F5-48A8-8F84-29ABB6C4E141}" ShortID="446223847">
+										<ReferenceList>
+											<Reference Name="Effect" PluginName="Wwise RoomVerb" CompanyID="0" PluginID="118" PluginType="3">
+												<ObjectRef Name="Church_Small_Wood" ID="{940CCB47-F031-4C6A-B0E6-726CAC418C02}" WorkUnitID="{E8613F7D-BAD3-45CD-A3ED-505576F31277}"/>
+											</Reference>
+										</ReferenceList>
+									</EffectSlot>
+								</ObjectList>
+							</ObjectLists>
+						</AuxBus>
+					</ChildrenList>
 				</Bus>
 			</ChildrenList>
 		</WorkUnit>

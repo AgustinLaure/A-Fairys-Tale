@@ -8,6 +8,7 @@ public class MolesAudio : MonoBehaviour
     {
         [SerializeField] public AK.Wwise.Event showSound;
         [SerializeField] public AK.Wwise.Event hideSound;
+        public GameObject moleObject;
     }
 
     private ServiceLocator serviceLocator;
@@ -26,12 +27,12 @@ public class MolesAudio : MonoBehaviour
     private void HandleMoleShow(OnMoleShow data)
     {
         Debug.Log("mostre");
-        moleSounds[data.moleId].showSound.Post(gameObject);
+        moleSounds[data.moleId].showSound.Post(moleSounds[data.moleId].moleObject);
     }
 
     private void HandleMoleHide(OnMoleHide data)
     {
         Debug.Log("escondi");
-        moleSounds[data.moleId].hideSound.Post(gameObject);
+        moleSounds[data.moleId].hideSound.Post(moleSounds[data.moleId].moleObject);
     }
 }

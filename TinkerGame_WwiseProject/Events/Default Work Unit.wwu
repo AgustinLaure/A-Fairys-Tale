@@ -134,6 +134,48 @@
 								</Action>
 							</ChildrenList>
 						</Event>
+						<Event Name="Play_SFX_Chant_007" ID="{38D90221-51F4-4D1A-9071-B72FDF3EC801}">
+							<ChildrenList>
+								<Action Name="" ID="{61D08D9A-208C-4B63-86F5-93E47D79FB52}" ShortID="5872396">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SFX_Chant-007" ID="{C5BEDFD6-DE3F-4A5F-B4AA-FFD3930335D6}" WorkUnitID="{A34694F1-E656-4321-AC2E-27E578728E1B}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+								<Action Name="" ID="{1B84119B-CC46-403A-BEE6-5E4B6FC7BD1A}" ShortID="368900880">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="41"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Play_Dig" ID="{AB2DBD5F-55B2-430F-98ED-64C86BBAD78F}" WorkUnitID="{56C9CC7A-4A56-493A-904C-56B65AFB3036}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_SFX_Chant_006" ID="{9C076CFA-A61F-496F-A966-D636D6C45A7E}">
+							<ChildrenList>
+								<Action Name="" ID="{8ABD33EF-20BA-402A-B2DF-BD05DDEE6B97}" ShortID="164055726">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SFX_Chant-006" ID="{B2BBCB47-5B88-4DA9-9BB7-7D8004CF6297}" WorkUnitID="{A34694F1-E656-4321-AC2E-27E578728E1B}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+								<Action Name="" ID="{3C00E81B-9C67-440B-9F7A-D05619F6B6B2}" ShortID="869715341">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="41"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Play_Dig" ID="{AB2DBD5F-55B2-430F-98ED-64C86BBAD78F}" WorkUnitID="{56C9CC7A-4A56-493A-904C-56B65AFB3036}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
 					</ChildrenList>
 				</Folder>
 			</ChildrenList>
