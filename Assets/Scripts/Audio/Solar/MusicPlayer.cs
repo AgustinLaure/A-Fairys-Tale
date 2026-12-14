@@ -23,7 +23,7 @@ public class MusicPlayer : MonoBehaviour
     {
         if (instance != null)
         {
-            Destroy(this);
+            Destroy(gameObject);
             return;
         }
         instance = this;
@@ -62,6 +62,7 @@ public class MusicPlayer : MonoBehaviour
         }
         else if (sceneName.StartsWith("Level"))
         {
+            levelEnded = false;
             PlayState.SetValue();
             eventBus.Subscribe<OnWin>((Action)ChangeToWinState);
             eventBus.Subscribe<OnLose>((Action)ChangeToLoseState);
