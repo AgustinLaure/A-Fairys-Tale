@@ -182,6 +182,7 @@ public class GameplayLevelManager : LevelManager
     public void OnWin()
     {
         eventBus.Raise<OnWin>();
+        gameManager.AddMaxLevel(3);
     }
     public void OnLose()
     {
