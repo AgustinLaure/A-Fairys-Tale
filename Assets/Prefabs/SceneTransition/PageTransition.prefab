@@ -376,6 +376,7 @@ MonoBehaviour:
   coverSlideOffsetX: 0
   coverTargetScale: 1
   disableCoverAfterSlide: 1
+  zoomOut: 1
 --- !u!1 &8087034895574383360
 GameObject:
   m_ObjectHideFlags: 0
@@ -609,6 +610,7 @@ GameObject:
   - component: {fileID: 3145036764744522287}
   - component: {fileID: 2135794675272391486}
   - component: {fileID: 8412628150402036065}
+  - component: {fileID: 4732057950830151315}
   m_Layer: 0
   m_Name: TransitionCamera
   m_TagString: Untagged
@@ -726,3 +728,16 @@ MonoBehaviour:
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
   m_Version: 2
+--- !u!114 &4732057950830151315
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9148048679422897981}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4df9956db5218334a870e58e23da9370, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AspectStretch
+  targetAspect: 1.7777778

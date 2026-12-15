@@ -5691,6 +5691,7 @@ GameObject:
   - component: {fileID: 946590318}
   - component: {fileID: 946590320}
   - component: {fileID: 946590319}
+  - component: {fileID: 946590321}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -5849,6 +5850,19 @@ MonoBehaviour:
   scalingFactor: 1
   m_posOffsetData: {fileID: 0}
   listenerMask: 1
+--- !u!114 &946590321
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 946590314}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4df9956db5218334a870e58e23da9370, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AspectStretch
+  targetAspect: 1.7777778
 --- !u!114 &958782405 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 6451112330272869771, guid: 84b4ce79e40ce50408a197dc98d694ed, type: 3}
