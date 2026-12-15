@@ -1,5 +1,29 @@
 # Changelog
 
+## [0.13.0] - 2026-12-01
+
+### New
+
+- Page transitions between scenes.
+- Cover and back cover images.
+
+### Changes
+
+- Animated loading screen transition.
+- Updated the folding level texture.
+- Added color to fold data.
+- Font for the level entrances.
+- Fixed folding level text on transition.
+- Fixed loading screen wait time.
+- Fixed a crane bug.
+- Fixed result screen overlapping.
+- Fixed a credits bug.
+- Fixed narrator dialogue order.
+- Player no longer stays suspended on top of the mole collider.
+- Crumpled origamis can be dropped again.
+- Fixed player flickering when aiming right above its head.
+- Fixed the reversed aircraft sprite.
+
 ## [0.12.0] - 2026-11-24
 
 ### New

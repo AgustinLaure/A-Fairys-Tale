@@ -19,9 +19,12 @@ public class UiManager : MonoBehaviour
 
     public void OnRetry()
     {
-        BootStrapper.OnReset();
-        ServiceLocator.Instance.GetService<GameManager>().LoadScene(SceneManager.GetActiveScene().name);
-        Debug.LogError("Reloading scenes is currently broken");
+        SceneLoader.Instance.LoadScene(SceneManager.GetActiveScene().name);
+    }
+
+    public void OnBack()
+    {
+        (ServiceLocator.Instance.GetService<GameManager>().levelManager as FoldingLevelManager).foldManager.ResetLastMove();
     }
 
     public void OnToggleSound()
@@ -37,6 +40,6 @@ public class UiManager : MonoBehaviour
     public void OnExit()
     {
         BootStrapper.OnReset();
-        ServiceLocator.Instance.GetService<GameManager>().LoadScene("MainMenu");
+        SceneLoader.Instance.LoadScene("MainMenu");
     }
 }

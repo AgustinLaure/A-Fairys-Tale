@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: FrogFoldData
   m_EditorClassIdentifier: Assembly-CSharp::OrigamiFigure
   figureName: Frog
+  colorPaper: {r: 0.3401602, g: 0.735849, b: 0.17354919, a: 1}
   startingShape:
     stepName: New step
     flipStep: 0

@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: CraneFoldData
   m_EditorClassIdentifier: Assembly-CSharp::OrigamiFigure
   figureName: Crane
+  colorPaper: {r: 0.94509804, g: 0.94509804, b: 0.94509804, a: 1}
   startingShape:
     stepName: New step
     flipStep: 0
