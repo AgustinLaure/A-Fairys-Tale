@@ -71,7 +71,8 @@ public class Aircraft : Origami
             if (linearVelocity.x != 0f || linearVelocity.y != 0f)
             {
                 Vector3 linear = linearVelocity;
-                Vector3 newUp = Vector3.Cross(linear, Vector3.forward);
+
+                Vector3 newUp = linear.x >= 0f ? Vector3.Cross(linear, Vector3.forward) : Vector3.Cross(Vector3.forward, linear);
 
                 transform.rotation = Quaternion.LookRotation(linear, newUp);
             }
