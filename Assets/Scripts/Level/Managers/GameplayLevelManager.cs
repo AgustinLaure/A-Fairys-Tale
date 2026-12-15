@@ -50,6 +50,8 @@ public class GameplayLevelManager : LevelManager
 
     public int GetCurrentLayerIndex { get { return currentLayerIndex; } }
 
+    public string GetCurrentLayer { get { return sortingLayers[currentLayerIndex]; } }
+
 
     public float GetCamTransitionProgress()
     {
