@@ -29,7 +29,7 @@ This is a game being developed by students from <a href="https://www.imagecampus
 - **Agustina Mailen Islas** - *QA*
 - **Candelaria Pedriel Montes** - *QA*
 - **Maximiliano Pola** - *QA*
-- **Luis Carlos Soucre Venezuela** - *QA*
+- **Luis Carlos Soucre Verenzuela** - *QA*
 
 This game was also possible thanks to the support of:
 
