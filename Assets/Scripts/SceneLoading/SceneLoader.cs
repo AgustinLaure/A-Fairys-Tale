@@ -8,14 +8,18 @@ public class SceneLoader : MonoSingleton<SceneLoader>
     [SerializeField] private LoadingScreen loadingScreen;
     [SerializeField] private PageTransitionManager transitionManager;
 
+    private EventBus eventBus;
+
     public Action OnSceneChangeStart;
 
     private bool isLoading;
-    public  bool zoomOut = true;
+    public bool zoomOut = true;
 
     protected override void OnAwaken()
     {
         ServiceLocator.Instance.AddServiceAsGameObject<SceneLoader>(this);
+
+        eventBus = ServiceLocator.Instance.GetService<EventBus>();
     }
 
     public void LoadScene(string sceneName, float extraLoadTime = 0f, bool useLoadingScreen = true)
@@ -82,6 +86,8 @@ public class SceneLoader : MonoSingleton<SceneLoader>
 
         zoomOut = false;
         isLoading = false;
+
+        eventBus.Raise<OnSceneLoaded>(sceneName);
     }
 
     private IEnumerator FinishLoading(AsyncOperation operation, float extraLoadTime)

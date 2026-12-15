@@ -59,7 +59,7 @@ public class GameManager : MonoSingleton<GameManager>
         Debug.Log("Started level " + activeLevelData.levelName);
 
 
-        ServiceLocator.Instance.GetService<SceneLoader>().LoadScene(activeLevelData.sceneName, (activeLevelData.GetLevelType() == LevelType.Gameplay) ? GameplayLevelManager.extraLevelLoadTime : 0.0f);
+        ServiceLocator.Instance.GetService<SceneLoader>().LoadScene(activeLevelData.sceneName, (activeLevelData.GetLevelType() == LevelType.Gameplay) ? GameplayLevelManager.extraLevelLoadTime : 0.7f);
     }
 
     //public void LoadScene(string name, float loadTime = 0.0f)
