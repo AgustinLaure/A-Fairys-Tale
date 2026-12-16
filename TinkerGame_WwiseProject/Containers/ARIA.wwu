@@ -1812,41 +1812,173 @@
 						</RandomSequenceContainer>
 					</ChildrenList>
 				</Folder>
-				<Folder Name="LVL1 NARRATOR" ID="{CD2890D1-D59F-4252-AD77-AC5E2EF3BAA4}" ShortID="175656989">
+				<Folder Name="AMBIENTES LVL2" ID="{0705AF93-7B7A-40E2-866B-5DCF732712BD}" ShortID="791816112"/>
+				<Folder Name="NARRATOR" ID="{B479DF2B-672C-4481-8661-3EA9B27D7E09}" ShortID="673813818">
 					<ChildrenList>
-						<Sound Name="NARRATOR 1" ID="{B464BD33-593B-476D-8458-32229C535070}" ShortID="590978068">
-							<ReferenceList>
-								<Reference Name="Conversion">
-									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{27A99372-CB67-4916-AF17-D30902E2B362}"/>
-								</Reference>
-								<Reference Name="OutputBus">
-									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{61536535-147B-468A-8F3E-289CD0D8DF37}"/>
-								</Reference>
-							</ReferenceList>
-						</Sound>
-						<Sound Name="NARRATOR 2" ID="{3A9B3955-C3B1-49A5-A047-66FAD5FCCEA5}" ShortID="330632078">
-							<ReferenceList>
-								<Reference Name="Conversion">
-									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{27A99372-CB67-4916-AF17-D30902E2B362}"/>
-								</Reference>
-								<Reference Name="OutputBus">
-									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{61536535-147B-468A-8F3E-289CD0D8DF37}"/>
-								</Reference>
-							</ReferenceList>
-						</Sound>
-						<Sound Name="NARRATOR 3" ID="{A27617EB-29D5-4D8B-85AB-7A375F5E82BC}" ShortID="650634061">
-							<ReferenceList>
-								<Reference Name="Conversion">
-									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{27A99372-CB67-4916-AF17-D30902E2B362}"/>
-								</Reference>
-								<Reference Name="OutputBus">
-									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{61536535-147B-468A-8F3E-289CD0D8DF37}"/>
-								</Reference>
-							</ReferenceList>
-						</Sound>
+						<Folder Name="LVL1" ID="{CD2890D1-D59F-4252-AD77-AC5E2EF3BAA4}" ShortID="175656989">
+							<ChildrenList>
+								<Sound Name="PLACA" ID="{B464BD33-593B-476D-8458-32229C535070}" ShortID="590978068">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{27A99372-CB67-4916-AF17-D30902E2B362}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{61536535-147B-468A-8F3E-289CD0D8DF37}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Narrador_LVL1_01" ID="{9DB312E5-0E27-4C51-981E-81203B02DDF6}">
+											<Language>SFX</Language>
+											<AudioFile>Narrador_LVL1_01.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="412008483"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Narrador_LVL1_01" ID="{9DB312E5-0E27-4C51-981E-81203B02DDF6}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="1" ID="{3A9B3955-C3B1-49A5-A047-66FAD5FCCEA5}" ShortID="330632078">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{27A99372-CB67-4916-AF17-D30902E2B362}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{61536535-147B-468A-8F3E-289CD0D8DF37}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Narrador_LVL1_02" ID="{F40A7566-3DAA-44E3-A9B8-F598E9607F91}">
+											<Language>SFX</Language>
+											<AudioFile>Narrador_LVL1_02.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="272087778"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Narrador_LVL1_02" ID="{F40A7566-3DAA-44E3-A9B8-F598E9607F91}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="2" ID="{A27617EB-29D5-4D8B-85AB-7A375F5E82BC}" ShortID="650634061">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{27A99372-CB67-4916-AF17-D30902E2B362}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{61536535-147B-468A-8F3E-289CD0D8DF37}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Narrador_LVL1_03" ID="{3670914E-C294-407D-B5F9-52619532D200}">
+											<Language>SFX</Language>
+											<AudioFile>Narrador_LVL1_03.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="446090255"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Narrador_LVL1_03" ID="{3670914E-C294-407D-B5F9-52619532D200}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="3" ID="{688A6C92-3ADC-402A-BEAA-7BE33C4B6F92}" ShortID="15763800">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{27A99372-CB67-4916-AF17-D30902E2B362}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{61536535-147B-468A-8F3E-289CD0D8DF37}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Narrador_LVL1_04" ID="{64E70C1F-A936-496B-8E31-4ED0F8439112}">
+											<Language>SFX</Language>
+											<AudioFile>Narrador_LVL1_04.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="239114160"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Narrador_LVL1_04" ID="{64E70C1F-A936-496B-8E31-4ED0F8439112}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</Folder>
+						<Folder Name="LVL2" ID="{6083F8C9-229D-4E39-9692-8B2D0431BAB6}" ShortID="129410818">
+							<ChildrenList>
+								<Sound Name="1" ID="{AF8A7BD7-D80B-4F90-AEDD-CB19966E4CAF}" ShortID="769593863">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{27A99372-CB67-4916-AF17-D30902E2B362}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{61536535-147B-468A-8F3E-289CD0D8DF37}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Narrador_LVL2_02" ID="{A15B0CAC-0D0C-40C2-BC8E-96BF525F05F0}">
+											<Language>SFX</Language>
+											<AudioFile>Narrador_LVL2_02.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="410770413"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Narrador_LVL2_02" ID="{A15B0CAC-0D0C-40C2-BC8E-96BF525F05F0}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="2" ID="{4B5AB978-416D-4853-81D8-FFC3853DEA28}" ShortID="919769014">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{27A99372-CB67-4916-AF17-D30902E2B362}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{61536535-147B-468A-8F3E-289CD0D8DF37}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Narrador_LVL2_03" ID="{EE0276FD-12B2-4EB8-A419-978E6CA405EA}">
+											<Language>SFX</Language>
+											<AudioFile>Narrador_LVL2_03.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="1018980988"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Narrador_LVL2_03" ID="{EE0276FD-12B2-4EB8-A419-978E6CA405EA}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="PLACA" ID="{A4E8578E-E36E-434E-BACB-59697F78F0B7}" ShortID="494874187">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{27A99372-CB67-4916-AF17-D30902E2B362}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{61536535-147B-468A-8F3E-289CD0D8DF37}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Narrador_LVL2_01" ID="{8F7B95FA-7CD9-471C-8C9E-56D6108D9B04}">
+											<Language>SFX</Language>
+											<AudioFile>Narrador_LVL2_01.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="966168559"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Narrador_LVL2_01" ID="{8F7B95FA-7CD9-471C-8C9E-56D6108D9B04}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</Folder>
 					</ChildrenList>
 				</Folder>
-				<Folder Name="AMBIENTES LVL2" ID="{0705AF93-7B7A-40E2-866B-5DCF732712BD}" ShortID="791816112"/>
 			</ChildrenList>
 		</WorkUnit>
 	</Containers>
