@@ -20,9 +20,11 @@ namespace AK
         static const AkUniqueID CRAFT_FROG = 3111418502U;
         static const AkUniqueID CRAFT_PLANE = 836781738U;
         static const AkUniqueID DOWN_ARROW = 2769177551U;
+        static const AkUniqueID DROP = 1878686274U;
         static const AkUniqueID FALLING_OBJECT = 1792490428U;
         static const AkUniqueID FROG = 2492899947U;
         static const AkUniqueID FROG_SFX = 2939373439U;
+        static const AkUniqueID GRAB = 906520831U;
         static const AkUniqueID JUMP = 3833651337U;
         static const AkUniqueID LANDING_CHARACTER = 1936151990U;
         static const AkUniqueID LANDING_OBJECT = 333435048U;

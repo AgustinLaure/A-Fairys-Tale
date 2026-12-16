@@ -218,6 +218,18 @@
 								</Action>
 							</ChildrenList>
 						</Event>
+						<Event Name="GRAB" ID="{70CE6CD6-A981-4CF9-B5D0-B349CA33703B}">
+							<ChildrenList>
+								<Action Name="" ID="{018F09A6-1905-4686-8871-4B053964A04C}" ShortID="242526909">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="GRAB" ID="{6D386718-0CAD-46EB-AF96-19CE917A5111}" WorkUnitID="{EDA905B6-B650-44E5-A032-A63C4979B815}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="DROP" ID="{F52C1C60-A636-4EC0-9AA4-0BC334263F56}"/>
 					</ChildrenList>
 				</Folder>
 			</ChildrenList>

@@ -16,6 +16,7 @@ GameObject:
   - component: {fileID: 2120567086446297282}
   - component: {fileID: 2659350722758475579}
   - component: {fileID: 8061905526370554725}
+  - component: {fileID: 4413921494205835147}
   m_Layer: 0
   m_Name: CHAUDIO
   m_TagString: Untagged
@@ -158,3 +159,19 @@ MonoBehaviour:
     idInternal: 0
     valueGuidInternal: 
     WwiseObjectReference: {fileID: 11400000, guid: 2127bf56bed1f7c4c8e379e9e295008d, type: 2}
+--- !u!114 &4413921494205835147
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6052420212933365123}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f546673d19a217c40bc2234f8c9274a1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GRABSFX
+  Grab:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: bc73bbfd08dfe034cb7c2d2feed63ade, type: 2}
