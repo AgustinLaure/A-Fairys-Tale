@@ -9,6 +9,17 @@ public class UiManager : MonoBehaviour
     bool isInputActive = true;
     public float nextLevelTransitionTime = 1.5f;
 
+    [SerializeField] private GameObject nextButton;
+    [SerializeField] private GameObject nextButtonHolder;
+
+    public void Start()
+    {
+#if !UNITY_EDITOR && !DEVELOPMENT_BUILD
+        nextButton.SetActive(false);  
+        nextButtonHolder.SetActive(false);  
+#endif
+    }
+
     public void OnEnable()
     {
         isInputActive = true;

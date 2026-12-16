@@ -565,7 +565,6 @@ public class FoldManager : MonoSingleton<FoldManager>
             }
             gameManager.AddMaxLevel(maxLevel);
 
-
             uiManager.OnNextLevel();
         }
     }
