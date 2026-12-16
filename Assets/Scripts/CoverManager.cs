@@ -34,7 +34,7 @@ public class CoverManager : MonoBehaviour
     }
     void Update()
     {
-        if (Mouse.current.leftButton.wasReleasedThisFrame)
+        if (Mouse.current.leftButton.wasReleasedThisFrame && isShowing)
         {
             SceneLoader.Instance.LoadScene("MainMenu", 0, false);
 
