@@ -33,15 +33,21 @@ namespace AK
         static const AkUniqueID LITTLECASCADE = 3962657337U;
         static const AkUniqueID MUSHROOM = 1941802987U;
         static const AkUniqueID MX = 1685527054U;
-        static const AkUniqueID NARRATOR = 3272864290U;
         static const AkUniqueID OBJECT_PICKUP = 3492552507U;
         static const AkUniqueID PAGEFLIP = 2880955877U;
         static const AkUniqueID PAPERPLANE = 610481649U;
         static const AkUniqueID PAPERPLANE_HIT = 759833779U;
         static const AkUniqueID PLANE_CHANGE = 2344998400U;
+        static const AkUniqueID PLAY_01 = 3168847875U;
+        static const AkUniqueID PLAY_1 = 1774091847U;
+        static const AkUniqueID PLAY_02 = 3168847872U;
+        static const AkUniqueID PLAY_2 = 1774091844U;
+        static const AkUniqueID PLAY_3 = 1774091845U;
         static const AkUniqueID PLAY_BIRDSONG = 22640720U;
         static const AkUniqueID PLAY_DIG = 3092915530U;
         static const AkUniqueID PLAY_LEVEL1 = 3659125941U;
+        static const AkUniqueID PLAY_PLACA = 2471533287U;
+        static const AkUniqueID PLAY_PLACA_01 = 1900664619U;
         static const AkUniqueID PLAY_SFX_CHANT_001 = 3046699126U;
         static const AkUniqueID PLAY_SFX_CHANT_002 = 3046699125U;
         static const AkUniqueID PLAY_SFX_CHANT_003 = 3046699124U;
@@ -74,6 +80,18 @@ namespace AK
                 static const AkUniqueID NONE = 748895195U;
             } // namespace STATE
         } // namespace AMBIANCELAYER
+
+        namespace MASTER
+        {
+            static const AkUniqueID GROUP = 4056684167U;
+
+            namespace STATE
+            {
+                static const AkUniqueID MUTE = 2974103762U;
+                static const AkUniqueID NONE = 748895195U;
+                static const AkUniqueID UNMUTE = 2156697475U;
+            } // namespace STATE
+        } // namespace MASTER
 
         namespace MX_STATE
         {

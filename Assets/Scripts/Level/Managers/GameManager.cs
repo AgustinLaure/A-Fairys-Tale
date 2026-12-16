@@ -20,9 +20,25 @@ public class GameManager : MonoSingleton<GameManager>
 
     public LoadingScreen loadingScreen;
 
+    private int maxLevelWon = 0;
+
+    private const string maxLevelWonName = "MaxLevelWon";
+
+    public int GetMaxLevelWon { get { return maxLevelWon; } }
+
     protected override void OnAwaken()
     {
         ServiceLocator.Instance.AddServiceAsGameObject<GameManager>(this);
+
+        maxLevelWon = PlayerPrefs.GetInt(maxLevelWonName);
+    }
+
+    public void AddMaxLevel(int maxLevel)
+    {
+        if (maxLevel > maxLevelWon)
+        {
+            maxLevelWon = maxLevel;
+        }
     }
 
     public void SetActiveLevelManager(LevelManager levelManager)
@@ -83,5 +99,10 @@ public class GameManager : MonoSingleton<GameManager>
         {
             //unmute logic
         }
+    }
+
+    private void OnDestroy()
+    {
+        PlayerPrefs.SetInt(maxLevelWonName, maxLevelWon);
     }
 }

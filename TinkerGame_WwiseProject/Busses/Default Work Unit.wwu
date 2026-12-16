@@ -24,6 +24,32 @@
 							</ObjectLists>
 						</AuxBus>
 					</ChildrenList>
+					<StateInfo>
+						<StateGroupList>
+							<StateGroupInfo>
+								<StateGroupRef Name="MASTER" ID="{1CC9E689-0CAC-4D73-9AC9-1F17A60E3E39}"/>
+								<StateGroupInfo Name="" ID="{D1667054-5784-4131-9D0E-0D0351DF8595}" ShortID="276178519"/>
+							</StateGroupInfo>
+						</StateGroupList>
+						<CustomStateList>
+							<CustomState>
+								<StateRef Name="None" ID="{A5901FDE-C9C2-484B-BD4D-F2BD8624B2D5}"/>
+								<CustomState Name="" ID="{2E8C145A-A093-49CF-A53C-1274DA30F580}" ShortID="440305799"/>
+							</CustomState>
+							<CustomState>
+								<StateRef Name="Mute" ID="{1D85F8E0-BE0B-498A-B3CC-B9C37999B2BC}"/>
+								<CustomState Name="" ID="{BD4C0539-E653-405E-8EA1-7FFEE5BF2A66}" ShortID="94108003">
+									<PropertyList>
+										<Property Name="BusVolume" Type="Real64" Value="-108"/>
+									</PropertyList>
+								</CustomState>
+							</CustomState>
+							<CustomState>
+								<StateRef Name="Unmute" ID="{0D99BEB8-85A9-4EC8-8A5B-C2522566FF2E}"/>
+								<CustomState Name="" ID="{06082E5C-0119-40C9-89EA-9AB22AEA5C84}" ShortID="482113167"/>
+							</CustomState>
+						</CustomStateList>
+					</StateInfo>
 				</Bus>
 			</ChildrenList>
 		</WorkUnit>

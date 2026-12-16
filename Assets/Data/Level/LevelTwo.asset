@@ -21,12 +21,12 @@ MonoBehaviour:
     sound:
       idInternal: 0
       valueGuidInternal: 
-      WwiseObjectReference: {fileID: 0}
+      WwiseObjectReference: {fileID: 11400000, guid: 6687408dc07b95048960ec391d15ae4e, type: 2}
     shownTime: 10
   - text: That fox won't move unless you catch his attention...
     sound:
       idInternal: 0
       valueGuidInternal: 
-      WwiseObjectReference: {fileID: 0}
+      WwiseObjectReference: {fileID: 11400000, guid: 457127ae1b2fa994fafc70c603d52c7b, type: 2}
     shownTime: 8
   level: 0

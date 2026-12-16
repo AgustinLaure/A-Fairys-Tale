@@ -1,8 +1,10 @@
+using NUnit.Framework;
 using System.Collections;
 using UnityEditor;
 using UnityEngine;
 using UnityEngine.UI;
 using UnityEngine.Video;
+using static PageTransition;
 
 public class MainMenuManager : MonoBehaviour
 {
@@ -26,6 +28,11 @@ public class MainMenuManager : MonoBehaviour
     [SerializeField] private CanvasGroup birdCanvasGroup;
     [SerializeField] private CanvasGroup foxCanvasGroup;
 
+    [SerializeField] private CanvasGroup frogButtonCG;
+    [SerializeField] private CanvasGroup birdButtonCG;
+    [SerializeField] private CanvasGroup craneButtonCG;
+    [SerializeField] private CanvasGroup foxButtonCG;
+
     [SerializeField] private Image fade;
 
     [SerializeField] private VideoPlayer creditsVideoPlayer;
@@ -35,6 +42,7 @@ public class MainMenuManager : MonoBehaviour
     [Header("Config")]
     [SerializeField] private float fadeTime;
     [SerializeField] private float creditsTimeToPlayVideo;
+    [SerializeField] private float inactiveLevelsAlpha;
 
     private WaitForSeconds creditsTimer;
 
@@ -69,6 +77,25 @@ public class MainMenuManager : MonoBehaviour
 
         creditsVideoPlayer.Play();
         creditsVideoPlayer.Stop();
+
+        int maxLevel = gameManager.GetMaxLevelWon;
+
+#if !UNITY_EDITOR
+
+        SetButtonState(frogButtonCG, maxLevel >= 1);
+
+        SetButtonState(birdButtonCG, maxLevel >= 2);
+
+        SetButtonState(craneButtonCG, maxLevel >= 3);
+
+        SetButtonState(foxButtonCG, maxLevel >= 4);
+#endif
+    }
+
+    private void SetButtonState(CanvasGroup canvas, bool state)
+    {
+        canvas.alpha = state ? 1 : inactiveLevelsAlpha;
+        canvas.interactable = state;
     }
 
     private void HandleBirdPlay()
@@ -138,11 +165,8 @@ public class MainMenuManager : MonoBehaviour
 
     private void HandleExitButton()
     {
-#if UNITY_EDITOR
-        UnityEditor.EditorApplication.isPlaying = false;
-#else
-        Application.Quit();
-#endif
+        exitButton.interactable = false;
+        SceneLoader.Instance.QuitGame("CoverScene");
     }
 
     private IEnumerator CreditsPlayVideoCoroutine()

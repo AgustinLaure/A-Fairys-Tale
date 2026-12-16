@@ -13,6 +13,7 @@ public class Aircraft : Origami
     private EventBus eventBus;
     private bool aimAnimEnded = false;
     private bool throwAnimEnded = false;
+    private LevelManager levelManager;
 
     [Header("Config")]
     [SerializeField] private float impulse;
@@ -20,6 +21,10 @@ public class Aircraft : Origami
     [SerializeField] private float accelDuration;
     [SerializeField] private float timeToEnablePlayerCollision;
     [SerializeField] private float rotationThreshold;
+    [SerializeField] private GameObject aircraftTrace;
+
+    [SerializeField] private SpriteRenderer baseFormSpriteRenderer;
+    [SerializeField] private SpriteRenderer[] traces;
 
     private Vector3 direction;
     private bool shouldLaunch = false;
@@ -35,12 +40,13 @@ public class Aircraft : Origami
     private const ForceMode launchForceMode = ForceMode.VelocityChange;
     private const ForceMode accelForceMode = ForceMode.Acceleration;
 
-
+    private Quaternion lastDesiredRotation;
     private void Awake()
     {
         rb = GetComponent<Rigidbody>();
         areaCollider.OnColliderEntered += HandleCollision;
 
+        levelManager = ServiceLocator.Instance.GetService<LevelManager>();
         crumpleColliderSize = 0.06f;
     }
 
@@ -71,7 +77,8 @@ public class Aircraft : Origami
             if (linearVelocity.x != 0f || linearVelocity.y != 0f)
             {
                 Vector3 linear = linearVelocity;
-                Vector3 newUp = Vector3.Cross(linear, Vector3.forward);
+
+                Vector3 newUp = linear.x >= 0f ? Vector3.Cross(linear, Vector3.forward) : Vector3.Cross(Vector3.forward, linear);
 
                 transform.rotation = Quaternion.LookRotation(linear, newUp);
             }
@@ -129,6 +136,9 @@ public class Aircraft : Origami
     private void HandleRotation()
     {
         Vector3 mouseWorldPosition = GetMouseWorldPosition();
+
+        float centerX = transform.position.x;
+
         Quaternion desiredRotation = Quaternion.identity;
 
         if (mouseWorldPosition.x > transform.position.x + rotationThreshold)
@@ -139,8 +149,16 @@ public class Aircraft : Origami
         {
             desiredRotation = facingRightRotation;
         }
+        else
+        {
+            return;
+        }
 
-        eventBus.Raise<OnRotatePlayer>(desiredRotation);
+        if (desiredRotation != lastDesiredRotation)
+        {
+            lastDesiredRotation = desiredRotation;
+            eventBus.Raise<OnRotatePlayer>(desiredRotation);
+        }
     }
 
     public override void Disable()
@@ -166,7 +184,14 @@ public class Aircraft : Origami
 
         yield return new WaitUntil(() => aimAnimEnded);
 
+        foreach (SpriteRenderer trace in traces)
+        {
+            trace.sortingLayerID = baseFormSpriteRenderer.sortingLayerID;
+            trace.sortingLayerName = baseFormSpriteRenderer.sortingLayerName;
+        }
+
         bool hasClicked = false;
+        aircraftTrace.gameObject.SetActive(true);
         while (!hasClicked)
         {
             yield return null;
@@ -174,8 +199,19 @@ public class Aircraft : Origami
             cursorPosition = cursorPosAction.ReadValue<Vector2>();
             HandleRotation();
 
+            Vector3 mouseWorldPos = GetMouseWorldPosition();
+            Vector3 aimDir = mouseWorldPos - aircraftTrace.transform.position;
+            aimDir.z = 0f;
+
+            Vector2 dirNormalized = ((Vector2)aimDir).normalized;
+            float angle = Mathf.Atan2(dirNormalized.y, dirNormalized.x) * Mathf.Rad2Deg;
+
+            aircraftTrace.gameObject.transform.rotation = Quaternion.Euler(0f, 0f, angle);
+
             hasClicked = usePropAction.WasPressedThisFrame();
         }
+
+        aircraftTrace.gameObject.SetActive(false);
 
         Vector3 cursorPos = GetMouseWorldPosition();
 
