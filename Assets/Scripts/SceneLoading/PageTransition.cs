@@ -22,6 +22,9 @@ public class PageTransition : MonoBehaviour
     [SerializeField] private float endAngle = -180f;
     [SerializeField] private float transitionWaitTime = 0.25f;
 
+    [Header("Background")]
+    [SerializeField] private RectTransform backTransform;
+
     [Header("Cover Slide")]
     [SerializeField] private float coverSlideOffsetX = -100f;
     [SerializeField] private float coverTargetScale = 1.25f;
@@ -76,6 +79,7 @@ public class PageTransition : MonoBehaviour
     public void BeginSwap(Camera sceneCamera)
     {
         mainTransform.localScale = Vector3.one;
+        backTransform.localScale = Vector3.one;
 
         transitionCanvas.SetActive(true);
         transitionCamera.enabled = true;
