@@ -8054,6 +8054,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: ResultScreen
       objectReference: {fileID: 0}
+    - target: {fileID: 4298857833564227914, guid: fabe3bd773ce3804db2bfa3c56a15711, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 743a38b56630e4b46916ca2e7a9b6bf0, type: 2}
+    - target: {fileID: 4298857833564227914, guid: fabe3bd773ce3804db2bfa3c56a15711, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: -1044127021470210141, guid: 743a38b56630e4b46916ca2e7a9b6bf0, type: 2}
+    - target: {fileID: 4298857833564227914, guid: fabe3bd773ce3804db2bfa3c56a15711, type: 3}
+      propertyPath: m_hasFontAssetChanged
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5236128397700083023, guid: fabe3bd773ce3804db2bfa3c56a15711, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -8072,6 +8084,18 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5236128397700083023, guid: fabe3bd773ce3804db2bfa3c56a15711, type: 3}
       propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5948584411745752855, guid: fabe3bd773ce3804db2bfa3c56a15711, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 743a38b56630e4b46916ca2e7a9b6bf0, type: 2}
+    - target: {fileID: 5948584411745752855, guid: fabe3bd773ce3804db2bfa3c56a15711, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: -1044127021470210141, guid: 743a38b56630e4b46916ca2e7a9b6bf0, type: 2}
+    - target: {fileID: 5948584411745752855, guid: fabe3bd773ce3804db2bfa3c56a15711, type: 3}
+      propertyPath: m_hasFontAssetChanged
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8603441357629221430, guid: fabe3bd773ce3804db2bfa3c56a15711, type: 3}
@@ -8174,6 +8198,18 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 9170670919305062941, guid: fabe3bd773ce3804db2bfa3c56a15711, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 743a38b56630e4b46916ca2e7a9b6bf0, type: 2}
+    - target: {fileID: 9170670919305062941, guid: fabe3bd773ce3804db2bfa3c56a15711, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: -1044127021470210141, guid: 743a38b56630e4b46916ca2e7a9b6bf0, type: 2}
+    - target: {fileID: 9170670919305062941, guid: fabe3bd773ce3804db2bfa3c56a15711, type: 3}
+      propertyPath: m_hasFontAssetChanged
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -8192,6 +8228,7 @@ GameObject:
   - component: {fileID: 946590318}
   - component: {fileID: 946590320}
   - component: {fileID: 946590319}
+  - component: {fileID: 946590321}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -8350,6 +8387,19 @@ MonoBehaviour:
   scalingFactor: 1
   m_posOffsetData: {fileID: 0}
   listenerMask: 1
+--- !u!114 &946590321
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 946590314}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4df9956db5218334a870e58e23da9370, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AspectStretch
+  targetAspect: 1.7777778
 --- !u!114 &958782405 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 6451112330272869771, guid: 84b4ce79e40ce50408a197dc98d694ed, type: 3}
@@ -9131,11 +9181,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9219683156023335954, guid: cb4020f5565fe8e488780e877d83e3b2, type: 3}
       propertyPath: phase2To3Time
-      value: 30
+      value: 80
       objectReference: {fileID: 0}
     - target: {fileID: 9219683156023335954, guid: cb4020f5565fe8e488780e877d83e3b2, type: 3}
       propertyPath: phase3ToLoseTime
-      value: 2
+      value: 10
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

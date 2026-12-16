@@ -1,16 +1,18 @@
 using System;
 using System.Collections;
+using System.Linq;
+using TMPro;
 using UnityEngine;
 using UnityEngine.UIElements;
 
 public class LoadingScreen : MonoSingleton<LoadingScreen>
 {
     [SerializeField] private GameObject loadingVisualPanel;
-    [SerializeField] private Slider progressBar;
+    [SerializeField] private TMP_Text progressText;
+    public int dotsPerSecond = 9;
     public float extraLoadTime = 0.0f;
 
-
-    public event Action<float> OnProgressUpdated;
+    private float startLoadTime = 0.0f;
 
     public bool IsVisible => loadingVisualPanel != null && loadingVisualPanel.activeSelf;
 
@@ -24,20 +26,31 @@ public class LoadingScreen : MonoSingleton<LoadingScreen>
         ServiceLocator.Instance.AddServiceAsGameObject<LoadingScreen>(this);
     }
 
-    public void UpdateProgress(float progress)
+    public void Update()
     {
-        float clamped = Mathf.Clamp01(progress);
+        if (progressText == null) return;
 
-        if (progressBar != null)
+        float loadTime = Time.time - startLoadTime;
+        int step = Mathf.FloorToInt(loadTime) % dotsPerSecond;
+
+        string loadText = "Loading";
+
+        for (int i = 0; i < step; i++)
         {
-            progressBar.value = clamped;
+            loadText += ".";
         }
 
-        OnProgressUpdated?.Invoke(clamped);
+        progressText.text = loadText;
+    }
+
+    public void UpdateProgress(float progress)
+    {
     }
 
     public void Show()
     {
+        startLoadTime = Time.time;
+
         UpdateProgress(0f);
 
         if (loadingVisualPanel != null)

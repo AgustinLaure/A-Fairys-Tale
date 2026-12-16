@@ -19,6 +19,8 @@ public static class BootStrapper
 
         serviceLocator.AddServiceFromPrefab<MusicPlayer>(Resources.Load<GameObject>("MusicManager"), true);
 
+        Application.backgroundLoadingPriority = ThreadPriority.Low;
+
         //CreateMonoSingletonGameObject<CheatManager>();
     }
 

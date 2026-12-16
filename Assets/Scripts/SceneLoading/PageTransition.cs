@@ -4,6 +4,13 @@ using UnityEngine.UI;
 
 public class PageTransition : MonoBehaviour
 {
+    public enum PageTransitionType
+    {
+        NormalPageTurn,
+        OpenBook,
+        CloseBook
+    }
+
     [Header("Rig & Rendering")]
     [SerializeField] private Camera transitionCamera;
     [SerializeField] private GameObject transitionCanvas;
@@ -22,6 +29,9 @@ public class PageTransition : MonoBehaviour
     [SerializeField] private float endAngle = -180f;
     [SerializeField] private float transitionWaitTime = 0.25f;
 
+    [Header("Background")]
+    [SerializeField] private RectTransform backTransform;
+
     [Header("Cover Slide")]
     [SerializeField] private float coverSlideOffsetX = -100f;
     [SerializeField] private float coverTargetScale = 1.25f;
@@ -33,6 +43,8 @@ public class PageTransition : MonoBehaviour
     private RenderTexture secondPageRT;
 
     public bool zoomOut = true;
+
+    public PageTransitionType transitionType = PageTransitionType.OpenBook;
 
     private void Awake()
     {
@@ -53,10 +65,20 @@ public class PageTransition : MonoBehaviour
         firstPageRT = CreateRenderTexture(depth: 0);
         ScreenCapture.CaptureScreenshotIntoRenderTexture(firstPageRT);
 
-        coverPageImage.texture = firstPageRT;
-        coverPageImage.uvRect = SystemInfo.graphicsUVStartsAtTop
-            ? new Rect(0f, 1f, 1f, -1f)
-            : new Rect(0f, 0f, 1f, 1f);
+        if (transitionType != PageTransitionType.CloseBook)
+        {
+            coverPageImage.texture = firstPageRT;
+            coverPageImage.uvRect = SystemInfo.graphicsUVStartsAtTop
+                ? new Rect(0f, 1f, 1f, -1f)
+                : new Rect(0f, 0f, 1f, 1f);
+        }
+        else
+        {
+            nextPageImage.texture = firstPageRT;
+            nextPageImage.uvRect = SystemInfo.graphicsUVStartsAtTop
+                ? new Rect(0f, 1f, 1f, -1f)
+                : new Rect(0f, 0f, 1f, 1f);
+        }
     }
 
     public void CaptureSecondPage(Camera sceneCamera)
@@ -70,12 +92,22 @@ public class PageTransition : MonoBehaviour
         sceneCamera.Render();
         sceneCamera.targetTexture = previousTarget;
 
-        nextPageImage.texture = secondPageRT;
+        if (transitionType == PageTransitionType.CloseBook)
+        {
+            coverPageImage.texture = secondPageRT;
+            coverPageImage.uvRect = new Rect(0f, 0f, 1f, 1f);
+        }
+        else
+        {
+            nextPageImage.texture = secondPageRT;
+            nextPageImage.uvRect = new Rect(0f, 0f, 1f, 1f);
+        }
     }
 
     public void BeginSwap(Camera sceneCamera)
     {
         mainTransform.localScale = Vector3.one;
+        backTransform.localScale = Vector3.one;
 
         transitionCanvas.SetActive(true);
         transitionCamera.enabled = true;
@@ -99,10 +131,60 @@ public class PageTransition : MonoBehaviour
 
     public IEnumerator PlayTransition()
     {
-        yield return ZoomOutCoroutine();
-        yield return PageFlipCoroutine();
+        if (transitionType == PageTransitionType.CloseBook)
+        {
+            yield return PlayCloseBookTransition();
+            yield break;
+        }
+
+        bool useZoom = transitionType == PageTransitionType.OpenBook;
+
+        if (useZoom)
+        {
+            yield return ZoomOutCoroutine();
+        }
+
+        yield return PageFlipCoroutine(0f, endAngle);
         yield return new WaitForSecondsRealtime(transitionWaitTime);
-        yield return ZoomInCoroutine();
+
+        if (useZoom)
+        {
+            yield return ZoomInCoroutine();
+        }
+    }
+
+    private IEnumerator PlayCloseBookTransition()
+    {
+        Vector2 closedPos = coverTransform.anchoredPosition;
+        Vector2 openPos = closedPos + new Vector2(coverSlideOffsetX, 0f);
+        Vector3 closedScale = coverTransform.localScale;
+        Vector3 openScale = new Vector3(coverTargetScale, coverTargetScale, 1f);
+
+        coverTransform.gameObject.SetActive(true);
+        coverTransform.localRotation = Quaternion.Euler(0f, endAngle, 0f);
+        coverTransform.anchoredPosition = openPos;
+        coverTransform.localScale = openScale;
+        mainTransform.localScale = Vector3.one;
+
+        float elapsed = 0f;
+        while (elapsed < zoomInTime)
+        {
+            elapsed += Time.unscaledDeltaTime;
+            float t = Mathf.SmoothStep(0f, 1f, Mathf.Clamp01(elapsed / zoomInTime));
+
+            mainTransform.localScale = Vector3.Lerp(Vector3.one, zoomedOutScale, t);
+            coverTransform.localScale = Vector3.Lerp(openScale, closedScale, t);
+            coverTransform.anchoredPosition = Vector2.Lerp(openPos, closedPos, t);
+            yield return null;
+        }
+
+        mainTransform.localScale = zoomedOutScale;
+        coverTransform.localScale = closedScale;
+        coverTransform.anchoredPosition = closedPos;
+
+        yield return new WaitForSecondsRealtime(transitionWaitTime);
+
+        yield return PageFlipCoroutine(endAngle, 0f);
     }
 
     private IEnumerator ZoomOutCoroutine()
@@ -123,21 +205,35 @@ public class PageTransition : MonoBehaviour
         mainTransform.localScale = zoomedOutScale;
     }
 
-    private IEnumerator PageFlipCoroutine()
+    private IEnumerator PageFlipCoroutine(float fromAngle, float toAngle)
     {
         float elapsed = 0f;
-        Quaternion startRot = coverTransform.localRotation;
-        Quaternion endRot = Quaternion.Euler(0f, endAngle, 0f);
+        Quaternion startRot = Quaternion.Euler(0f, fromAngle, 0f);
+        Quaternion endRot = Quaternion.Euler(0f, toAngle, 0f);
+
+        bool isClosing = transitionType == PageTransitionType.CloseBook;
+
+        if (isClosing)
+        {
+            coverPageImage.enabled = false;
+        }
 
         while (elapsed < pageAnimationTime)
         {
             elapsed += Time.unscaledDeltaTime;
             float t = Mathf.SmoothStep(0f, 1f, Mathf.Clamp01(elapsed / pageAnimationTime));
 
+            float currentAngle = Mathf.Lerp(fromAngle, toAngle, t);
+            if (isClosing && currentAngle > -90f && !coverPageImage.enabled)
+            {
+                coverPageImage.enabled = true;
+            }
+
             coverTransform.localRotation = Quaternion.Slerp(startRot, endRot, t);
             yield return null;
         }
 
+        coverPageImage.enabled = true;
         coverTransform.localRotation = endRot;
     }
 

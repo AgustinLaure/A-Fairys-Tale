@@ -500,7 +500,6 @@ GameObject:
   - component: {fileID: 1523539107608375293}
   - component: {fileID: 4965547712488391623}
   - component: {fileID: 33019397194163397}
-  - component: {fileID: 7938296881209758064}
   m_Layer: 9
   m_Name: Collider
   m_TagString: Untagged
@@ -552,22 +551,6 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 3.14
   m_Center: {x: 0, y: 0, z: 0}
---- !u!114 &7938296881209758064
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8554481571181995059}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 20ad09851dadecb43903a8c34333f043, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Teletransportable
-  tpTransform: {fileID: 3368562782171729873}
-  rb: {fileID: 3904340358815610322}
-  telelporResetTime: 0.5
-  layerIndex: -1
 --- !u!1 &8895388687479053756
 GameObject:
   m_ObjectHideFlags: 0
