@@ -21,7 +21,17 @@ MonoBehaviour:
     layersToGrab: -1
     layerCheckpoints: []
   steps:
-  - stepName: Top corners
+  - stepName: Left corner
+    flipStep: 0
+    targetShape:
+    - {x: -5, y: 0}
+    - {x: 0, y: 5}
+    - {x: 5, y: 5}
+    - {x: 5, y: -5}
+    - {x: -5, y: -5}
+    layersToGrab: -1
+    layerCheckpoints: []
+  - stepName: Right corner
     flipStep: 0
     targetShape:
     - {x: -5, y: 0}

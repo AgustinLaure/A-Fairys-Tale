@@ -74,7 +74,7 @@ MonoBehaviour:
     layersToGrab: 2
     layerCheckpoints:
     - position: {x: -1.4, y: 1.7}
-      requiredLayers: 2
+      requiredLayers: 3
   - stepName: Right front leg
     flipStep: 0
     targetShape:
@@ -93,7 +93,7 @@ MonoBehaviour:
     layersToGrab: 2
     layerCheckpoints:
     - position: {x: 1.4, y: 1.7}
-      requiredLayers: 2
+      requiredLayers: 3
   - stepName: Fold bottom up
     flipStep: 0
     targetShape:
@@ -129,4 +129,4 @@ MonoBehaviour:
     layersToGrab: 1
     layerCheckpoints:
     - position: {x: 0, y: -2.75}
-      requiredLayers: 1
+      requiredLayers: 2
