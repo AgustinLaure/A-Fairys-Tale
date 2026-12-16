@@ -33,7 +33,7 @@ public class PauseManager : MonoBehaviour
     {
         if (fadeCoroutine == null)
         {
-            StartCoroutine(FadeCoroutine(pauseCanvasGroup,controlsCanvasGroup));
+            StartCoroutine(FadeCoroutine(pauseCanvasGroup, controlsCanvasGroup));
         }
     }
 
@@ -97,6 +97,6 @@ public class PauseManager : MonoBehaviour
     public void OnExit()
     {
         BootStrapper.OnReset();
-        SceneLoader.Instance.LoadScene("MainMenu");
+        SceneLoader.Instance.LoadScene("MainMenu", 3f);
     }
 }

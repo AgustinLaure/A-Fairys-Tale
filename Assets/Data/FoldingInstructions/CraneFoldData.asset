@@ -21,57 +21,72 @@ MonoBehaviour:
     layersToGrab: -1
     layerCheckpoints: []
   steps:
-  - stepName: Preliminary Triangle
+  - stepName: Fold in half
     flipStep: 0
     targetShape:
+    - {x: -5, y: 0}
     - {x: -5, y: 5}
     - {x: 5, y: 5}
-    - {x: 5, y: -5}
+    - {x: 5, y: 0}
     layersToGrab: -1
     layerCheckpoints: []
-  - stepName: Bird Base Prep
+  - stepName: Right corner
     flipStep: 0
     targetShape:
-    - {x: 0, y: 0}
-    - {x: 5, y: 5}
-    - {x: 5, y: -5}
-    layersToGrab: -1
-    layerCheckpoints: []
-  - stepName: Simulate Squash (Wings)
-    flipStep: 0
-    targetShape:
+    - {x: -5, y: 0}
     - {x: -5, y: 5}
-    - {x: 5, y: 5}
-    - {x: 5, y: -5}
-    - {x: 0, y: 0}
-    layersToGrab: 2
-    layerCheckpoints:
-    - position: {x: -2, y: 4}
-      requiredLayers: 2
-  - stepName: Reverse Fold Neck
+    - {x: 0, y: 5}
+    - {x: 5, y: 0}
+    layersToGrab: -1
+    layerCheckpoints: []
+  - stepName: Left corner
+    flipStep: 0
+    targetShape:
+    - {x: -5, y: 0}
+    - {x: 0, y: 5}
+    - {x: 5, y: 0}
+    layersToGrab: -1
+    layerCheckpoints: []
+  - stepName: Fold neck
     flipStep: 0
     targetShape:
     - {x: 0, y: 0}
-    - {x: 5, y: -5}
-    - {x: 5, y: 5}
-    - {x: -3, y: 5}
-    - {x: -3, y: 7}
-    - {x: -5, y: 3}
-    layersToGrab: 2
-    layerCheckpoints:
-    - position: {x: -3.5, y: 5.5}
-      requiredLayers: 2
-  - stepName: Reverse Fold Tail
+    - {x: 5, y: 0}
+    - {x: 0, y: 5}
+    - {x: -2.143, y: 2.857}
+    - {x: -3, y: 4}
+    - {x: -3.333, y: 1.667}
+    layersToGrab: -1
+    layerCheckpoints: []
+  - stepName: Fold head
     flipStep: 0
     targetShape:
     - {x: 0, y: 0}
-    - {x: 2, y: -2}
-    - {x: 5, y: 1}
-    - {x: 5, y: 5}
-    - {x: -3, y: 5}
-    - {x: -3, y: 7}
-    - {x: -5, y: 3}
-    layersToGrab: 2
+    - {x: 5, y: 0}
+    - {x: 0, y: 5}
+    - {x: -2.5, y: 2.5}
+    - {x: -3.125, y: 3.125}
+    - {x: -4, y: 3}
+    - {x: -3.226, y: 2.419}
+    - {x: -3.333, y: 1.667}
+    layersToGrab: 4
     layerCheckpoints:
-    - position: {x: 4.5, y: 0}
-      requiredLayers: 2
+    - position: {x: -3.65, y: 2.9}
+      requiredLayers: 4
+    - position: {x: 0.5, y: 3.5}
+      requiredLayers: 4
+  - stepName: Fold tail
+    flipStep: 0
+    targetShape:
+    - {x: 0, y: 0}
+    - {x: 3.75, y: 1.25}
+    - {x: 4, y: 3}
+    - {x: 2.857, y: 2.143}
+    - {x: 0, y: 5}
+    - {x: -2.5, y: 2.5}
+    - {x: -3.125, y: 3.125}
+    - {x: -4, y: 3}
+    - {x: -3.226, y: 2.419}
+    - {x: -3.333, y: 1.667}
+    layersToGrab: -1
+    layerCheckpoints: []

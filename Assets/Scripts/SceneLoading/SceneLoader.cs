@@ -1,25 +1,24 @@
 using System;
 using System.Collections;
+using Unity.VectorGraphics;
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using static PageTransition;
 
 public class SceneLoader : MonoSingleton<SceneLoader>
 {
     [SerializeField] private LoadingScreen loadingScreen;
     [SerializeField] private PageTransitionManager transitionManager;
 
-    private EventBus eventBus;
+    public PageTransitionType transitionType = PageTransitionType.OpenBook;
 
     public Action OnSceneChangeStart;
 
     private bool isLoading;
-    public bool zoomOut = true;
 
     protected override void OnAwaken()
     {
         ServiceLocator.Instance.AddServiceAsGameObject<SceneLoader>(this);
-
-        eventBus = ServiceLocator.Instance.GetService<EventBus>();
     }
 
     public void LoadScene(string sceneName, float extraLoadTime = 0f, bool useLoadingScreen = true)
@@ -49,6 +48,7 @@ public class SceneLoader : MonoSingleton<SceneLoader>
         AsyncOperation operation = SceneManager.LoadSceneAsync(sceneName);
         operation.allowSceneActivation = useLoadingScreen;
 
+
         while (operation.progress < 0.9f)
         {
             float progress = Mathf.Clamp01(operation.progress / 0.9f);
@@ -59,11 +59,12 @@ public class SceneLoader : MonoSingleton<SceneLoader>
         if (useLoadingScreen)
         {
             loadingScreen?.UpdateProgress(1f);
-            yield return FinishLoading(operation, extraLoadTime);
+            yield return FinishLoading(sceneName, operation, extraLoadTime);
 
             if (transitionManager != null)
             {
-                transitionManager.zoomOut = zoomOut;
+                transitionManager.transitionType = transitionType;
+
                 yield return transitionManager.StartTransition(() => loadingScreen?.Hide());
             }
             else
@@ -75,22 +76,43 @@ public class SceneLoader : MonoSingleton<SceneLoader>
         {
             if (transitionManager != null)
             {
-                transitionManager.zoomOut = zoomOut;
-                yield return transitionManager.StartTransition(betweenCaptures: FinishLoading(operation, extraLoadTime));
+                transitionManager.transitionType = transitionType;
+
+                yield return transitionManager.StartTransition(betweenCaptures: FinishLoading(sceneName, operation, extraLoadTime));
             }
             else
             {
-                yield return FinishLoading(operation, extraLoadTime);
+                yield return FinishLoading(sceneName,operation, extraLoadTime);
             }
         }
 
-        zoomOut = false;
+        transitionType = PageTransitionType.NormalPageTurn;
         isLoading = false;
-
-        eventBus.Raise<OnSceneLoaded>(sceneName);
     }
 
-    private IEnumerator FinishLoading(AsyncOperation operation, float extraLoadTime)
+    public void QuitGame(string coverSceneName)
+    {
+        if (isLoading)
+        {
+            return;
+        }
+
+        transitionType = PageTransitionType.CloseBook;
+        StartCoroutine(QuitGameRoutine(coverSceneName));
+    }
+
+    private IEnumerator QuitGameRoutine(string coverSceneName)
+    {
+        yield return LoadSceneAsync(coverSceneName, 0f, false);
+
+#if UNITY_EDITOR
+        UnityEditor.EditorApplication.isPlaying = false;
+#else
+        Application.Quit();
+#endif
+    }
+
+    private IEnumerator FinishLoading(string sceneName, AsyncOperation operation, float extraLoadTime)
     {
         operation.allowSceneActivation = true;
 
@@ -98,6 +120,8 @@ public class SceneLoader : MonoSingleton<SceneLoader>
         {
             yield return null;
         }
+
+        ServiceLocator.Instance.GetService<EventBus>().Raise<OnSceneLoaded>(sceneName);
 
         float remainingTime = extraLoadTime;
         while (remainingTime > 0f)

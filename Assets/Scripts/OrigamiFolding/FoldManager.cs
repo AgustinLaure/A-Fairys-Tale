@@ -46,6 +46,8 @@ public class FoldManager : MonoSingleton<FoldManager>
     private List<Vector2> currentTargetShape = new List<Vector2>();
     private EventBus eventBus;
 
+    private GameManager gameManager;
+
     public List<Vector2> CurrentTargetShape => currentTargetShape;
     public bool IsFlipping { get; private set; }
     public bool IsComplete => currentFigure == null || currentObjectiveIndex >= currentFigure.steps.Count;
@@ -65,6 +67,8 @@ public class FoldManager : MonoSingleton<FoldManager>
     private void Awake()
     {
         eventBus = ServiceLocator.Instance.GetService<EventBus>();
+
+        gameManager = ServiceLocator.Instance.GetService<GameManager>();
     }
 
     private void Start() => StartUp();
@@ -539,6 +543,23 @@ public class FoldManager : MonoSingleton<FoldManager>
             StepSequenceDisplay.Instance?.RenderSequence(currentFigure, currentFigure.steps.Count);
 
             Debug.Log("<color=#FFFF00>Origami Figure Complete!</color>");
+
+            int maxLevel = 0;
+            switch (currentFigure.figureName)
+            {
+                case "Airplane":
+                    maxLevel = 1;
+                    break;
+                case "Frog":
+                    maxLevel = 2;
+                    break;
+                case "Crane":
+                    maxLevel = 4;
+                    break;
+                default:
+                    break;
+            }
+            gameManager.AddMaxLevel(maxLevel);
         }
     }
 

@@ -54,6 +54,7 @@ MonoBehaviour:
   pointRadiusMult: 1
   pointDistance: 0.3
   isFirstVisible: 0
+  id: 0
 --- !u!1 &2605414717746469331
 GameObject:
   m_ObjectHideFlags: 0
