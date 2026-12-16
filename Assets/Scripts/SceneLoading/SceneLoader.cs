@@ -2,16 +2,18 @@ using System;
 using System.Collections;
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using static PageTransition;
 
 public class SceneLoader : MonoSingleton<SceneLoader>
 {
     [SerializeField] private LoadingScreen loadingScreen;
     [SerializeField] private PageTransitionManager transitionManager;
 
+    public PageTransitionType transitionType = PageTransitionType.OpenBook;
+
     public Action OnSceneChangeStart;
 
     private bool isLoading;
-    public  bool zoomOut = true;
 
     protected override void OnAwaken()
     {
@@ -59,7 +61,8 @@ public class SceneLoader : MonoSingleton<SceneLoader>
 
             if (transitionManager != null)
             {
-                transitionManager.zoomOut = zoomOut;
+                transitionManager.transitionType = transitionType;
+
                 yield return transitionManager.StartTransition(() => loadingScreen?.Hide());
             }
             else
@@ -71,7 +74,8 @@ public class SceneLoader : MonoSingleton<SceneLoader>
         {
             if (transitionManager != null)
             {
-                transitionManager.zoomOut = zoomOut;
+                transitionManager.transitionType = transitionType;
+
                 yield return transitionManager.StartTransition(betweenCaptures: FinishLoading(operation, extraLoadTime));
             }
             else
@@ -80,8 +84,30 @@ public class SceneLoader : MonoSingleton<SceneLoader>
             }
         }
 
-        zoomOut = false;
+        transitionType = PageTransitionType.NormalPageTurn;
         isLoading = false;
+    }
+
+    public void QuitGame(string coverSceneName)
+    {
+        if (isLoading)
+        {
+            return;
+        }
+
+        transitionType = PageTransitionType.CloseBook;
+        StartCoroutine(QuitGameRoutine(coverSceneName));
+    }
+
+    private IEnumerator QuitGameRoutine(string coverSceneName)
+    {
+        yield return LoadSceneAsync(coverSceneName, 0f, false);
+
+#if UNITY_EDITOR
+        UnityEditor.EditorApplication.isPlaying = false;
+#else
+        Application.Quit();
+#endif
     }
 
     private IEnumerator FinishLoading(AsyncOperation operation, float extraLoadTime)

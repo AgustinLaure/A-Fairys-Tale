@@ -4,6 +4,7 @@ using UnityEditor;
 using UnityEngine;
 using UnityEngine.UI;
 using UnityEngine.Video;
+using static PageTransition;
 
 public class MainMenuManager : MonoBehaviour
 {
@@ -164,11 +165,8 @@ public class MainMenuManager : MonoBehaviour
 
     private void HandleExitButton()
     {
-#if UNITY_EDITOR
-        UnityEditor.EditorApplication.isPlaying = false;
-#else
-        Application.Quit();
-#endif
+        exitButton.interactable = false;
+        SceneLoader.Instance.QuitGame("CoverScene");
     }
 
     private IEnumerator CreditsPlayVideoCoroutine()
