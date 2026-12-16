@@ -16,8 +16,23 @@ MonoBehaviour:
   levelId: 0
   levelName: LevelOne
   sceneName: LevelOne
-  narratorPhrases:
-  - Whoops! The wood is kind of slippery. Be careful where you step on, darling
-  - Uh oh! The flower seems a bit unstable... you should hurry
-  - Tic tac! Sorry, I'm a bit bored...
+  narratorConfig:
+  - text: Whoops! The wood is kind of slippery. Be careful where you step on, darling
+    sound:
+      idInternal: 0
+      valueGuidInternal: 
+      WwiseObjectReference: {fileID: 0}
+    shownTime: 13
+  - text: Uh oh! The flower seems a bit unstable... you should hurry
+    sound:
+      idInternal: 0
+      valueGuidInternal: 
+      WwiseObjectReference: {fileID: 0}
+    shownTime: 8
+  - text: Tic tac! Sorry, I'm a bit bored...
+    sound:
+      idInternal: 0
+      valueGuidInternal: 
+      WwiseObjectReference: {fileID: 0}
+    shownTime: 6
   level: 1

@@ -223,7 +223,7 @@ public class Aircraft : Origami
         Enable();
         Launch();
 
-        eventBus.Raise<OnOrigamiUsed>();
+        eventBus.Raise<OnOrigamiUsed>("Aircraft");
 
         yield return new WaitForSeconds(timeToEnablePlayerCollision);
 

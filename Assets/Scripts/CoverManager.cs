@@ -16,6 +16,8 @@ public class CoverManager : MonoBehaviour
 
     private void Start()
     {
+        ServiceLocator.Instance.GetService<EventBus>().Raise<OnSceneLoaded>("MainMenu");
+
         continueAnimationCoroutine = StartCoroutine(ContinueAnimationCoroutine());
 
         if (SceneLoader.Instance.transitionType == PageTransition.PageTransitionType.OpenBook)
