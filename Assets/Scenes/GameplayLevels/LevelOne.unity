@@ -7975,6 +7975,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: ResultScreen
       objectReference: {fileID: 0}
+    - target: {fileID: 4298857833564227914, guid: fabe3bd773ce3804db2bfa3c56a15711, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 743a38b56630e4b46916ca2e7a9b6bf0, type: 2}
+    - target: {fileID: 4298857833564227914, guid: fabe3bd773ce3804db2bfa3c56a15711, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: -1044127021470210141, guid: 743a38b56630e4b46916ca2e7a9b6bf0, type: 2}
+    - target: {fileID: 4298857833564227914, guid: fabe3bd773ce3804db2bfa3c56a15711, type: 3}
+      propertyPath: m_hasFontAssetChanged
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5236128397700083023, guid: fabe3bd773ce3804db2bfa3c56a15711, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -7993,6 +8005,18 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5236128397700083023, guid: fabe3bd773ce3804db2bfa3c56a15711, type: 3}
       propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5948584411745752855, guid: fabe3bd773ce3804db2bfa3c56a15711, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 743a38b56630e4b46916ca2e7a9b6bf0, type: 2}
+    - target: {fileID: 5948584411745752855, guid: fabe3bd773ce3804db2bfa3c56a15711, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: -1044127021470210141, guid: 743a38b56630e4b46916ca2e7a9b6bf0, type: 2}
+    - target: {fileID: 5948584411745752855, guid: fabe3bd773ce3804db2bfa3c56a15711, type: 3}
+      propertyPath: m_hasFontAssetChanged
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8603441357629221430, guid: fabe3bd773ce3804db2bfa3c56a15711, type: 3}
@@ -8093,6 +8117,18 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8689318749808806480, guid: fabe3bd773ce3804db2bfa3c56a15711, type: 3}
       propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9170670919305062941, guid: fabe3bd773ce3804db2bfa3c56a15711, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 743a38b56630e4b46916ca2e7a9b6bf0, type: 2}
+    - target: {fileID: 9170670919305062941, guid: fabe3bd773ce3804db2bfa3c56a15711, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: -1044127021470210141, guid: 743a38b56630e4b46916ca2e7a9b6bf0, type: 2}
+    - target: {fileID: 9170670919305062941, guid: fabe3bd773ce3804db2bfa3c56a15711, type: 3}
+      propertyPath: m_hasFontAssetChanged
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
@@ -9061,11 +9097,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9219683156023335954, guid: cb4020f5565fe8e488780e877d83e3b2, type: 3}
       propertyPath: phase2To3Time
-      value: 30
+      value: 80
       objectReference: {fileID: 0}
     - target: {fileID: 9219683156023335954, guid: cb4020f5565fe8e488780e877d83e3b2, type: 3}
       propertyPath: phase3ToLoseTime
-      value: 2
+      value: 10
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
