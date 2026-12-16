@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: AirplaneFoldingData
   m_EditorClassIdentifier: Assembly-CSharp::OrigamiFigure
   figureName: Airplane
+  colorPaper: {r: 0.9433962, g: 0.9433962, b: 0.9433962, a: 1}
   startingShape:
     stepName: New step
     flipStep: 0

@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 using System.Collections;
 
@@ -8,7 +9,6 @@ public class PauseManager : MonoBehaviour
     [SerializeField] private CanvasGroup controlsCanvasGroup;
     [SerializeField] private CanvasGroup pauseCanvasGroup;
     [SerializeField] private Image fade;
-    [SerializeField] private float mainMenuTimeLoad;
 
     [Header("Config")]
     [SerializeField] private float fadeTime;
@@ -97,6 +97,6 @@ public class PauseManager : MonoBehaviour
     public void OnExit()
     {
         BootStrapper.OnReset();
-        ServiceLocator.Instance.GetService<GameManager>().LoadScene("MainMenu", mainMenuTimeLoad);
+        SceneLoader.Instance.LoadScene("MainMenu");
     }
 }
