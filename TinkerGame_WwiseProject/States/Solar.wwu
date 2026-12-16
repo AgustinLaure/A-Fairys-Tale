@@ -25,6 +25,16 @@
 						<State Name="Layer3" ID="{4660A216-6DA0-4C31-AE69-A9183F8AF022}"/>
 					</ChildrenList>
 				</StateGroup>
+				<StateGroup Name="MASTER" ID="{1CC9E689-0CAC-4D73-9AC9-1F17A60E3E39}">
+					<PropertyList>
+						<Property Name="DefaultTransitionTime" Type="Real64" Value="0.05"/>
+					</PropertyList>
+					<ChildrenList>
+						<State Name="None" ID="{A5901FDE-C9C2-484B-BD4D-F2BD8624B2D5}"/>
+						<State Name="Mute" ID="{1D85F8E0-BE0B-498A-B3CC-B9C37999B2BC}"/>
+						<State Name="Unmute" ID="{0D99BEB8-85A9-4EC8-8A5B-C2522566FF2E}"/>
+					</ChildrenList>
+				</StateGroup>
 			</ChildrenList>
 		</WorkUnit>
 	</States>

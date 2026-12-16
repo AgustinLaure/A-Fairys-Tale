@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{701ECBBD-9C7B-4030-8CDB-749EE5D1C7B9}",
     "Language": "SFX",
-    "Hash": "{8C726774-722B-F965-A599-6DACE29690F1}",
+    "Hash": "{CED2DA19-698C-FB18-514E-482817A3A8D8}",
     "ObjectPath": "Init",
     "ShortName": "Init",
     "Path": "Init.bnk",
@@ -157,10 +157,36 @@
         "GUID": "{FC7E28F7-F329-4B57-A7C5-7BA83BFD0397}"
        }
       ]
+     },
+     {
+      "Id": "4056684167",
+      "Name": "MASTER",
+      "ObjectPath": "\\States\\Solar\\MASTER",
+      "GUID": "{1CC9E689-0CAC-4D73-9AC9-1F17A60E3E39}",
+      "States": [
+       {
+        "Id": "748895195",
+        "Name": "None",
+        "ObjectPath": "\\States\\Solar\\MASTER\\None",
+        "GUID": "{A5901FDE-C9C2-484B-BD4D-F2BD8624B2D5}"
+       },
+       {
+        "Id": "2156697475",
+        "Name": "Unmute",
+        "ObjectPath": "\\States\\Solar\\MASTER\\Unmute",
+        "GUID": "{0D99BEB8-85A9-4EC8-8A5B-C2522566FF2E}"
+       },
+       {
+        "Id": "2974103762",
+        "Name": "Mute",
+        "ObjectPath": "\\States\\Solar\\MASTER\\Mute",
+        "GUID": "{1D85F8E0-BE0B-498A-B3CC-B9C37999B2BC}"
+       }
+      ]
      }
     ]
    }
   ],
-  "FileHash": "{1946E6B4-C579-80CB-C388-1C273947737E}"
+  "FileHash": "{0EC60999-A2A5-F7BB-5E97-CECB75F5362A}"
  }
 }

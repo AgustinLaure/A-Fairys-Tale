@@ -21,18 +21,18 @@ MonoBehaviour:
     sound:
       idInternal: 0
       valueGuidInternal: 
-      WwiseObjectReference: {fileID: 0}
+      WwiseObjectReference: {fileID: 11400000, guid: 5cca32a6a9a7cb64e980191cfebaded9, type: 2}
     shownTime: 13
   - text: Uh oh! The flower seems a bit unstable... you should hurry
     sound:
       idInternal: 0
       valueGuidInternal: 
-      WwiseObjectReference: {fileID: 0}
+      WwiseObjectReference: {fileID: 11400000, guid: c58bd522db63a8c4a937428d150c614e, type: 2}
     shownTime: 8
   - text: Tic tac! Sorry, I'm a bit bored...
     sound:
       idInternal: 0
       valueGuidInternal: 
-      WwiseObjectReference: {fileID: 0}
+      WwiseObjectReference: {fileID: 11400000, guid: 15a24b2e377fe4143b799092f733c804, type: 2}
     shownTime: 6
   level: 1
