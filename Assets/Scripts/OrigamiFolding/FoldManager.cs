@@ -109,6 +109,7 @@ public class FoldManager : MonoSingleton<FoldManager>
 
         folds = previousState.foldsCount;
 
+        TargetLimitsVisual.Instance?.RegisterMove();
         LoadObjective(previousState.objectiveIndex);
 
         EvaluateWinCondition();
@@ -172,15 +173,15 @@ public class FoldManager : MonoSingleton<FoldManager>
 
         if (step.flipStep)
         {
-            OrigamiDebugVisuals.Instance?.UpdateTargetLimits(null);
+            TargetLimitsVisual.Instance?.SetTargetShape(null);
             OrigamiDebugVisuals.Instance?.UpdateCheckpoints(null);
             StartCoroutine(FlipPaperCoroutine());
             return;
         }
 
-        OrigamiDebugVisuals.Instance?.UpdateTargetLimits(currentTargetShape);
+        TargetLimitsVisual.Instance?.SetTargetShape(currentTargetShape);
         OrigamiDebugVisuals.Instance?.UpdateCheckpoints(step.layerCheckpoints);
-        OrigamiDebugVisuals.Instance?.SetTargetLimitColors(Color.red, Color.red);
+        TargetLimitsVisual.Instance?.SetValidationColors(Color.red, Color.red);
 
         StepSequenceDisplay.Instance?.RenderSequence(currentFigure, currentObjectiveIndex);
     }
@@ -289,6 +290,7 @@ public class FoldManager : MonoSingleton<FoldManager>
 
         activeFaces.AddRange(newFaces);
         folds++;
+        TargetLimitsVisual.Instance?.RegisterMove();
         EvaluateWinCondition();
     }
 
@@ -390,7 +392,7 @@ public class FoldManager : MonoSingleton<FoldManager>
             previewRenderers.Clear();
         }
 
-        OrigamiDebugVisuals.Instance?.UpdateTargetLimits(null);
+        TargetLimitsVisual.Instance?.SetTargetShape(null);
         OrigamiDebugVisuals.Instance?.UpdateCheckpoints(null);
         OrigamiDebugVisuals.Instance?.UpdateSnapPoints(new List<Vector2>());
 
@@ -518,7 +520,7 @@ public class FoldManager : MonoSingleton<FoldManager>
         Color maxColor = failedUpper ? Color.red : Color.green;
         Color minColor = failedLower ? Color.red : Color.blue;
 
-        OrigamiDebugVisuals.Instance?.SetTargetLimitColors(maxColor, minColor);
+        TargetLimitsVisual.Instance?.SetValidationColors(maxColor, minColor);
 
         if (!failedUpper && !failedLower && !failedLayers)
         {
@@ -530,6 +532,8 @@ public class FoldManager : MonoSingleton<FoldManager>
     {
         Debug.Log($"<color=#00FF00>Step {currentObjectiveIndex + 1} Completed!</color>");
 
+        TargetLimitsVisual.Instance?.FlashStepSuccess();
+
         currentObjectiveIndex++;
         if (currentObjectiveIndex < currentFigure.steps.Count)
         {
@@ -538,7 +542,7 @@ public class FoldManager : MonoSingleton<FoldManager>
         else
         {
             eventBus.Raise<OnOrigamiFolded>(currentFigure);
-            OrigamiDebugVisuals.Instance?.SetTargetLimitColors(Color.green, Color.green);
+            TargetLimitsVisual.Instance?.SetValidationColors(Color.green, Color.green);
 
             StepSequenceDisplay.Instance?.RenderSequence(currentFigure, currentFigure.steps.Count);
 
