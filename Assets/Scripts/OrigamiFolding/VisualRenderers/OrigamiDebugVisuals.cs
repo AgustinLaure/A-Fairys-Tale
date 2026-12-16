@@ -25,14 +25,6 @@ public class OrigamiDebugVisuals : MonoSingleton<OrigamiDebugVisuals>
 
     private void OnEnable()
     {
-#if UNITY_EDITOR || DEVELOPMENT_BUILD
-
-        showSnapPoints = true;
-        showDragMarkers = true;
-        showCheckpoints = true;
-
-#endif
-
         if (toggleSnapPointsAction != null)
         {
             toggleSnapPointsAction.action.performed += ToggleSnapPoints;

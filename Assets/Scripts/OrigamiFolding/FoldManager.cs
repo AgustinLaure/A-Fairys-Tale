@@ -564,6 +564,9 @@ public class FoldManager : MonoSingleton<FoldManager>
                     break;
             }
             gameManager.AddMaxLevel(maxLevel);
+
+
+            uiManager.OnNextLevel();
         }
     }
 

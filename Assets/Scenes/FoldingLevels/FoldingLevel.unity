@@ -972,6 +972,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 184a199f285adf845a4e6e4bfa234a89, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UiManager
+  nextLevelTransitionTime: 1.5
 --- !u!114 &1069137349
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2514,7 +2515,7 @@ MonoBehaviour:
   foldLimit: 20
   activerFacesLimit: 50
   activeFaces: []
-  uiManager: {fileID: 0}
+  uiManager: {fileID: 1069137348}
 --- !u!1 &1782551351
 GameObject:
   m_ObjectHideFlags: 0
@@ -3517,11 +3518,11 @@ MonoBehaviour:
   targetLineMaterial: {fileID: 2100000, guid: 32deb9407bf78bd4fb810f2d1c4d5eaf, type: 2}
   maxLineWidth: 0.12
   minLineWidth: 0.05
-  idleDelay: 5
-  idleFadeInDuration: 0.75
+  idleDelay: 4
+  idleFadeInDuration: 1
   idleColor: {r: 1, g: 1, b: 1, a: 0.35}
-  successFlashColor: {r: 0.4, g: 1, b: 0.4, a: 0.65}
-  successFadeOutDuration: 0.6
+  successFlashColor: {r: 0.39937097, g: 0.83137256, b: 0.53355974, a: 0.65}
+  successFadeOutDuration: 0.75
   externalFadeDuration: 0.25
   useLimitValidationColorsWhenForced: 1
   externalDefaultColor: {r: 1, g: 1, b: 1, a: 0.75}
