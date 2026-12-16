@@ -2824,7 +2824,6 @@ MonoBehaviour:
   fadeTime: 0.5
   creditsTimeToPlayVideo: 0
   inactiveLevelsAlpha: 0.8
-  quitTime: 5
 --- !u!1 &1033301330
 GameObject:
   m_ObjectHideFlags: 0
@@ -5738,6 +5737,10 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1052386913820385089, guid: 35e6a9f5db3cb464e94df0ffb1357c12, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 5d84e5b50e79f2c4b897441a68d9861e, type: 3}
     - target: {fileID: 1283527883428578732, guid: 35e6a9f5db3cb464e94df0ffb1357c12, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -6134,9 +6137,21 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6496686384855608600, guid: 35e6a9f5db3cb464e94df0ffb1357c12, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 95f293ecbbb926d428964aad9a124721, type: 3}
+    - target: {fileID: 7267136392443292567, guid: 35e6a9f5db3cb464e94df0ffb1357c12, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 03d54a3b60d135a40ba5c1a5c9e16d4e, type: 3}
     - target: {fileID: 7460270951893627830, guid: 35e6a9f5db3cb464e94df0ffb1357c12, type: 3}
       propertyPath: m_Alpha
-      value: 0
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7698990287544056324, guid: 35e6a9f5db3cb464e94df0ffb1357c12, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 7
       objectReference: {fileID: 0}
     - target: {fileID: 7772511936067304207, guid: 35e6a9f5db3cb464e94df0ffb1357c12, type: 3}
       propertyPath: m_AnchorMax.y
