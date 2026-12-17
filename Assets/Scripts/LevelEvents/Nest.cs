@@ -85,6 +85,7 @@ public class Nest : MonoBehaviour
         yield return waitTimer;
 
         eventBus.Raise<OnWin>();
+        ServiceLocator.Instance.GetService<GameManager>().AddMaxLevel(3);
     }
 
     private void OnDestroy()

@@ -7,8 +7,8 @@ public class AspectStretch : MonoBehaviour
 
     private void Awake()
     {
-        Camera cam = GetComponent<Camera>();
-        cam.rect = new Rect(0f, 0f, 1f, 1f);
-        cam.aspect = targetAspect;
+       Camera cam = GetComponent<Camera>();
+       cam.rect = new Rect(0f, 0f, 1f, 1f);
+       cam.aspect = targetAspect;
     }
 }
