@@ -11691,6 +11691,10 @@ PrefabInstance:
       propertyPath: reachWatchHoleTime
       value: 2
       objectReference: {fileID: 0}
+    - target: {fileID: 6214332993949617285, guid: 43f165029c696f24da733043a0d88c06, type: 3}
+      propertyPath: evento.WwiseObjectReference
+      value: 
+      objectReference: {fileID: 11400000, guid: 67202792123a12a47a1886eb69dbb151, type: 2}
     - target: {fileID: 7308289968354838447, guid: 43f165029c696f24da733043a0d88c06, type: 3}
       propertyPath: m_LocalPosition.y
       value: 1.81

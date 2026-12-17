@@ -45,6 +45,7 @@ namespace AK
         static const AkUniqueID PLAY_3 = 1774091845U;
         static const AkUniqueID PLAY_BIRDSONG = 22640720U;
         static const AkUniqueID PLAY_DIG = 3092915530U;
+        static const AkUniqueID PLAY_FOXSEQUENCE = 3927903506U;
         static const AkUniqueID PLAY_LEVEL1 = 3659125941U;
         static const AkUniqueID PLAY_PLACA = 2471533287U;
         static const AkUniqueID PLAY_PLACA_01 = 1900664619U;

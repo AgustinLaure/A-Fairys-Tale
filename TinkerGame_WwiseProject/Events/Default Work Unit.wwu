@@ -4,7 +4,6 @@
 		<WorkUnit Name="Default Work Unit" ID="{56C9CC7A-4A56-493A-904C-56B65AFB3036}" PersistMode="Standalone">
 			<ChildrenList>
 				<WorkUnit Name="Solar" ID="{54D9F245-91D3-49A7-9373-C7A97C2B1E19}" PersistMode="Reference"/>
-				<WorkUnit Name="ARIA" ID="{47B80597-BA6C-4E62-90EC-9E0DBA4F0246}" PersistMode="Reference"/>
 				<Event Name="Play_Birdsong" ID="{2D3DB83D-E3B8-49D7-B7C6-B8C255E572DF}">
 					<ChildrenList>
 						<Action Name="" ID="{7C926E58-273B-4D27-8A2A-3775088299D3}" ShortID="570399876">
@@ -178,6 +177,18 @@
 						</Event>
 					</ChildrenList>
 				</Folder>
+				<WorkUnit Name="ARIA" ID="{47B80597-BA6C-4E62-90EC-9E0DBA4F0246}" PersistMode="Reference"/>
+				<Event Name="Play_FoxSequence" ID="{DEE4D980-9785-4B88-96B5-58040A591CC7}">
+					<ChildrenList>
+						<Action Name="" ID="{CD2B7175-CAAF-49AC-BBB3-DFAB86A790CA}" ShortID="675047091">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="FoxSequence" ID="{FE0B4469-7657-4D8A-8BD4-6E88A214D785}" WorkUnitID="{A34694F1-E656-4321-AC2E-27E578728E1B}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
 			</ChildrenList>
 		</WorkUnit>
 	</Events>

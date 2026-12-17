@@ -2676,6 +2676,28 @@
 						</CustomStateList>
 					</StateInfo>
 				</PropertyContainer>
+				<Sound Name="FoxSequence" ID="{FE0B4469-7657-4D8A-8BD4-6E88A214D785}" ShortID="155768427">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{27A99372-CB67-4916-AF17-D30902E2B362}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{61536535-147B-468A-8F3E-289CD0D8DF37}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="FOXSEQUENCE" ID="{ADCBB633-C4A5-48FF-81C7-A31932599F7F}">
+							<Language>SFX</Language>
+							<AudioFile>FOXSEQUENCE.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="834348580"/>
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="FOXSEQUENCE" ID="{ADCBB633-C4A5-48FF-81C7-A31932599F7F}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
 			</ChildrenList>
 		</WorkUnit>
 	</Containers>
