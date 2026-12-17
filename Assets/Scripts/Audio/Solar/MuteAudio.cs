@@ -17,7 +17,7 @@ public class MuteAudio : MonoBehaviour
     private void Start()
     {
         gameManager = ServiceLocator.Instance.GetService<GameManager>();
-        ApplyState(); 
+        ApplyState();
     }
 
     private void HandleClick()
@@ -33,8 +33,7 @@ public class MuteAudio : MonoBehaviour
 
     private void ApplyState()
     {
-        var state = gameManager.IsMuted ? muteState : unmuteState;
-        state.SetValue();
+        AkUnitySoundEngine.SetOutputVolume(AkUnitySoundEngine.GetOutputID(0, 0), gameManager.IsMuted ? 0f : 1f);
     }
 
     private void OnDestroy()

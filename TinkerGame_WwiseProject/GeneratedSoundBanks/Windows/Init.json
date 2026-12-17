@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{701ECBBD-9C7B-4030-8CDB-749EE5D1C7B9}",
     "Language": "SFX",
-    "Hash": "{789183D1-6B45-C56A-E0A1-0AE8BB99DA20}",
+    "Hash": "{5CFD2089-136E-D470-AD77-4C678916E3CF}",
     "ObjectPath": "Init",
     "ShortName": "Init",
     "Path": "Init.bnk",
@@ -50,13 +50,19 @@
       "Name": "Main Audio Bus",
       "ObjectPath": "\\Busses\\Default Work Unit\\Main Audio Bus",
       "GUID": "{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}"
+     },
+     {
+      "Id": "2341194636",
+      "Name": "Main Audio Bus_01",
+      "ObjectPath": "\\Busses\\Default Work Unit_01\\Main Audio Bus_01",
+      "GUID": "{498084CC-1DE9-4D25-A19E-9214AEF6867B}"
      }
     ],
     "AuxBusses": [
      {
       "Id": "348963605",
       "Name": "Reverb",
-      "ObjectPath": "\\Busses\\Default Work Unit\\Main Audio Bus\\Reverb",
+      "ObjectPath": "\\Busses\\Default Work Unit_01\\Main Audio Bus_01\\Reverb",
       "GUID": "{8A290D85-58EA-4453-91ED-5CEB700865D4}",
       "PluginRefs": {
        "ShareSets": [
@@ -187,6 +193,6 @@
     ]
    }
   ],
-  "FileHash": "{5FC4BBB8-A07C-0D3C-D7F3-7C92B85239C1}"
+  "FileHash": "{20CE7CAF-1A12-06BF-BF47-2340079FA77D}"
  }
 }

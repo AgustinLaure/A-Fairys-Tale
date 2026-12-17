@@ -90,15 +90,7 @@ public class GameManager : MonoSingleton<GameManager>
     public void HandleToggleMute()
     {
         IsMuted = !IsMuted;
-
-        if (IsMuted)
-        {
-            //mute logic
-        }
-        else
-        {
-            //unmute logic
-        }
+        AkUnitySoundEngine.SetOutputVolume(AkUnitySoundEngine.GetOutputID(0, 0), IsMuted ? 0f : 1f);
     }
 
     private void OnDestroy()

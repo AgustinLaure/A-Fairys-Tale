@@ -126,6 +126,7 @@ namespace AK
     namespace BUSSES
     {
         static const AkUniqueID MAIN_AUDIO_BUS = 2246998526U;
+        static const AkUniqueID MAIN_AUDIO_BUS_01 = 2341194636U;
     } // namespace BUSSES
 
     namespace AUX_BUSSES
