@@ -34,6 +34,7 @@ namespace AK
         static const AkUniqueID MUSHROOM = 1941802987U;
         static const AkUniqueID MX = 1685527054U;
         static const AkUniqueID OBJECT_PICKUP = 3492552507U;
+        static const AkUniqueID OPENBOOK = 4046126698U;
         static const AkUniqueID PAGEFLIP = 2880955877U;
         static const AkUniqueID PAPERPLANE = 610481649U;
         static const AkUniqueID PAPERPLANE_HIT = 759833779U;

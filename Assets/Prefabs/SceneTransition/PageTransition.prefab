@@ -353,7 +353,7 @@ MonoBehaviour:
   pageTurnEvent:
     idInternal: 0
     valueGuidInternal: 
-    WwiseObjectReference: {fileID: 11400000, guid: 82cf31bb073620942a2749efedd2283a, type: 2}
+    WwiseObjectReference: {fileID: 11400000, guid: 695332b1179608c4ab14d91cf90ddd8a, type: 2}
   zoomOut: 1
   transitionType: 1
 --- !u!1 &8087034895574383360

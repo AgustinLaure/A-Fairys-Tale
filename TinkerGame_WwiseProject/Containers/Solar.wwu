@@ -2698,6 +2698,28 @@
 						<ActiveSource Name="FOXSEQUENCE" ID="{ADCBB633-C4A5-48FF-81C7-A31932599F7F}" Platform="Linked"/>
 					</ActiveSourceList>
 				</Sound>
+				<Sound Name="OpenBook" ID="{C47DC212-E42D-4E17-AB0B-B7C8D911F5E2}" ShortID="40490479">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{27A99372-CB67-4916-AF17-D30902E2B362}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{61536535-147B-468A-8F3E-289CD0D8DF37}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="book pick up 3(2)" ID="{879856DB-4030-42F7-8045-10C34284BBB0}">
+							<Language>SFX</Language>
+							<AudioFile>book pick up 3(2).wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="722274120"/>
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="book pick up 3(2)" ID="{879856DB-4030-42F7-8045-10C34284BBB0}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
 			</ChildrenList>
 		</WorkUnit>
 	</Containers>

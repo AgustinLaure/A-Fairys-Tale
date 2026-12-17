@@ -189,6 +189,47 @@
 						</Action>
 					</ChildrenList>
 				</Event>
+				<Event Name="OPENBOOK" ID="{8D647F05-4075-4FD5-B1F8-F27BC34AD25B}">
+					<ChildrenList>
+						<Action Name="" ID="{7CEA7D96-4B79-4DF6-808D-76C51374AA95}" ShortID="970820543">
+							<PropertyList>
+								<Property Name="FadeTime" Type="Real64" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="LEFT_ARROW" ID="{DE8BB86F-686A-48E1-8333-3A54218B0F45}" WorkUnitID="{EDA905B6-B650-44E5-A032-A63C4979B815}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+						<Action Name="" ID="{2DDECA97-649C-4AC0-92FE-94A4B47F1C90}" ShortID="139362495">
+							<PropertyList>
+								<Property Name="FadeTime" Type="Real64" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="RIGHT_ARROW" ID="{CD61F780-028A-41C8-92E8-5FF16FBD0097}" WorkUnitID="{EDA905B6-B650-44E5-A032-A63C4979B815}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+						<Action Name="" ID="{5A4FEE20-09FB-4018-B70F-5079F11CF17D}" ShortID="21583555">
+							<PropertyList>
+								<Property Name="FadeTime" Type="Real64" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="UP_ARROW" ID="{066E49B1-313E-4C0D-9553-BC89272DFD76}" WorkUnitID="{EDA905B6-B650-44E5-A032-A63C4979B815}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+						<Action Name="" ID="{D467D6E0-FE12-40A4-B531-EED6C39616E2}" ShortID="727417645">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="OpenBook" ID="{C47DC212-E42D-4E17-AB0B-B7C8D911F5E2}" WorkUnitID="{A34694F1-E656-4321-AC2E-27E578728E1B}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
 			</ChildrenList>
 		</WorkUnit>
 	</Events>
