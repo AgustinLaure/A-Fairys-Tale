@@ -10,11 +10,7 @@
     "Type": "User",
     "GUID": "{701ECBBD-9C7B-4030-8CDB-749EE5D1C7B9}",
     "Language": "SFX",
-<<<<<<< HEAD
     "Hash": "{CED2DA19-698C-FB18-514E-482817A3A8D8}",
-=======
-    "Hash": "{8C726774-722B-F965-A599-6DACE29690F1}",
->>>>>>> dev
     "ObjectPath": "Init",
     "ShortName": "Init",
     "Path": "Init.bnk",
@@ -161,7 +157,6 @@
         "GUID": "{FC7E28F7-F329-4B57-A7C5-7BA83BFD0397}"
        }
       ]
-<<<<<<< HEAD
      },
      {
       "Id": "4056684167",
@@ -188,16 +183,10 @@
         "GUID": "{1D85F8E0-BE0B-498A-B3CC-B9C37999B2BC}"
        }
       ]
-=======
->>>>>>> dev
      }
     ]
    }
   ],
-<<<<<<< HEAD
   "FileHash": "{0EC60999-A2A5-F7BB-5E97-CECB75F5362A}"
-=======
-  "FileHash": "{1946E6B4-C579-80CB-C388-1C273947737E}"
->>>>>>> dev
  }
 }
