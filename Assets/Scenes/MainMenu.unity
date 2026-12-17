@@ -5585,7 +5585,7 @@ PrefabInstance:
     - target: {fileID: 1650484717881323811, guid: f82686d68263eb34bac98d82bb49b8c2, type: 3}
       propertyPath: m_VideoClip
       value: 
-      objectReference: {fileID: 32900000, guid: 397950a3f00f7864ab7a6bb2437d77a3, type: 3}
+      objectReference: {fileID: 32900000, guid: 64e7065afc8f8994697d46296c4211f7, type: 3}
     - target: {fileID: 1650484717881323811, guid: f82686d68263eb34bac98d82bb49b8c2, type: 3}
       propertyPath: m_ControlledAudioTrackCount
       value: 0
