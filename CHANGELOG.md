@@ -1,5 +1,47 @@
 # Changelog
 
+## [1.0.0] - 2026-12-17
+
+### New
+
+- Voiced narrator.
+- Main theme, level music and win/lose music.
+- Ambient sounds, with birdsong.
+- Sound effects for grabbing, dropping, crafting, origamis, footsteps, jumps and landings.
+- Sounds for the mole, mushroom, aircraft, frog and page transitions.
+- Level button and main menu sounds.
+- Level progression.
+- Retry and back buttons.
+- Aircraft aim line.
+- Crane folding data.
+- Resolution stretching.
+- Toggle to zoom out during transitions.
+- Exit game animation.
+- Paper art on the folding level.
+
+### Changes
+
+- Completing an origami now advances to the next level automatically.
+- Disabled the folding level's Next button in release builds.
+- Removed prop teleportability.
+- Added an origami craft restriction.
+- Updated credits.
+- Updated the loading screen.
+- Background for page transitions.
+- Continue text on the cover.
+- Remaining art for the controls screen.
+- Adjusted the version number position.
+- Adjusted the mute button size.
+- Updated aircraft data.
+- Updated frog folding instructions.
+- Fixed minor bugs.
+- Fixed mute.
+- Fixed grab and drop sounds.
+- Fixed losing screen fonts.
+- Fixed aircraft rotation.
+- Fixed audio when transitioning scenes.
+- Fixed music transitions.
+
 ## [0.13.0] - 2026-12-01
 
 ### New
