@@ -1579,7 +1579,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 6bb3833980814a04c91ef51bcc604c72, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 03d54a3b60d135a40ba5c1a5c9e16d4e, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -2185,7 +2185,7 @@ PrefabInstance:
     - target: {fileID: 5943089837706210825, guid: 32e88aca2d1275840908a34b6205a0d9, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: 21300000, guid: 6a8b0c32df1841446aaa7e2b2338f150, type: 3}
+      objectReference: {fileID: 21300000, guid: 95f293ecbbb926d428964aad9a124721, type: 3}
     - target: {fileID: 6664317985620812484, guid: 32e88aca2d1275840908a34b6205a0d9, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.572869
@@ -3714,6 +3714,10 @@ PrefabInstance:
       value: 2.024649
       objectReference: {fileID: 0}
     - target: {fileID: 3907015658654665548, guid: 32e88aca2d1275840908a34b6205a0d9, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3907015658654665548, guid: 32e88aca2d1275840908a34b6205a0d9, type: 3}
       propertyPath: m_AnchoredPosition.y
       value: -197.70001
       objectReference: {fileID: 0}
@@ -3724,7 +3728,7 @@ PrefabInstance:
     - target: {fileID: 5943089837706210825, guid: 32e88aca2d1275840908a34b6205a0d9, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: 21300000, guid: 1b56908088bbd6346a146a470bd23a44, type: 3}
+      objectReference: {fileID: 21300000, guid: 5d84e5b50e79f2c4b897441a68d9861e, type: 3}
     - target: {fileID: 6664317985620812484, guid: 32e88aca2d1275840908a34b6205a0d9, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.572869
