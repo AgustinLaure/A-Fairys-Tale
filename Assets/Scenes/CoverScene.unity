@@ -522,6 +522,10 @@ MonoBehaviour:
   continueText: {fileID: 502357778}
   minContinueAlpha: 0.25
   continueAnimationTime: 1.8
+  pageTurnEvent:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 82cf31bb073620942a2749efedd2283a, type: 2}
 --- !u!1 &919054393
 GameObject:
   m_ObjectHideFlags: 0

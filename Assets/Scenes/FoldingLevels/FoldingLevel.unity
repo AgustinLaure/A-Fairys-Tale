@@ -972,6 +972,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 184a199f285adf845a4e6e4bfa234a89, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UiManager
+  nextLevelTransitionTime: 1.5
+  nextButton: {fileID: 231528356}
+  nextButtonHolder: {fileID: 1489224836}
 --- !u!114 &1069137349
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1094,9 +1097,8 @@ MonoBehaviour:
   toggleSnapPointsAction: {fileID: 5924862531342868968, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   toggleDragMarkersAction: {fileID: 4327589686707688481, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   toggleTargetLimitsAction: {fileID: -7233540983644431322, guid: 052faaac586de48259a63d0c4782560b, type: 3}
-  toggleCheckpointsAction: {fileID: -7233540983644431322, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  toggleCheckpointsAction: {fileID: 2265466638850399461, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   debugModeText: {fileID: 1426471819}
-  targetLineMaterial: {fileID: 2100000, guid: 8450716b1b28ec84197653e4872a8863, type: 2}
 --- !u!4 &1082690798
 Transform:
   m_ObjectHideFlags: 0
@@ -1516,9 +1518,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Back
-
-'
+  m_text: Undo
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 743a38b56630e4b46916ca2e7a9b6bf0, type: 2}
   m_sharedMaterial: {fileID: -1044127021470210141, guid: 743a38b56630e4b46916ca2e7a9b6bf0, type: 2}
@@ -2515,7 +2515,7 @@ MonoBehaviour:
   foldLimit: 20
   activerFacesLimit: 50
   activeFaces: []
-  uiManager: {fileID: 0}
+  uiManager: {fileID: 1069137348}
 --- !u!1 &1782551351
 GameObject:
   m_ObjectHideFlags: 0
@@ -3047,7 +3047,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::StepSequenceDisplay
   dontDestroyOnLoad: 0
-  keepCurrentStepFirst: 0
+  keepCurrentStepFirst: 1
   slideSpeed: 8
   spacing: 5
   backgroundScaleMultiplier: 10
@@ -3470,6 +3470,62 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2145991231}
   m_CullTransparentMesh: 1
+--- !u!1 &2145991240
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2145991241}
+  - component: {fileID: 2145991242}
+  m_Layer: 0
+  m_Name: TargetLimitsVisual
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2145991241
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2145991240}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2145991242
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2145991240}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4a7c9e12b83d4f509a1e6c3d7b2f8e41, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TargetLimitsVisual
+  dontDestroyOnLoad: 0
+  targetLineMaterial: {fileID: 2100000, guid: 32deb9407bf78bd4fb810f2d1c4d5eaf, type: 2}
+  maxLineWidth: 0.12
+  minLineWidth: 0.05
+  idleDelay: 4
+  idleFadeInDuration: 1
+  idleColor: {r: 1, g: 1, b: 1, a: 0.35}
+  successFlashColor: {r: 0.39937097, g: 0.83137256, b: 0.53355974, a: 0.65}
+  successFadeOutDuration: 0.75
+  externalFadeDuration: 0.25
+  useLimitValidationColorsWhenForced: 1
+  externalDefaultColor: {r: 1, g: 1, b: 1, a: 0.75}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -3480,6 +3536,7 @@ SceneRoots:
   - {fileID: 1563044702}
   - {fileID: 1773707855}
   - {fileID: 261399644}
+  - {fileID: 2145991241}
   - {fileID: 1082690798}
   - {fileID: 1069137352}
   - {fileID: 1222893624}

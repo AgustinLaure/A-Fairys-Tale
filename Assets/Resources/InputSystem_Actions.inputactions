@@ -1207,6 +1207,15 @@
                     "processors": "",
                     "interactions": "",
                     "initialStateCheck": false
+                },
+                {
+                    "name": "ToggleCheckpointMarkers",
+                    "type": "Button",
+                    "id": "48ae48e6-f1b2-4d7a-9954-5065f440b496",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
                 }
             ],
             "bindings": [
@@ -1262,6 +1271,17 @@
                     "processors": "",
                     "groups": "",
                     "action": "ToggleTargetLimits",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "e9e2ee75-f099-43c1-b34b-9a4295642b67",
+                    "path": "<Keyboard>/numpad4",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "ToggleCheckpointMarkers",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }

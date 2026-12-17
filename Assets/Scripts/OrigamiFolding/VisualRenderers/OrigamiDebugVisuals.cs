@@ -13,16 +13,11 @@ public class OrigamiDebugVisuals : MonoSingleton<OrigamiDebugVisuals>
     [Header("UI")]
     public TMPro.TextMeshProUGUI debugModeText;
 
-    [Header("Materials/Settings")]
-    public Material targetLineMaterial;
-
     private bool showSnapPoints = false;
     private bool showDragMarkers = false;
     private bool showTargetLimits = false;
     private bool showCheckpoints = false;
 
-    private ShapeBorderRenderer maxLimitRenderer;
-    private ShapeBorderRenderer minLimitRenderer;
     private List<GameObject> checkpointMarkers = new List<GameObject>();
     private List<GameObject> snapMarkers = new List<GameObject>();
     private GameObject startRawMarker, startSnapMarker, endRawMarker, endSnapMarker;
@@ -30,15 +25,6 @@ public class OrigamiDebugVisuals : MonoSingleton<OrigamiDebugVisuals>
 
     private void OnEnable()
     {
-#if UNITY_EDITOR || DEVELOPMENT_BUILD
-
-        showSnapPoints = true;
-        showDragMarkers = true;
-        showTargetLimits = true;
-        showCheckpoints = true;
-
-#endif
-
         if (toggleSnapPointsAction != null)
         {
             toggleSnapPointsAction.action.performed += ToggleSnapPoints;
@@ -87,11 +73,19 @@ public class OrigamiDebugVisuals : MonoSingleton<OrigamiDebugVisuals>
 
     private void ToggleSnapPoints(InputAction.CallbackContext context) { showSnapPoints = !showSnapPoints; RefreshUI(); }
     private void ToggleDragMarkers(InputAction.CallbackContext context) { showDragMarkers = !showDragMarkers; RefreshUI(); }
-    private void ToggleTargetLimits(InputAction.CallbackContext context) { showTargetLimits = !showTargetLimits; RefreshUI(); }
+    private void ToggleTargetLimits(InputAction.CallbackContext context)
+    {
+        showTargetLimits = !showTargetLimits;
+        TargetLimitsVisual.Instance?.SetPermanentActivation(showTargetLimits);
+        RefreshUI();
+    }
     private void ToggleCheckpoints(InputAction.CallbackContext context) { showCheckpoints = !showCheckpoints; RefreshUI(); }
 
     private void RefreshUI()
     {
+#if !UNITY_EDITOR && !DEVELOPMENT_BUILD
+        return;
+#endif
         if (debugModeText == null) return;
 
         if (!showSnapPoints && !showDragMarkers && !showTargetLimits && !showCheckpoints)
@@ -112,29 +106,20 @@ public class OrigamiDebugVisuals : MonoSingleton<OrigamiDebugVisuals>
         if (isInitialized) return;
         isInitialized = true;
 
-        maxLimitRenderer = CreateLimitRenderer("TargetMaxVisual", 0.12f, -0.5f);
-        minLimitRenderer = CreateLimitRenderer("TargetMinVisual", 0.05f, -0.4f);
-
         startRawMarker = CreateMarker("StartRaw", Color.blue, 0.25f);
         startSnapMarker = CreateMarker("StartSnap", Color.green, 0.25f);
         endRawMarker = CreateMarker("EndRaw", Color.blue, 0.25f);
         endSnapMarker = CreateMarker("EndSnap", Color.green, 0.25f);
 
+        if (showTargetLimits)
+        {
+            TargetLimitsVisual.Instance?.SetPermanentActivation(true);
+        }
+
         RefreshUI();
     }
 
     private void Start() => InitIfNeeded();
-
-    private ShapeBorderRenderer CreateLimitRenderer(string name, float width, float zDepth)
-    {
-        var go = new GameObject(name);
-        go.transform.SetParent(transform);
-        go.transform.localPosition = new Vector3(0, 0, zDepth);
-
-        var sbr = go.AddComponent<ShapeBorderRenderer>();
-        sbr.Setup(width, targetLineMaterial);
-        return sbr;
-    }
 
     private GameObject CreateMarker(string name, Color color, float size)
     {
@@ -155,9 +140,9 @@ public class OrigamiDebugVisuals : MonoSingleton<OrigamiDebugVisuals>
 
     private void Update()
     {
-        if (maxLimitRenderer != null) maxLimitRenderer.gameObject.SetActive(showTargetLimits);
-        if (minLimitRenderer != null) minLimitRenderer.gameObject.SetActive(showTargetLimits);
-
+#if !UNITY_EDITOR && !DEVELOPMENT_BUILD
+        return;
+#endif
         if (!showSnapPoints) snapMarkers.ForEach(m => m.SetActive(false));
         if (!showDragMarkers)
         {
@@ -165,20 +150,6 @@ public class OrigamiDebugVisuals : MonoSingleton<OrigamiDebugVisuals>
             endRawMarker?.SetActive(false); endSnapMarker?.SetActive(false);
         }
         if (!showCheckpoints) checkpointMarkers.ForEach(m => m.SetActive(false));
-    }
-
-    public void UpdateTargetLimits(List<Vector2> shape)
-    {
-        InitIfNeeded();
-        maxLimitRenderer.DrawShape(shape);
-        minLimitRenderer.DrawShape(shape);
-    }
-
-    public void SetTargetLimitColors(Color max, Color min)
-    {
-        InitIfNeeded();
-        maxLimitRenderer.SetColor(max);
-        minLimitRenderer.SetColor(min);
     }
 
     public void UpdateCheckpoints(List<LayerCheckpoint> checkpoints)

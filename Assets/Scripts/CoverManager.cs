@@ -16,6 +16,13 @@ public class CoverManager : MonoBehaviour
 
     private void Start()
     {
+        if (SceneLoader.Instance.transitionType == PageTransition.PageTransitionType.CloseBook)
+        {
+            UiUtils.SetCanvasActive(continueText, false);
+            isShowing = false;
+            return;
+        }
+
         ServiceLocator.Instance.GetService<EventBus>().Raise<OnSceneLoaded>("MainMenu");
 
         continueAnimationCoroutine = StartCoroutine(ContinueAnimationCoroutine());
@@ -27,7 +34,7 @@ public class CoverManager : MonoBehaviour
     }
     void Update()
     {
-        if (Mouse.current.leftButton.wasReleasedThisFrame)
+        if (Mouse.current.leftButton.wasReleasedThisFrame && isShowing)
         {
             SceneLoader.Instance.LoadScene("MainMenu", 0, false);
 

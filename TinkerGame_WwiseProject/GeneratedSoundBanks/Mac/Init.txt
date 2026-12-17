@@ -1,7 +1,10 @@
 State Group	ID	Name			Wwise Object Path	Notes
 	3045191520	AmbianceLayer			\Solar\AmbianceLayer	
 	3401741472	MX_State			\Solar\MX_State	
+<<<<<<< HEAD
 	4056684167	MASTER			\Solar\MASTER	
+=======
+>>>>>>> dev
 
 State	ID	Name	State Group			Notes
 	748895195	None	AmbianceLayer			
@@ -15,9 +18,12 @@ State	ID	Name	State Group			Notes
 	748895195	None	MX_State			
 	979765101	Win	MX_State			
 	2607556080	Menu	MX_State			
+<<<<<<< HEAD
 	748895195	None	MASTER			
 	2156697475	Unmute	MASTER			
 	2974103762	Mute	MASTER			
+=======
+>>>>>>> dev
 
 Audio Bus	ID	Name			Wwise Object Path	Notes
 	2246998526	Main Audio Bus			\Default Work Unit\Main Audio Bus	

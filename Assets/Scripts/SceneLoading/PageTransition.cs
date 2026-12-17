@@ -37,6 +37,8 @@ public class PageTransition : MonoBehaviour
     [SerializeField] private float coverTargetScale = 1.25f;
     [SerializeField] private bool disableCoverAfterSlide = true;
 
+    [SerializeField] private AK.Wwise.Event pageTurnEvent;
+
     public Camera TransitionCamera => transitionCamera;
 
     private RenderTexture firstPageRT;
@@ -167,6 +169,7 @@ public class PageTransition : MonoBehaviour
         mainTransform.localScale = Vector3.one;
 
         float elapsed = 0f;
+
         while (elapsed < zoomInTime)
         {
             elapsed += Time.unscaledDeltaTime;
@@ -207,6 +210,8 @@ public class PageTransition : MonoBehaviour
 
     private IEnumerator PageFlipCoroutine(float fromAngle, float toAngle)
     {
+        pageTurnEvent.Post(SceneLoader.Instance.gameObject);
+
         float elapsed = 0f;
         Quaternion startRot = Quaternion.Euler(0f, fromAngle, 0f);
         Quaternion endRot = Quaternion.Euler(0f, toAngle, 0f);
