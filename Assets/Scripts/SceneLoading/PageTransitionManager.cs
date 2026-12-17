@@ -1,6 +1,7 @@
 using System;
 using System.Collections;
 using UnityEngine;
+using static PageTransition;
 
 public class PageTransitionManager : MonoSingleton<PageTransitionManager>
 {
@@ -8,6 +9,8 @@ public class PageTransitionManager : MonoSingleton<PageTransitionManager>
 
     public event Action OnTransitionStart;
     public event Action OnTransitionEnd;
+
+    public PageTransitionType transitionType = PageTransitionType.OpenBook;
 
     public bool IsTransitioning { get; private set; }
 
@@ -29,15 +32,16 @@ public class PageTransitionManager : MonoSingleton<PageTransitionManager>
             return betweenCaptures != null ? StartCoroutine(betweenCaptures) : null;
         }
 
-        return StartCoroutine(TransitionRoutine(onFirstPageReady, betweenCaptures));
+        return StartCoroutine(TransitionRoutine(onFirstPageReady, betweenCaptures, transitionType));
     }
 
-    private IEnumerator TransitionRoutine(Action onFirstPageReady, IEnumerator betweenCaptures)
+    private IEnumerator TransitionRoutine(Action onFirstPageReady, IEnumerator betweenCaptures, PageTransitionType activeType)
     {
         IsTransitioning = true;
         OnTransitionStart?.Invoke();
 
         PageTransition activeTransition = Instantiate(pageTransitionPrefab, transform);
+        activeTransition.transitionType = activeType;
 
         yield return activeTransition.CaptureFirstPage();
         activeTransition.BeginSwap(null);
@@ -54,8 +58,11 @@ public class PageTransitionManager : MonoSingleton<PageTransitionManager>
 
         yield return activeTransition.PlayTransition();
 
-        activeTransition.EndSwap(sceneCamera);
-        Destroy(activeTransition.gameObject);
+        if (activeType != PageTransitionType.CloseBook)
+        {
+            activeTransition.EndSwap(sceneCamera);
+            Destroy(activeTransition.gameObject);
+        }
 
         IsTransitioning = false;
         OnTransitionEnd?.Invoke();

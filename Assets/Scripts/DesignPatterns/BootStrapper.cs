@@ -17,6 +17,10 @@ public static class BootStrapper
         //serviceLocator.AddServiceAsGameObject<GameManager>(null);
         //serviceLocator.AddServiceAsGameObject<SceneLoader>(null);
 
+        serviceLocator.AddServiceFromPrefab<MusicPlayer>(Resources.Load<GameObject>("MusicManager"), true);
+
+        Application.backgroundLoadingPriority = ThreadPriority.Low;
+
         //CreateMonoSingletonGameObject<CheatManager>();
     }
 
@@ -43,7 +47,12 @@ public static class BootStrapper
 
     public static void OnReset()
     {
+        EventBus eventBus = serviceLocator.GetService<EventBus>();
+        MusicPlayer musicPlayer = serviceLocator.GetService<MusicPlayer>();
+
         serviceLocator.GetService<CompositePool>().Clear();
-        serviceLocator.GetService<EventBus>().Clear();
+        eventBus.Clear();
+
+        musicPlayer.OnRestart();
     }
 }

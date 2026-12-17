@@ -3,18 +3,245 @@
 	<Events>
 		<WorkUnit Name="ARIA" ID="{47B80597-BA6C-4E62-90EC-9E0DBA4F0246}" OwnerID="{56C9CC7A-4A56-493A-904C-56B65AFB3036}" PersistMode="Nested">
 			<ChildrenList>
-				<Event Name="Jump" ID="{27BBF5CD-C26A-434D-AC5C-E030D6A84701}"/>
-				<Event Name="Landing_character" ID="{1BD35A79-4065-4A2F-A9BB-67194E27B2E1}"/>
-				<Event Name="Falling_object" ID="{F0D88B5B-DE4B-4E3F-A37C-5161579D354C}"/>
-				<Event Name="Landing_object" ID="{444BC9F3-19CD-48CD-A35F-F18FDEDE3146}"/>
-				<Event Name="Step" ID="{17FEE182-0336-469D-BFAF-AD719469A638}"/>
-				<Event Name="Bag" ID="{17ED814D-3DC4-4BD2-94C5-8C02670C7F36}"/>
-				<Event Name="Down_arrow" ID="{09E0467C-ECF8-4F78-94F0-92542D29EAB2}"/>
-				<Event Name="Left_arrow" ID="{070DD6AD-D531-46C0-8CDE-EB00F7C96A5F}"/>
-				<Event Name="Right_arrow" ID="{3F632FE2-1361-4E95-A3EA-CE469FFEF4A6}"/>
-				<Event Name="Up_arrow" ID="{277E7289-ED8B-49A2-AC49-20580C5ADB16}"/>
-				<Event Name="Confirm_craft" ID="{2F29C033-7397-491C-93B6-D12FF75CD434}"/>
-				<Event Name="Failed_craft" ID="{ADB41A97-C11A-448E-9C6F-79CA44D00F14}"/>
+				<Folder Name="FAIRY" ID="{A336EA97-F795-41DC-BCD7-3AD1F36C8A86}" ShortID="696403800">
+					<ChildrenList>
+						<Event Name="Bag" ID="{17ED814D-3DC4-4BD2-94C5-8C02670C7F36}">
+							<PropertyList>
+								<Property Name="InstanceLimit" Type="int16">
+									<ValueList>
+										<Value>1</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ChildrenList>
+								<Action Name="" ID="{0FBEC85F-B64F-4287-8454-D5E71ABA0C51}" ShortID="378192694">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Bag" ID="{89F1744D-9DFD-4213-8B28-37F83336880F}" WorkUnitID="{EDA905B6-B650-44E5-A032-A63C4979B815}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Jump" ID="{27BBF5CD-C26A-434D-AC5C-E030D6A84701}">
+							<PropertyList>
+								<Property Name="InstanceLimit" Type="int16">
+									<ValueList>
+										<Value>1</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ChildrenList>
+								<Action Name="" ID="{5AD878A3-4E27-4E7C-A7F2-98A5308B1234}" ShortID="100926606">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SFX_JUMP_V2" ID="{72503E1C-87E5-464E-85C8-DD431D2E414F}" WorkUnitID="{EDA905B6-B650-44E5-A032-A63C4979B815}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Steps" ID="{17FEE182-0336-469D-BFAF-AD719469A638}">
+							<PropertyList>
+								<Property Name="InstanceLimit" Type="int16">
+									<ValueList>
+										<Value>1</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ChildrenList>
+								<Action Name="" ID="{4A2C35E3-17F3-44CB-840F-881113036EAC}" ShortID="777494440">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="STEPS" ID="{0B0C83D0-F62C-4932-A6FC-62DE9BF72ACF}" WorkUnitID="{EDA905B6-B650-44E5-A032-A63C4979B815}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Folder Name="CRAFTING" ID="{DDADFC2E-082A-4702-A53A-78A88420C6B7}" ShortID="36739629">
+							<ChildrenList>
+								<Event Name="Down_arrow" ID="{09E0467C-ECF8-4F78-94F0-92542D29EAB2}">
+									<ChildrenList>
+										<Action Name="" ID="{E36D078F-1B39-4EAA-93D8-C61B34BD6046}" ShortID="671033020">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="DOWN_ARROW" ID="{8ABF1935-FFE4-45CD-A838-C9AC0FC62415}" WorkUnitID="{EDA905B6-B650-44E5-A032-A63C4979B815}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="Left_arrow" ID="{070DD6AD-D531-46C0-8CDE-EB00F7C96A5F}">
+									<ChildrenList>
+										<Action Name="" ID="{18EE9C27-DC27-4A2B-916F-6E1C63B23478}" ShortID="560649589">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="LEFT_ARROW" ID="{DE8BB86F-686A-48E1-8333-3A54218B0F45}" WorkUnitID="{EDA905B6-B650-44E5-A032-A63C4979B815}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="Right_arrow" ID="{3F632FE2-1361-4E95-A3EA-CE469FFEF4A6}">
+									<ChildrenList>
+										<Action Name="" ID="{272CCE1F-70EE-4172-9183-3B37DEB77288}" ShortID="425994057">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="RIGHT_ARROW" ID="{CD61F780-028A-41C8-92E8-5FF16FBD0097}" WorkUnitID="{EDA905B6-B650-44E5-A032-A63C4979B815}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="Up_arrow" ID="{277E7289-ED8B-49A2-AC49-20580C5ADB16}">
+									<ChildrenList>
+										<Action Name="" ID="{42BD694D-57A4-4428-9291-605F2A33BBCE}" ShortID="554714444">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="UP_ARROW" ID="{066E49B1-313E-4C0D-9553-BC89272DFD76}" WorkUnitID="{EDA905B6-B650-44E5-A032-A63C4979B815}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="Craft_Frog" ID="{D22D4BB1-0EDF-48C2-91C3-DE4824E6B43B}"/>
+								<Event Name="Craft_Plane" ID="{8FA7EC15-EA4D-4021-86A8-977BB555F05B}"/>
+								<Event Name="Craft" ID="{506E3553-BDA4-4E16-9AFC-3181C4B518F3}">
+									<ChildrenList>
+										<Action Name="" ID="{5919E8B5-8BAB-4BA5-920B-2BE4A2292ABB}" ShortID="863879392">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Craft" ID="{2E411996-46B4-4950-A355-C81368BB0C76}" WorkUnitID="{EDA905B6-B650-44E5-A032-A63C4979B815}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+							</ChildrenList>
+						</Folder>
+						<Event Name="Landing_character" ID="{FA5FFD86-7CAD-4439-A948-5AD9057038B4}">
+							<PropertyList>
+								<Property Name="InstanceLimit" Type="int16">
+									<ValueList>
+										<Value>1</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ChildrenList>
+								<Action Name="" ID="{302F1C57-B9EF-4F17-AFC6-B1DDEAC0D066}" ShortID="47908957">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SFX_LANDING_V2" ID="{A6AF9015-F156-41A4-95A0-103E3E59AED8}" WorkUnitID="{EDA905B6-B650-44E5-A032-A63C4979B815}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="OBJECTS" ID="{0FCA3118-45F6-46D0-A532-511697D88C68}" ShortID="373453263">
+					<ChildrenList>
+						<Event Name="Falling_object" ID="{F0D88B5B-DE4B-4E3F-A37C-5161579D354C}"/>
+						<Event Name="Landing_object" ID="{444BC9F3-19CD-48CD-A35F-F18FDEDE3146}"/>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="AMBS" ID="{EC3BB1FA-B7DE-46CC-BC38-6A7763CE0288}" ShortID="8159697">
+					<ChildrenList>
+						<Event Name="AMB1" ID="{51EFD40B-77AD-4177-BAFE-673B107A4478}">
+							<ChildrenList>
+								<Action Name="" ID="{C6C7336A-20D0-46C7-9474-E11DB77FD1F0}" ShortID="66317410">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="AMB1" ID="{B63652B2-4899-4240-A869-E64B4454D2C9}" WorkUnitID="{EDA905B6-B650-44E5-A032-A63C4979B815}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="SFXS" ID="{7545A09B-D82F-4EC8-BBD4-C1AD2B05FED7}" ShortID="809091342">
+					<ChildrenList>
+						<Event Name="LITTLECASCADE" ID="{00FE3B15-6F45-4B5F-8D90-043CED470FD4}">
+							<ChildrenList>
+								<Action Name="" ID="{2144C21C-14B3-4E14-817D-948CF45CF98E}" ShortID="631807224">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="LITTLECASCADE" ID="{A75E025D-87AA-4176-893E-1EF5365F0B41}" WorkUnitID="{EDA905B6-B650-44E5-A032-A63C4979B815}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Bird" ID="{167FAA84-2C3F-43DC-B75A-2AD67EC13B87}">
+							<ChildrenList>
+								<Action Name="" ID="{086B172C-0873-467B-961B-6F5646E4E592}" ShortID="457254192">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="BIRD" ID="{68A1D6CA-3052-4105-8B21-2F2AE47AE354}" WorkUnitID="{EDA905B6-B650-44E5-A032-A63C4979B815}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="FROG_SFX" ID="{509B6601-33DC-45FD-9E55-F379DAD99FFD}">
+							<ChildrenList>
+								<Action Name="" ID="{4B1A8370-A654-4893-B684-9FC4AB5102D1}" ShortID="329321301">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="FROG" ID="{761BB785-B183-49B4-B48C-ED4340643FE6}" WorkUnitID="{EDA905B6-B650-44E5-A032-A63C4979B815}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Paperplane" ID="{C04D380D-5415-4E60-8764-402C2B4BC88C}">
+							<ChildrenList>
+								<Action Name="" ID="{A79F3407-739C-47B9-AF2F-1091CC1A8E0A}" ShortID="724777900">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="ThrowPlane" ID="{20618218-8AE6-412F-9358-8877F695B4C3}" WorkUnitID="{EDA905B6-B650-44E5-A032-A63C4979B815}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Mushroom" ID="{7082A169-9A83-44FE-9DA0-AF856AC78376}">
+							<ChildrenList>
+								<Action Name="" ID="{CAB70D8A-D7DF-444F-98FB-046C185EA5D2}" ShortID="640204493">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Mushroom" ID="{B9DA0038-F788-4E9F-BECB-136A8D2DB2AC}" WorkUnitID="{EDA905B6-B650-44E5-A032-A63C4979B815}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="GRAB" ID="{70CE6CD6-A981-4CF9-B5D0-B349CA33703B}">
+							<ChildrenList>
+								<Action Name="" ID="{018F09A6-1905-4686-8871-4B053964A04C}" ShortID="242526909">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="GRAB" ID="{6D386718-0CAD-46EB-AF96-19CE917A5111}" WorkUnitID="{EDA905B6-B650-44E5-A032-A63C4979B815}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="DROP" ID="{F52C1C60-A636-4EC0-9AA4-0BC334263F56}">
+							<ChildrenList>
+								<Action Name="" ID="{8A6CF8F9-0D0D-4F16-B818-E12A540FDAED}" ShortID="884805716">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="DROP" ID="{C24D2A9F-C901-4973-B448-E0F1C21E4898}" WorkUnitID="{EDA905B6-B650-44E5-A032-A63C4979B815}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+					</ChildrenList>
+				</Folder>
 			</ChildrenList>
 		</WorkUnit>
 	</Events>

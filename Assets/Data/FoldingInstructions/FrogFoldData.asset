@@ -44,6 +44,7 @@ MonoBehaviour:
     targetShape:
     - {x: -2.5, y: 0}
     - {x: 2.5, y: 5}
+    - {x: 2.5, y: 0}
     - {x: 2.5, y: -5}
     - {x: -2.5, y: -5}
     layersToGrab: -1
@@ -51,20 +52,81 @@ MonoBehaviour:
   - stepName: Top right corner
     flipStep: 0
     targetShape:
-    - {x: -2.5, y: 0}
     - {x: 0, y: 2.5}
     - {x: 2.5, y: 0}
     - {x: 2.5, y: -5}
     - {x: -2.5, y: -5}
+    - {x: -2.5, y: 0}
     layersToGrab: -1
     layerCheckpoints: []
-  - stepName: Bottom half
+  - stepName: Left front leg
     flipStep: 0
     targetShape:
-    - {x: -2.5, y: 0}
-    - {x: 0, y: 2.5}
+    - {x: 0, y: -5}
+    - {x: 2.5, y: -5}
     - {x: 2.5, y: 0}
+    - {x: 0, y: 2.5}
+    - {x: -1.071, y: 1.429}
+    - {x: -1.5, y: 2}
+    - {x: -1.667, y: 0.833}
+    - {x: -2.5, y: 0}
+    - {x: -2.5, y: -5}
+    layersToGrab: 2
+    layerCheckpoints:
+    - position: {x: -1.4, y: 1.7}
+      requiredLayers: 3
+  - stepName: Right front leg
+    flipStep: 0
+    targetShape:
+    - {x: 0, y: -5}
+    - {x: 2.5, y: -5}
+    - {x: 2.5, y: 0}
+    - {x: 1.667, y: 0.833}
+    - {x: 1.5, y: 2}
+    - {x: 1.071, y: 1.429}
+    - {x: 0, y: 2.5}
+    - {x: -1.071, y: 1.429}
+    - {x: -1.5, y: 2}
+    - {x: -1.667, y: 0.833}
+    - {x: -2.5, y: 0}
+    - {x: -2.5, y: -5}
+    layersToGrab: 2
+    layerCheckpoints:
+    - position: {x: 1.4, y: 1.7}
+      requiredLayers: 3
+  - stepName: Fold bottom up
+    flipStep: 0
+    targetShape:
+    - {x: 0, y: -2.5}
     - {x: 2.5, y: -2.5}
+    - {x: 2.5, y: 0}
+    - {x: 1.667, y: 0.833}
+    - {x: 1.5, y: 2}
+    - {x: 1.071, y: 1.429}
+    - {x: 0, y: 2.5}
+    - {x: -1.071, y: 1.429}
+    - {x: -1.5, y: 2}
+    - {x: -1.667, y: 0.833}
+    - {x: -2.5, y: 0}
     - {x: -2.5, y: -2.5}
     layersToGrab: -1
     layerCheckpoints: []
+  - stepName: Spring fold
+    flipStep: 0
+    targetShape:
+    - {x: 0, y: -3}
+    - {x: 2.5, y: -3}
+    - {x: 2.5, y: 0}
+    - {x: 1.667, y: 0.833}
+    - {x: 1.5, y: 2}
+    - {x: 1.071, y: 1.429}
+    - {x: 0, y: 2.5}
+    - {x: -1.071, y: 1.429}
+    - {x: -1.5, y: 2}
+    - {x: -1.667, y: 0.833}
+    - {x: -2.5, y: 0}
+    - {x: -2.5, y: -3}
+    layersToGrab: 1
+    layerCheckpoints:
+    - position: {x: 0, y: -2.75}
+      requiredLayers: 2

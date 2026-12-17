@@ -72,15 +72,9 @@ public class Nest : MonoBehaviour
                 StartCoroutine(AddStickCoroutine(collisionGameObject.GetComponentInParent<BasicProp>(), stickCount));
                 stickCount++;
 
-                if (stickCount > 0)
-                {
-                    eventBus.Raise<OnWin>();
-                    //StartCoroutine(WinCooldown());
-                }
-
                 if (stickCount == sticksTransform.Length)
                 {
-                    //StartCoroutine(WinCooldown());
+                    StartCoroutine(WinCooldown());
                 }
             }
         }
@@ -91,6 +85,7 @@ public class Nest : MonoBehaviour
         yield return waitTimer;
 
         eventBus.Raise<OnWin>();
+        ServiceLocator.Instance.GetService<GameManager>().AddMaxLevel(3);
     }
 
     private void OnDestroy()

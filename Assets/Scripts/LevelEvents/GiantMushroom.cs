@@ -55,6 +55,7 @@ public class GiantMushroom : MonoBehaviour
 
                     Vector3 direction = (collision.transform.position - headCenter.position).normalized;
                     eventBus.Raise<OnPushPlayer>(direction * pushImpulse, 0f);
+                    eventBus.Raise<OnGiantmushroomActivated>();
 
                     break;
                 }

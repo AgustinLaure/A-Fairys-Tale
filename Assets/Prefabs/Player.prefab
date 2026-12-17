@@ -574,6 +574,7 @@ MonoBehaviour:
   pivotTransform: {fileID: 2900543731276584954}
   origamiSpawnPointTRS: {fileID: 6119793402065016251}
   playerInventory: {fileID: 3260028874548462281}
+  gameManager: {fileID: 0}
   aicraftRecipe: 02000000030000000200000003000000
   frogRecipe: 0100000001000000
   craneRecipe: 0000000000000000
@@ -7578,7 +7579,7 @@ SpriteRenderer:
   m_Size: {x: 10.03, y: 14.01}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 1
+  m_WasSpriteAssigned: 0
   m_SpriteSortPoint: 0
 --- !u!114 &4345442012831366607
 MonoBehaviour:

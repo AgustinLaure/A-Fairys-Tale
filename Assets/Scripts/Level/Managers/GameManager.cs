@@ -20,9 +20,25 @@ public class GameManager : MonoSingleton<GameManager>
 
     public LoadingScreen loadingScreen;
 
+    private int maxLevelWon = 0;
+
+    private const string maxLevelWonName = "MaxLevelWon";
+
+    public int GetMaxLevelWon { get { return maxLevelWon; } }
+
     protected override void OnAwaken()
     {
         ServiceLocator.Instance.AddServiceAsGameObject<GameManager>(this);
+
+        maxLevelWon = PlayerPrefs.GetInt(maxLevelWonName);
+    }
+
+    public void AddMaxLevel(int maxLevel)
+    {
+        if (maxLevel > maxLevelWon)
+        {
+            maxLevelWon = maxLevel;
+        }
     }
 
     public void SetActiveLevelManager(LevelManager levelManager)
@@ -59,7 +75,7 @@ public class GameManager : MonoSingleton<GameManager>
         Debug.Log("Started level " + activeLevelData.levelName);
 
 
-        ServiceLocator.Instance.GetService<SceneLoader>().LoadScene(activeLevelData.sceneName, (activeLevelData.GetLevelType() == LevelType.Gameplay) ? GameplayLevelManager.extraLevelLoadTime : 0.0f);
+        ServiceLocator.Instance.GetService<SceneLoader>().LoadScene(activeLevelData.sceneName, (activeLevelData.GetLevelType() == LevelType.Gameplay) ? GameplayLevelManager.extraLevelLoadTime : 0.7f);
     }
 
     //public void LoadScene(string name, float loadTime = 0.0f)
@@ -74,14 +90,11 @@ public class GameManager : MonoSingleton<GameManager>
     public void HandleToggleMute()
     {
         IsMuted = !IsMuted;
+        AkUnitySoundEngine.SetOutputVolume(AkUnitySoundEngine.GetOutputID(0, 0), IsMuted ? 0f : 1f);
+    }
 
-        if (IsMuted)
-        {
-            //mute logic
-        }
-        else
-        {
-            //unmute logic
-        }
+    private void OnDestroy()
+    {
+        PlayerPrefs.SetInt(maxLevelWonName, maxLevelWon);
     }
 }

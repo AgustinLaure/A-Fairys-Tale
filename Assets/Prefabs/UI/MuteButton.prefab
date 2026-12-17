@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 6686265921161814154}
   - component: {fileID: 4698847132557437323}
   - component: {fileID: 2808879176142961591}
+  - component: {fileID: 1231606981447385015}
   m_Layer: 5
   m_Name: MuteButton
   m_TagString: Untagged
@@ -29,7 +30,7 @@ RectTransform:
   m_GameObject: {fileID: 3127445784315423168}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 0.8, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -137,3 +138,28 @@ MonoBehaviour:
   image: {fileID: 6686265921161814154}
   unmutedImaged: {fileID: 21300000, guid: 99c5b9d1cb0e0f742a6e7382412f0568, type: 3}
   mutedImaged: {fileID: 21300000, guid: f8bfffa7c27081e4784cccf61cae315b, type: 3}
+--- !u!114 &1231606981447385015
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3127445784315423168}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5a9344ebda323b843a18da98eb552edc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MuteAudio
+  button: {fileID: 4698847132557437323}
+  muteState:
+    idInternal: 0
+    valueGuidInternal: 
+    groupIdInternal: 0
+    groupGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 1fef88afb23463f4b8a86f76073b44cf, type: 2}
+  unmuteState:
+    idInternal: 0
+    valueGuidInternal: 
+    groupIdInternal: 0
+    groupGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: f4994d297482a9f47967fdc4ab6de6c5, type: 2}

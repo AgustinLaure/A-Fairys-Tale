@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{4ED2DCFD-4693-42D1-861B-0785057E042C}" SchemaVersion="133">
+	<States>
+		<WorkUnit Name="Solar" ID="{4ED2DCFD-4693-42D1-861B-0785057E042C}" PersistMode="Standalone">
+			<ChildrenList>
+				<StateGroup Name="MX_State" ID="{3E31E6F3-AEDA-4B00-BB83-B3B30F60957A}">
+					<ChildrenList>
+						<State Name="None" ID="{6C329C88-665A-435A-9F54-C7CF9BBF1DB6}"/>
+						<State Name="Menu" ID="{FC7E28F7-F329-4B57-A7C5-7BA83BFD0397}"/>
+						<State Name="Folding" ID="{A24C9E2F-C8D6-4FFC-9D2D-4FD39B0A9E5C}"/>
+						<State Name="Gameplay" ID="{279DAC17-DB17-4913-BA9F-E97CF482C945}"/>
+						<State Name="Win" ID="{B1764BCB-8166-4844-BF41-B05DD84D8789}"/>
+						<State Name="Lose" ID="{B2F52190-EFC8-4E78-8355-D4D6F50CFAEF}"/>
+					</ChildrenList>
+				</StateGroup>
+				<StateGroup Name="AmbianceLayer" ID="{6621AA84-461F-4944-8D0E-EEA15B00A47B}">
+					<PropertyList>
+						<Property Name="DefaultTransitionTime" Type="Real64" Value="0.05"/>
+					</PropertyList>
+					<ChildrenList>
+						<State Name="None" ID="{1AFDE506-2B40-48C6-A7BA-98B8F49E5190}"/>
+						<State Name="Layer0" ID="{D42185ED-294D-47D0-A8E7-8FAD8C336B7A}"/>
+						<State Name="Layer1" ID="{7DE74338-59B9-463B-8FD6-C748619F22F6}"/>
+						<State Name="Layer2" ID="{C6F34F33-BA6E-4BE7-B0BB-49AEDF31CA7C}"/>
+						<State Name="Layer3" ID="{4660A216-6DA0-4C31-AE69-A9183F8AF022}"/>
+					</ChildrenList>
+				</StateGroup>
+				<StateGroup Name="MASTER" ID="{1CC9E689-0CAC-4D73-9AC9-1F17A60E3E39}">
+					<PropertyList>
+						<Property Name="DefaultTransitionTime" Type="Real64" Value="0.05"/>
+					</PropertyList>
+					<ChildrenList>
+						<State Name="None" ID="{A5901FDE-C9C2-484B-BD4D-F2BD8624B2D5}"/>
+						<State Name="Mute" ID="{1D85F8E0-BE0B-498A-B3CC-B9C37999B2BC}"/>
+						<State Name="Unmute" ID="{0D99BEB8-85A9-4EC8-8A5B-C2522566FF2E}"/>
+					</ChildrenList>
+				</StateGroup>
+			</ChildrenList>
+		</WorkUnit>
+	</States>
+</WwiseDocument>

@@ -1,16 +1,25 @@
 <?xml version="1.0" encoding="utf-8"?>
-<WwiseDocument Type="WorkUnit" ID="{54D9F245-91D3-49A7-9373-C7A97C2B1E19}" SchemaVersion="133">
+<WwiseDocument Type="WorkUnit" ID="{54D9F245-91D3-49A7-9373-C7A97C2B1E19}" SchemaVersion="133" RootDocumentID="{56C9CC7A-4A56-493A-904C-56B65AFB3036}" ParentDocumentID="{56C9CC7A-4A56-493A-904C-56B65AFB3036}">
 	<Events>
-		<WorkUnit Name="Solar" ID="{54D9F245-91D3-49A7-9373-C7A97C2B1E19}" PersistMode="Standalone">
+		<WorkUnit Name="Solar" ID="{54D9F245-91D3-49A7-9373-C7A97C2B1E19}" OwnerID="{56C9CC7A-4A56-493A-904C-56B65AFB3036}" PersistMode="Nested">
 			<ChildrenList>
 				<Event Name="Object_pickup" ID="{34040BAB-30DE-4842-91D8-A40A3AA41650}"/>
 				<Event Name="Level_change" ID="{CFA5F59B-6FD5-4995-BFE0-C5512E62BB1B}"/>
 				<Event Name="Plane_change" ID="{1BA7AA1B-B5C8-4C9B-8F12-E3811D91BECB}"/>
-				<Event Name="Narrator" ID="{EABD76AB-0E9D-4316-A40B-5B960A58DAD7}"/>
 				<Folder Name="UI" ID="{82B7A5D2-7DEB-4519-BF80-34FD3936A1DC}" ShortID="371631947">
 					<ChildrenList>
 						<Event Name="UI_filter" ID="{148E3FC3-D58B-4B75-9686-18E65A310789}"/>
-						<Event Name="UI_pagechange" ID="{2F80DB29-CF7A-400C-B09B-2E96F0D39899}"/>
+						<Event Name="PageFlip" ID="{2F80DB29-CF7A-400C-B09B-2E96F0D39899}">
+							<ChildrenList>
+								<Action Name="" ID="{C1E8EFC0-28C6-4848-B0FA-BEC9A0D13783}" ShortID="469717302">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="MainMenuButton" ID="{AF87693A-D925-4CEB-9947-9E60592FEF79}" WorkUnitID="{A34694F1-E656-4321-AC2E-27E578728E1B}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
 						<Event Name="UI_click" ID="{037E0EDB-75D4-414A-9EA6-1936391632FD}"/>
 						<Event Name="UI_hover" ID="{491A539D-B88E-42CB-AECD-0E4331A2F95C}"/>
 						<Event Name="UI_open" ID="{34DFCCC8-89A7-4E41-86F5-29BCF8810D2D}"/>
@@ -20,7 +29,139 @@
 					<ChildrenList>
 						<Event Name="Frog" ID="{8B62E0C8-8178-4497-9AD5-DEE8D13ABC4D}"/>
 						<Event Name="Paperplane_hit" ID="{094F77A5-6BF4-42B3-99B8-5DAEB4A7C986}"/>
-						<Event Name="Paperplane" ID="{A44A651A-01A9-427B-8E48-F4A694BF8E4C}"/>
+					</ChildrenList>
+				</Folder>
+				<Event Name="MX" ID="{73BE5F45-9DA6-43FB-9E4A-BCECCD7BC144}">
+					<ChildrenList>
+						<Action Name="" ID="{AA8FE02C-C227-4857-B132-F30D4AB6151D}" ShortID="497487269">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="MX" ID="{3C773E47-0802-41F1-802D-C926FC12B517}" WorkUnitID="{A34694F1-E656-4321-AC2E-27E578728E1B}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Folder Name="Ambiance" ID="{CF099915-D1F6-4740-A6CF-AD631BFD49DB}" ShortID="60445276">
+					<ChildrenList>
+						<Event Name="Play_Level1" ID="{3F268AAE-879F-48ED-AF7E-6D8E069C8D61}">
+							<ChildrenList>
+								<Action Name="" ID="{570F02B6-8395-46D6-BF17-730F07CD74E0}" ShortID="1045758668">
+									<PropertyList>
+										<Property Name="FadeTime" Type="Real64" Value="0.5"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Level1" ID="{7B18083F-BDB8-4B90-BE69-7757082C9B00}" WorkUnitID="{EDA905B6-B650-44E5-A032-A63C4979B815}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Stop_Level1" ID="{1BF0694E-8FED-4E47-8185-87F16760C940}">
+							<ChildrenList>
+								<Action Name="" ID="{32A06EB8-B9CB-4C26-954B-EFF73F461650}" ShortID="937935362">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="2"/>
+										<Property Name="FadeTime" Type="Real64" Value="0.5"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Level1" ID="{7B18083F-BDB8-4B90-BE69-7757082C9B00}" WorkUnitID="{EDA905B6-B650-44E5-A032-A63C4979B815}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="NARRATOR" ID="{9DEEB949-0D41-4F25-8ACA-5DFAA67B6092}" ShortID="1045723387">
+					<ChildrenList>
+						<Folder Name="LVL1" ID="{534C9C18-1D3B-41F1-BECA-86C9D325351D}" ShortID="831000961">
+							<ChildrenList>
+								<Event Name="Play_1" ID="{DAAA76B7-B18B-4810-BD44-812FA0FB0C8B}">
+									<ChildrenList>
+										<Action Name="" ID="{7152D0BA-F191-4B20-B00A-98CD9A50F1BF}" ShortID="1007882611">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="1" ID="{3A9B3955-C3B1-49A5-A047-66FAD5FCCEA5}" WorkUnitID="{EDA905B6-B650-44E5-A032-A63C4979B815}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="Play_2" ID="{4A6F520E-2177-4CCE-9AAD-0ECC64EA9EC5}">
+									<ChildrenList>
+										<Action Name="" ID="{D6548B79-5FF0-4AF6-8C90-77F09F873BC5}" ShortID="762049622">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="2" ID="{A27617EB-29D5-4D8B-85AB-7A375F5E82BC}" WorkUnitID="{EDA905B6-B650-44E5-A032-A63C4979B815}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="Play_3" ID="{EFF0A1CE-921D-4E66-8B7A-07F575B4D984}">
+									<ChildrenList>
+										<Action Name="" ID="{B0C164FC-39C9-4A64-892D-2A9D4BB55047}" ShortID="966867406">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="3" ID="{688A6C92-3ADC-402A-BEAA-7BE33C4B6F92}" WorkUnitID="{EDA905B6-B650-44E5-A032-A63C4979B815}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="Play_PLACA" ID="{4E7F2CDF-FD72-4244-99E4-8D21D2ED5738}">
+									<ChildrenList>
+										<Action Name="" ID="{0874C86E-C685-40D9-95A8-E5A7346B5A16}" ShortID="944063159">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="PLACA" ID="{B464BD33-593B-476D-8458-32229C535070}" WorkUnitID="{EDA905B6-B650-44E5-A032-A63C4979B815}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+							</ChildrenList>
+						</Folder>
+						<Folder Name="LVL2" ID="{274C6109-D35E-4916-9EFC-1EDFC96F36DA}" ShortID="567357698">
+							<ChildrenList>
+								<Event Name="Play_01" ID="{C1E9F64B-AF63-4AD2-9827-75EC7682FF3B}">
+									<ChildrenList>
+										<Action Name="" ID="{D90ED687-31F6-4015-857B-84E951367F9C}" ShortID="248608779">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="1" ID="{AF8A7BD7-D80B-4F90-AEDD-CB19966E4CAF}" WorkUnitID="{EDA905B6-B650-44E5-A032-A63C4979B815}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="Play_02" ID="{37E3F08F-DCE1-4561-AE80-E95BA743A899}">
+									<ChildrenList>
+										<Action Name="" ID="{99807F50-8795-497E-9552-0B90080237E6}" ShortID="138385309">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="2" ID="{4B5AB978-416D-4853-81D8-FFC3853DEA28}" WorkUnitID="{EDA905B6-B650-44E5-A032-A63C4979B815}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="Play_PLACA_01" ID="{EB3D5982-91F3-4258-A00E-482125F93543}">
+									<ChildrenList>
+										<Action Name="" ID="{A4A80916-21E3-44BC-8540-ED028A755CE8}" ShortID="993407198">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="PLACA" ID="{A4E8578E-E36E-434E-BACB-59697F78F0B7}" WorkUnitID="{EDA905B6-B650-44E5-A032-A63C4979B815}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+							</ChildrenList>
+						</Folder>
 					</ChildrenList>
 				</Folder>
 			</ChildrenList>

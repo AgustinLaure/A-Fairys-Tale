@@ -3,7 +3,233 @@
 	<Events>
 		<WorkUnit Name="Default Work Unit" ID="{56C9CC7A-4A56-493A-904C-56B65AFB3036}" PersistMode="Standalone">
 			<ChildrenList>
+				<WorkUnit Name="Solar" ID="{54D9F245-91D3-49A7-9373-C7A97C2B1E19}" PersistMode="Reference"/>
+				<Event Name="Play_Birdsong" ID="{2D3DB83D-E3B8-49D7-B7C6-B8C255E572DF}">
+					<ChildrenList>
+						<Action Name="" ID="{7C926E58-273B-4D27-8A2A-3775088299D3}" ShortID="570399876">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Birdsong" ID="{F423272A-0384-4710-A09B-504C3EE358DE}" WorkUnitID="{A34694F1-E656-4321-AC2E-27E578728E1B}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Folder Name="Mole" ID="{024A1806-3419-4495-BDAE-2F3D64348C7F}" ShortID="563714506">
+					<ChildrenList>
+						<Event Name="Play_Dig" ID="{AB2DBD5F-55B2-430F-98ED-64C86BBAD78F}">
+							<ChildrenList>
+								<Action Name="" ID="{087CCC35-EF5D-4C42-BCE9-CAF4DEA1C6DE}" ShortID="844054369">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Dig" ID="{B9AD4878-536B-4D3D-BAA5-55B2642B1EE0}" WorkUnitID="{A34694F1-E656-4321-AC2E-27E578728E1B}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_SFX_Chant_001" ID="{BAFE1C46-1758-419C-A9AF-75DCCDC5E470}">
+							<ChildrenList>
+								<Action Name="" ID="{FD2D0267-893C-4A91-8B0E-A672A65AD70C}" ShortID="576918182">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SFX_Chant-001" ID="{F5AEE26E-6536-46B4-B649-AF9769D589E9}" WorkUnitID="{A34694F1-E656-4321-AC2E-27E578728E1B}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+								<Action Name="" ID="{3894B617-E62C-4E30-93EF-78E3D0010006}" ShortID="921195288">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="41"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Play_Dig" ID="{AB2DBD5F-55B2-430F-98ED-64C86BBAD78F}" WorkUnitID="{56C9CC7A-4A56-493A-904C-56B65AFB3036}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_SFX_Chant_002" ID="{2C465BB0-16BC-46CA-BE50-F0AC9E144EC7}">
+							<ChildrenList>
+								<Action Name="" ID="{C4A85D32-D8FE-433E-804B-EF4254E0E412}" ShortID="757928302">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SFX_Chant-002" ID="{5352FF54-60FE-4CCA-9274-2C78CA5B4704}" WorkUnitID="{A34694F1-E656-4321-AC2E-27E578728E1B}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+								<Action Name="" ID="{92AE9CFE-E3ED-4A56-8BF6-508EF3375895}" ShortID="469045554">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="41"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Play_Dig" ID="{AB2DBD5F-55B2-430F-98ED-64C86BBAD78F}" WorkUnitID="{56C9CC7A-4A56-493A-904C-56B65AFB3036}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_SFX_Chant_003" ID="{05E3C9D8-A9A4-4752-AF15-3C42AFB05A66}">
+							<ChildrenList>
+								<Action Name="" ID="{18FDF75D-BA44-4A51-ADF8-E0F47566143D}" ShortID="348456669">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SFX_Chant-003" ID="{85DEF102-9773-43D1-BF54-E4C1DD9486D7}" WorkUnitID="{A34694F1-E656-4321-AC2E-27E578728E1B}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+								<Action Name="" ID="{03236879-FE26-4DF2-A43F-631B10A93D34}" ShortID="66670275">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="41"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Play_Dig" ID="{AB2DBD5F-55B2-430F-98ED-64C86BBAD78F}" WorkUnitID="{56C9CC7A-4A56-493A-904C-56B65AFB3036}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_SFX_Chant_004" ID="{31ECA4A6-4067-4B20-BF48-885D6A621EF4}">
+							<ChildrenList>
+								<Action Name="" ID="{7CD48B29-6B2F-4A9F-ACEB-B640B777EA4E}" ShortID="816329027">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SFX_Chant-004" ID="{86E1B10F-8498-4B31-A04C-D1A0936DE6A8}" WorkUnitID="{A34694F1-E656-4321-AC2E-27E578728E1B}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+								<Action Name="" ID="{2D2F6E75-FF39-4C65-B5B8-004CFE00A831}" ShortID="1066771726">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="41"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Play_Dig" ID="{AB2DBD5F-55B2-430F-98ED-64C86BBAD78F}" WorkUnitID="{56C9CC7A-4A56-493A-904C-56B65AFB3036}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_SFX_Chant_005" ID="{C074C744-115C-4D65-80B9-BE630378AF02}">
+							<ChildrenList>
+								<Action Name="" ID="{00A7B8AA-4876-4D45-8BA0-A5D56224E729}" ShortID="448228676">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SFX_Chant-005" ID="{A60D98D1-2A3A-4446-9B15-79E2E2D86E54}" WorkUnitID="{A34694F1-E656-4321-AC2E-27E578728E1B}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+								<Action Name="" ID="{A15A4899-D066-4C82-BF08-81DE3FB9098C}" ShortID="986772627">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="41"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Play_Dig" ID="{AB2DBD5F-55B2-430F-98ED-64C86BBAD78F}" WorkUnitID="{56C9CC7A-4A56-493A-904C-56B65AFB3036}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_SFX_Chant_007" ID="{38D90221-51F4-4D1A-9071-B72FDF3EC801}">
+							<ChildrenList>
+								<Action Name="" ID="{61D08D9A-208C-4B63-86F5-93E47D79FB52}" ShortID="5872396">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SFX_Chant-007" ID="{C5BEDFD6-DE3F-4A5F-B4AA-FFD3930335D6}" WorkUnitID="{A34694F1-E656-4321-AC2E-27E578728E1B}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+								<Action Name="" ID="{1B84119B-CC46-403A-BEE6-5E4B6FC7BD1A}" ShortID="368900880">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="41"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Play_Dig" ID="{AB2DBD5F-55B2-430F-98ED-64C86BBAD78F}" WorkUnitID="{56C9CC7A-4A56-493A-904C-56B65AFB3036}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_SFX_Chant_006" ID="{9C076CFA-A61F-496F-A966-D636D6C45A7E}">
+							<ChildrenList>
+								<Action Name="" ID="{8ABD33EF-20BA-402A-B2DF-BD05DDEE6B97}" ShortID="164055726">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SFX_Chant-006" ID="{B2BBCB47-5B88-4DA9-9BB7-7D8004CF6297}" WorkUnitID="{A34694F1-E656-4321-AC2E-27E578728E1B}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+								<Action Name="" ID="{3C00E81B-9C67-440B-9F7A-D05619F6B6B2}" ShortID="869715341">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="41"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Play_Dig" ID="{AB2DBD5F-55B2-430F-98ED-64C86BBAD78F}" WorkUnitID="{56C9CC7A-4A56-493A-904C-56B65AFB3036}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+					</ChildrenList>
+				</Folder>
 				<WorkUnit Name="ARIA" ID="{47B80597-BA6C-4E62-90EC-9E0DBA4F0246}" PersistMode="Reference"/>
+				<Event Name="Play_FoxSequence" ID="{DEE4D980-9785-4B88-96B5-58040A591CC7}">
+					<ChildrenList>
+						<Action Name="" ID="{CD2B7175-CAAF-49AC-BBB3-DFAB86A790CA}" ShortID="675047091">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="FoxSequence" ID="{FE0B4469-7657-4D8A-8BD4-6E88A214D785}" WorkUnitID="{A34694F1-E656-4321-AC2E-27E578728E1B}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="OPENBOOK" ID="{8D647F05-4075-4FD5-B1F8-F27BC34AD25B}">
+					<ChildrenList>
+						<Action Name="" ID="{7CEA7D96-4B79-4DF6-808D-76C51374AA95}" ShortID="970820543">
+							<PropertyList>
+								<Property Name="FadeTime" Type="Real64" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="LEFT_ARROW" ID="{DE8BB86F-686A-48E1-8333-3A54218B0F45}" WorkUnitID="{EDA905B6-B650-44E5-A032-A63C4979B815}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+						<Action Name="" ID="{2DDECA97-649C-4AC0-92FE-94A4B47F1C90}" ShortID="139362495">
+							<PropertyList>
+								<Property Name="FadeTime" Type="Real64" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="RIGHT_ARROW" ID="{CD61F780-028A-41C8-92E8-5FF16FBD0097}" WorkUnitID="{EDA905B6-B650-44E5-A032-A63C4979B815}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+						<Action Name="" ID="{5A4FEE20-09FB-4018-B70F-5079F11CF17D}" ShortID="21583555">
+							<PropertyList>
+								<Property Name="FadeTime" Type="Real64" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="UP_ARROW" ID="{066E49B1-313E-4C0D-9553-BC89272DFD76}" WorkUnitID="{EDA905B6-B650-44E5-A032-A63C4979B815}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+						<Action Name="" ID="{D467D6E0-FE12-40A4-B531-EED6C39616E2}" ShortID="727417645">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="OpenBook" ID="{C47DC212-E42D-4E17-AB0B-B7C8D911F5E2}" WorkUnitID="{A34694F1-E656-4321-AC2E-27E578728E1B}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
 			</ChildrenList>
 		</WorkUnit>
 	</Events>

@@ -19,6 +19,7 @@ public class PlayerCraft : MonoBehaviour
     [SerializeField] private Transform pivotTransform;
     [SerializeField] private Transform origamiSpawnPointTRS;
     [SerializeField] private PlayerInventory playerInventory;
+    [SerializeField] private GameManager gameManager;
     private GameObject currentLayerGameObject;
     private OrigamiPool origamiPool;
     private ServiceLocator serviceLocator;
@@ -66,6 +67,8 @@ public class PlayerCraft : MonoBehaviour
     private void Start()
     {
         serviceLocator = ServiceLocator.Instance;
+
+        gameManager = serviceLocator.GetService<GameManager>();
 
         serviceLocator.AddServiceFromPrefab<OrigamiPool>(Resources.Load<GameObject>(origamiPoolName), false);
 
@@ -134,6 +137,8 @@ public class PlayerCraft : MonoBehaviour
                 move = Move.Down;
             }
 
+            eventBus.Raise<OnCraftMove>(move);
+
             AddMove(move);
         }
     }
@@ -156,7 +161,8 @@ public class PlayerCraft : MonoBehaviour
         cachedMoves[cachedMovesPointer] = move;
         cachedMovesPointer++;
 
-        for (int i = 0; i < maxRecipes; i++)
+        int currentRecipes = gameManager.levelData.levelId == 0 ? maxRecipes - 1 : maxRecipes;
+        for (int i = 0; i < currentRecipes; i++)
         {
             if (MatchesRecipe(recipes[i].moves, cachedMoves))
             {

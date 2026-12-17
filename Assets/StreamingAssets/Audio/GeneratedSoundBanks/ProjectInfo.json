@@ -3,7 +3,7 @@
   "Project": {
    "Name": "TinkerGame_WwiseProject",
    "GUID": "{E4943DAA-1BB9-4CA8-895F-72B29589CBC0}",
-   "Generator": "2025.1.11.9262"
+   "Generator": "2025.1.12.9287"
   },
   "CacheRoot": "../../../../TinkerGame_WwiseProject/.cache",
   "Platforms": [
@@ -31,6 +31,6 @@
     "UseAsStandIn": "true"
    }
   ],
-  "FileHash": "{F07F3F1C-547A-8677-4E8A-520E1203D7EC}"
+  "FileHash": "{706B0CB0-1D29-ABE4-F2E7-1CF0879234AD}"
  }
 }

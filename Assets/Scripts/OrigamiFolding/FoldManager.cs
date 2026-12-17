@@ -5,6 +5,23 @@ using UnityEngine;
 
 public class FoldManager : MonoSingleton<FoldManager>
 {
+    private struct FaceSnapshot
+    {
+        public string name;
+        public List<Vector2> vertices;
+        public List<Vector2> uvs;
+        public float zPos;
+    }
+
+    private struct FoldSnapshot
+    {
+        public List<FaceSnapshot> faces;
+        public int objectiveIndex;
+        public int foldsCount;
+    }
+
+    private readonly Stack<FoldSnapshot> moveHistory = new Stack<FoldSnapshot>();
+
     [Header("Settings")]
     public float foldTolerance = 0.2f;
     public Vector2 paperSize = new Vector2(10f, 10f);
@@ -29,6 +46,8 @@ public class FoldManager : MonoSingleton<FoldManager>
     private List<Vector2> currentTargetShape = new List<Vector2>();
     private EventBus eventBus;
 
+    private GameManager gameManager;
+
     public List<Vector2> CurrentTargetShape => currentTargetShape;
     public bool IsFlipping { get; private set; }
     public bool IsComplete => currentFigure == null || currentObjectiveIndex >= currentFigure.steps.Count;
@@ -48,6 +67,8 @@ public class FoldManager : MonoSingleton<FoldManager>
     private void Awake()
     {
         eventBus = ServiceLocator.Instance.GetService<EventBus>();
+
+        gameManager = ServiceLocator.Instance.GetService<GameManager>();
     }
 
     private void Start() => StartUp();
@@ -61,6 +82,39 @@ public class FoldManager : MonoSingleton<FoldManager>
         }
     }
 
+    public void ResetLastMove()
+    {
+        if (IsFlipping || !IsLevelActive || IsComplete || moveHistory.Count == 0) return;
+
+        ClearPreview();
+
+        FoldSnapshot previousState = moveHistory.Pop();
+
+        foreach (var face in activeFaces)
+        {
+            if (face != null) Destroy(face.gameObject);
+        }
+        activeFaces.Clear();
+
+        foreach (var faceData in previousState.faces)
+        {
+            PaperFace restoredFace = CreateNewFace(
+                new List<Vector2>(faceData.vertices),
+                faceData.uvs != null ? new List<Vector2>(faceData.uvs) : null,
+                faceData.name
+            );
+            restoredFace.transform.position = new Vector3(0, 0, faceData.zPos);
+            activeFaces.Add(restoredFace);
+        }
+
+        folds = previousState.foldsCount;
+
+        TargetLimitsVisual.Instance?.RegisterMove();
+        LoadObjective(previousState.objectiveIndex);
+
+        EvaluateWinCondition();
+    }
+
     public void StartUp()
     {
         currentObjectiveIndex = 0;
@@ -68,6 +122,9 @@ public class FoldManager : MonoSingleton<FoldManager>
         IsLevelActive = true;
 
         paperMaterial.color = currentFigure.colorPaper;
+
+        folds = 0;
+        moveHistory.Clear();
 
         foreach (var face in activeFaces)
         {
@@ -116,15 +173,15 @@ public class FoldManager : MonoSingleton<FoldManager>
 
         if (step.flipStep)
         {
-            OrigamiDebugVisuals.Instance?.UpdateTargetLimits(null);
+            TargetLimitsVisual.Instance?.SetTargetShape(null);
             OrigamiDebugVisuals.Instance?.UpdateCheckpoints(null);
             StartCoroutine(FlipPaperCoroutine());
             return;
         }
 
-        OrigamiDebugVisuals.Instance?.UpdateTargetLimits(currentTargetShape);
+        TargetLimitsVisual.Instance?.SetTargetShape(currentTargetShape);
         OrigamiDebugVisuals.Instance?.UpdateCheckpoints(step.layerCheckpoints);
-        OrigamiDebugVisuals.Instance?.SetTargetLimitColors(Color.red, Color.red);
+        TargetLimitsVisual.Instance?.SetValidationColors(Color.red, Color.red);
 
         StepSequenceDisplay.Instance?.RenderSequence(currentFigure, currentObjectiveIndex);
     }
@@ -200,8 +257,8 @@ public class FoldManager : MonoSingleton<FoldManager>
 
     public void ProcessFold(Vector2 startLine, Vector2 endLine)
     {
-        if (folds >= foldLimit || activeFaces.Count >= activerFacesLimit) { FoldFailed(); return; };
-
+        if (IsFlipping || !IsLevelActive || IsComplete) return;
+        if (folds >= foldLimit || activeFaces.Count >= activerFacesLimit) { FoldFailed(); return; }
 
         var candidateFaces = GetTargetedFaces(startLine, endLine);
         var newFaces = new List<PaperFace>();
@@ -221,6 +278,10 @@ public class FoldManager : MonoSingleton<FoldManager>
             }
         }
 
+        if (facesToRemove.Count == 0) return;
+
+        moveHistory.Push(CaptureSnapshot());
+
         foreach (var oldFace in facesToRemove)
         {
             activeFaces.Remove(oldFace);
@@ -228,9 +289,9 @@ public class FoldManager : MonoSingleton<FoldManager>
         }
 
         activeFaces.AddRange(newFaces);
-        EvaluateWinCondition();
-        
         folds++;
+        TargetLimitsVisual.Instance?.RegisterMove();
+        EvaluateWinCondition();
     }
 
     private List<PaperFace> GetTargetedFaces(Vector2 startLine, Vector2 endLine)
@@ -290,9 +351,34 @@ public class FoldManager : MonoSingleton<FoldManager>
         uiManager.OnExit();
     }
 
+    private FoldSnapshot CaptureSnapshot()
+    {
+        var snapshot = new FoldSnapshot
+        {
+            faces = new List<FaceSnapshot>(activeFaces.Count),
+            objectiveIndex = currentObjectiveIndex,
+            foldsCount = folds
+        };
+
+        foreach (var face in activeFaces)
+        {
+            snapshot.faces.Add(new FaceSnapshot
+            {
+                name = face.gameObject.name,
+                vertices = new List<Vector2>(face.vertices),
+                uvs = face.uvs != null ? new List<Vector2>(face.uvs) : null,
+                zPos = face.transform.position.z
+            });
+        }
+
+        return snapshot;
+    }
+
     public void Deactivate()
     {
         IsLevelActive = false;
+
+        moveHistory.Clear();
 
         foreach (var face in activeFaces)
         {
@@ -306,7 +392,7 @@ public class FoldManager : MonoSingleton<FoldManager>
             previewRenderers.Clear();
         }
 
-        OrigamiDebugVisuals.Instance?.UpdateTargetLimits(null);
+        TargetLimitsVisual.Instance?.SetTargetShape(null);
         OrigamiDebugVisuals.Instance?.UpdateCheckpoints(null);
         OrigamiDebugVisuals.Instance?.UpdateSnapPoints(new List<Vector2>());
 
@@ -434,7 +520,7 @@ public class FoldManager : MonoSingleton<FoldManager>
         Color maxColor = failedUpper ? Color.red : Color.green;
         Color minColor = failedLower ? Color.red : Color.blue;
 
-        OrigamiDebugVisuals.Instance?.SetTargetLimitColors(maxColor, minColor);
+        TargetLimitsVisual.Instance?.SetValidationColors(maxColor, minColor);
 
         if (!failedUpper && !failedLower && !failedLayers)
         {
@@ -446,6 +532,8 @@ public class FoldManager : MonoSingleton<FoldManager>
     {
         Debug.Log($"<color=#00FF00>Step {currentObjectiveIndex + 1} Completed!</color>");
 
+        TargetLimitsVisual.Instance?.FlashStepSuccess();
+
         currentObjectiveIndex++;
         if (currentObjectiveIndex < currentFigure.steps.Count)
         {
@@ -454,11 +542,30 @@ public class FoldManager : MonoSingleton<FoldManager>
         else
         {
             eventBus.Raise<OnOrigamiFolded>(currentFigure);
-            OrigamiDebugVisuals.Instance?.SetTargetLimitColors(Color.green, Color.green);
+            TargetLimitsVisual.Instance?.SetValidationColors(Color.green, Color.green);
 
             StepSequenceDisplay.Instance?.RenderSequence(currentFigure, currentFigure.steps.Count);
 
             Debug.Log("<color=#FFFF00>Origami Figure Complete!</color>");
+
+            int maxLevel = 0;
+            switch (currentFigure.figureName)
+            {
+                case "Airplane":
+                    maxLevel = 1;
+                    break;
+                case "Frog":
+                    maxLevel = 2;
+                    break;
+                case "Crane":
+                    maxLevel = 4;
+                    break;
+                default:
+                    break;
+            }
+            gameManager.AddMaxLevel(maxLevel);
+
+            uiManager.OnNextLevel();
         }
     }
 

@@ -16,6 +16,7 @@ public class Mole : MonoBehaviour
     private EventBus eventBus;
 
     [Header("Config")]
+    [SerializeField] private int id;
     [SerializeField] private float moveTime;
     [SerializeField] private bool isShown;
 
@@ -117,11 +118,11 @@ public class Mole : MonoBehaviour
 
         if (isShown)
         {
-            eventBus.Raise<OnMoleShow>(this);
+            eventBus.Raise<OnMoleShow>(this, id);
         }
         else
         {
-            eventBus.Raise<OnMoleHide>(this);
+            eventBus.Raise<OnMoleHide>(this, id);
         }
 
         if (moveCoroutine != null)

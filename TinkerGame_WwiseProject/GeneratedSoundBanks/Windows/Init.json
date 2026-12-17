@@ -10,11 +10,21 @@
     "Type": "User",
     "GUID": "{701ECBBD-9C7B-4030-8CDB-749EE5D1C7B9}",
     "Language": "SFX",
-    "Hash": "{CDE9AC3D-2B42-1217-02C1-D64576EB9AF6}",
+    "Hash": "{5CFD2089-136E-D470-AD77-4C678916E3CF}",
     "ObjectPath": "Init",
     "ShortName": "Init",
     "Path": "Init.bnk",
     "Plugins": {
+     "ShareSets": [
+      {
+       "Id": "484890516",
+       "Name": "Church_Small_Wood",
+       "ObjectPath": "\\Effects\\Factory Effects\\RoomVerb\\Cathedrals\\Church_Small_Wood",
+       "GUID": "{940CCB47-F031-4C6A-B0E6-726CAC418C02}",
+       "LibName": "Wwise RoomVerb",
+       "LibId": "7733251"
+      }
+     ],
      "AudioDevices": [
       {
        "Id": "2317455096",
@@ -40,10 +50,149 @@
       "Name": "Main Audio Bus",
       "ObjectPath": "\\Busses\\Default Work Unit\\Main Audio Bus",
       "GUID": "{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}"
+     },
+     {
+      "Id": "2341194636",
+      "Name": "Main Audio Bus_01",
+      "ObjectPath": "\\Busses\\Default Work Unit_01\\Main Audio Bus_01",
+      "GUID": "{498084CC-1DE9-4D25-A19E-9214AEF6867B}"
+     }
+    ],
+    "AuxBusses": [
+     {
+      "Id": "348963605",
+      "Name": "Reverb",
+      "ObjectPath": "\\Busses\\Default Work Unit_01\\Main Audio Bus_01\\Reverb",
+      "GUID": "{8A290D85-58EA-4453-91ED-5CEB700865D4}",
+      "PluginRefs": {
+       "ShareSets": [
+        {
+         "Id": "484890516"
+        }
+       ]
+      }
+     }
+    ],
+    "GameParameters": [
+     {
+      "Id": "3671138082",
+      "Name": "New_Game_Parameter",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\New_Game_Parameter",
+      "GUID": "{B5D375E1-9D20-4661-8B3B-97E3FDE5B66F}"
+     }
+    ],
+    "StateGroups": [
+     {
+      "Id": "3045191520",
+      "Name": "AmbianceLayer",
+      "ObjectPath": "\\States\\Solar\\AmbianceLayer",
+      "GUID": "{6621AA84-461F-4944-8D0E-EEA15B00A47B}",
+      "States": [
+       {
+        "Id": "748895195",
+        "Name": "None",
+        "ObjectPath": "\\States\\Solar\\AmbianceLayer\\None",
+        "GUID": "{1AFDE506-2B40-48C6-A7BA-98B8F49E5190}"
+       },
+       {
+        "Id": "3298531296",
+        "Name": "Layer0",
+        "ObjectPath": "\\States\\Solar\\AmbianceLayer\\Layer0",
+        "GUID": "{D42185ED-294D-47D0-A8E7-8FAD8C336B7A}"
+       },
+       {
+        "Id": "3298531297",
+        "Name": "Layer1",
+        "ObjectPath": "\\States\\Solar\\AmbianceLayer\\Layer1",
+        "GUID": "{7DE74338-59B9-463B-8FD6-C748619F22F6}"
+       },
+       {
+        "Id": "3298531298",
+        "Name": "Layer2",
+        "ObjectPath": "\\States\\Solar\\AmbianceLayer\\Layer2",
+        "GUID": "{C6F34F33-BA6E-4BE7-B0BB-49AEDF31CA7C}"
+       },
+       {
+        "Id": "3298531299",
+        "Name": "Layer3",
+        "ObjectPath": "\\States\\Solar\\AmbianceLayer\\Layer3",
+        "GUID": "{4660A216-6DA0-4C31-AE69-A9183F8AF022}"
+       }
+      ]
+     },
+     {
+      "Id": "3401741472",
+      "Name": "MX_State",
+      "ObjectPath": "\\States\\Solar\\MX_State",
+      "GUID": "{3E31E6F3-AEDA-4B00-BB83-B3B30F60957A}",
+      "States": [
+       {
+        "Id": "89505537",
+        "Name": "Gameplay",
+        "ObjectPath": "\\States\\Solar\\MX_State\\Gameplay",
+        "GUID": "{279DAC17-DB17-4913-BA9F-E97CF482C945}"
+       },
+       {
+        "Id": "221232726",
+        "Name": "Lose",
+        "ObjectPath": "\\States\\Solar\\MX_State\\Lose",
+        "GUID": "{B2F52190-EFC8-4E78-8355-D4D6F50CFAEF}"
+       },
+       {
+        "Id": "488247572",
+        "Name": "Folding",
+        "ObjectPath": "\\States\\Solar\\MX_State\\Folding",
+        "GUID": "{A24C9E2F-C8D6-4FFC-9D2D-4FD39B0A9E5C}"
+       },
+       {
+        "Id": "748895195",
+        "Name": "None",
+        "ObjectPath": "\\States\\Solar\\MX_State\\None",
+        "GUID": "{6C329C88-665A-435A-9F54-C7CF9BBF1DB6}"
+       },
+       {
+        "Id": "979765101",
+        "Name": "Win",
+        "ObjectPath": "\\States\\Solar\\MX_State\\Win",
+        "GUID": "{B1764BCB-8166-4844-BF41-B05DD84D8789}"
+       },
+       {
+        "Id": "2607556080",
+        "Name": "Menu",
+        "ObjectPath": "\\States\\Solar\\MX_State\\Menu",
+        "GUID": "{FC7E28F7-F329-4B57-A7C5-7BA83BFD0397}"
+       }
+      ]
+     },
+     {
+      "Id": "4056684167",
+      "Name": "MASTER",
+      "ObjectPath": "\\States\\Solar\\MASTER",
+      "GUID": "{1CC9E689-0CAC-4D73-9AC9-1F17A60E3E39}",
+      "States": [
+       {
+        "Id": "748895195",
+        "Name": "None",
+        "ObjectPath": "\\States\\Solar\\MASTER\\None",
+        "GUID": "{A5901FDE-C9C2-484B-BD4D-F2BD8624B2D5}"
+       },
+       {
+        "Id": "2156697475",
+        "Name": "Unmute",
+        "ObjectPath": "\\States\\Solar\\MASTER\\Unmute",
+        "GUID": "{0D99BEB8-85A9-4EC8-8A5B-C2522566FF2E}"
+       },
+       {
+        "Id": "2974103762",
+        "Name": "Mute",
+        "ObjectPath": "\\States\\Solar\\MASTER\\Mute",
+        "GUID": "{1D85F8E0-BE0B-498A-B3CC-B9C37999B2BC}"
+       }
+      ]
      }
     ]
    }
   ],
-  "FileHash": "{FA7D624B-93A2-670B-2C67-B391FA4D67ED}"
+  "FileHash": "{20CE7CAF-1A12-06BF-BF47-2340079FA77D}"
  }
 }

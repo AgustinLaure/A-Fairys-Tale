@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 
 public abstract class LevelData : ScriptableObject
@@ -15,5 +16,5 @@ public abstract class LevelData : ScriptableObject
     public string levelName = "New Level";
     public string sceneName = "SCENE_NAME";
 
-    public string[] narratorPhrases;
+    public NarratorPhrase[] narratorConfig;
 }

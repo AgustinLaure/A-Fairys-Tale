@@ -1,5 +1,33 @@
+State Group	ID	Name			Wwise Object Path	Notes
+	3045191520	AmbianceLayer			\Solar\AmbianceLayer	
+	3401741472	MX_State			\Solar\MX_State	
+	4056684167	MASTER			\Solar\MASTER	
+
+State	ID	Name	State Group			Notes
+	748895195	None	AmbianceLayer			
+	3298531296	Layer0	AmbianceLayer			
+	3298531297	Layer1	AmbianceLayer			
+	3298531298	Layer2	AmbianceLayer			
+	3298531299	Layer3	AmbianceLayer			
+	89505537	Gameplay	MX_State			
+	221232726	Lose	MX_State			
+	488247572	Folding	MX_State			
+	748895195	None	MX_State			
+	979765101	Win	MX_State			
+	2607556080	Menu	MX_State			
+	748895195	None	MASTER			
+	2156697475	Unmute	MASTER			
+	2974103762	Mute	MASTER			
+
 Audio Bus	ID	Name			Wwise Object Path	Notes
 	2246998526	Main Audio Bus			\Default Work Unit\Main Audio Bus	
+	2341194636	Main Audio Bus_01			\Default Work Unit_01\Main Audio Bus_01	
+
+Auxiliary Bus	ID	Name			Wwise Object Path	Notes
+	348963605	Reverb			\Default Work Unit_01\Main Audio Bus_01\Reverb	
+
+Effect plug-ins	ID	Name	Type				Notes
+	484890516	Church_Small_Wood	Wwise RoomVerb			
 
 Audio Devices	ID	Name	Type				Notes
 	2317455096	No_Output	No Output			

@@ -18,6 +18,8 @@ public class Bunny : MonoBehaviour
     [SerializeField] private float reachRunPointTime;
     [SerializeField] private float watchingTime;
 
+    [SerializeField] private AK.Wwise.Event evento;
+
     private WaitForSeconds watchingTimer;
 
     private bool isStartled = false;
@@ -42,6 +44,8 @@ public class Bunny : MonoBehaviour
 
     private IEnumerator SequenceCoroutine()
     {
+        evento.Post(gameObject);
+;
         float t = 0f;
 
         Vector3 startPos = pivot.transform.position;

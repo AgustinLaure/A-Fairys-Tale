@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: AirplaneFoldingData
   m_EditorClassIdentifier: Assembly-CSharp::OrigamiFigure
   figureName: Airplane
-  colorPaper: {r: 0.9433962, g: 0.9433962, b: 0.9433962, a: 1}
+  colorPaper: {r: 1, g: 1, b: 1, a: 1}
   startingShape:
     stepName: New step
     flipStep: 0
@@ -21,7 +21,17 @@ MonoBehaviour:
     layersToGrab: -1
     layerCheckpoints: []
   steps:
-  - stepName: Top corners
+  - stepName: Left corner
+    flipStep: 0
+    targetShape:
+    - {x: -5, y: 0}
+    - {x: 0, y: 5}
+    - {x: 5, y: 5}
+    - {x: 5, y: -5}
+    - {x: -5, y: -5}
+    layersToGrab: -1
+    layerCheckpoints: []
+  - stepName: Right corner
     flipStep: 0
     targetShape:
     - {x: -5, y: 0}
